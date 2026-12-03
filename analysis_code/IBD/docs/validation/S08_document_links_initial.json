@@ -1,0 +1,134 @@
+{
+  "links": [
+    {
+      "doc": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/INSTALL_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/USER_GUIDE_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/EXPORT_FORMAT_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "target": "/home/sgwon/MD/results/ibd_gui/S08/day4_export/report.html",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "target": "/home/sgwon/MD/results/ibd_gui/S08/day4_export/report.md",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/configs/day4_recorded_peak_or_exploratory.json",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/configs/day4_background.json",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_report.md",
+      "exists": false
+    },
+    {
+      "doc": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S08.md",
+      "exists": false
+    },
+    {
+      "doc": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/IBD_GUI_DEVELOPMENT_PLAN_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/CODEX_SESSION_TASKS_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/contracts.md",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/decisions.md",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/handoff",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation",
+      "exists": true
+    },
+    {
+      "doc": "docs/INSTALL_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_report.md",
+      "exists": false
+    },
+    {
+      "doc": "docs/INSTALL_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S06.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/INSTALL_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/USER_GUIDE_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/USER_GUIDE_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/INSTALL_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/USER_GUIDE_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/configs/day4_recorded_peak_or_exploratory.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/USER_GUIDE_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/configs/day4_background.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/USER_GUIDE_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/contracts.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/USER_GUIDE_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S07_report_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/USER_GUIDE_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/contracts.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/USER_GUIDE_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/EXPORT_FORMAT_KO.md",
+      "exists": true
+    }
+  ],
+  "missing": [
+    "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_report.md",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S08.md",
+    "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_report.md"
+  ]
+}

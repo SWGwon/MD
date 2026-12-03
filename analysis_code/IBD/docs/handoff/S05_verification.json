@@ -1,0 +1,74 @@
+{
+  "status": "complete: S05 only",
+  "contract_version": "1.0.0",
+  "environment": "/home/sgwon/MD/analysis_code/IBD/.venv/bin/python",
+  "pytest": {
+    "S05_pytest.xml": {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "26",
+      "time": "5.396",
+      "timestamp": "2026-09-11T16:39:58.622662+09:00",
+      "hostname": "system"
+    },
+    "S05_regression_pytest.xml": {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "102",
+      "time": "6.345",
+      "timestamp": "2026-09-11T16:40:25.198173+09:00",
+      "hostname": "system"
+    }
+  },
+  "checks": {
+    "ruff_check": "passed",
+    "ruff_format_check": "14 files formatted",
+    "compileall_gui": "passed",
+    "pip_check": "No broken requirements found",
+    "offscreen_gui": "exit 0; eight PNG artifacts",
+    "protected_common_files": {
+      "count": 26,
+      "changed": []
+    }
+  },
+  "not_run": [
+    "real DAY4 analysis",
+    "actual user desktop smoke",
+    "backend worker process control",
+    "CLI/GUI real-data parity"
+  ],
+  "files_sha256": {
+    "src/ibd_analysis/gui/__init__.py": "b681f66b31359b5e6a8acfb53c09d3985c6fc74c90458406e89f381c89e39789",
+    "src/ibd_analysis/gui/__main__.py": "ca9ae4fe1e8791228acd88c0ba7209626a0514c6619898cf81efa2b0d588a126",
+    "src/ibd_analysis/gui/controller.py": "01bf59e9266e4ffa410999e58fa65c02af6ece6ee97d342d39bbab744e36b9cb",
+    "src/ibd_analysis/gui/fixture.py": "6c9d0d3478818cec69a82593fe18c18d10519f6952e975547859d2a26400451f",
+    "src/ibd_analysis/gui/models.py": "17c50ef640c68514b0dc92e33bf9b16582d1d423ef5ce1d9cca25471a2c73845",
+    "src/ibd_analysis/gui/profiles.py": "c29774cb53fd8ed115bebf259d4ffc65a8b2ad03075e7a7411cebc02cc41bd97",
+    "src/ibd_analysis/gui/viewmodels.py": "3960e36fbd104893e987bc748a3f172164a7ca82a859faf81bf1ddf0ef0a035d",
+    "src/ibd_analysis/gui/widgets.py": "fb861205ce79a51c21e7a27d4bfbe350c3929ed157d19478a64d0ac1134d46ff",
+    "src/ibd_analysis/gui/window.py": "2c033f81ee87652b1a4941a61b6a8dad3ef965aa0c7de20e951e2c55b4a87f83",
+    "tests/gui/__init__.py": "e15f89cf92450a680c744354e0897939e7901afcc77c2011f0bbfa034326ef9f",
+    "tests/gui/benchmark.py": "1ab1e77fc956fbd6fc4dda9c0fef090ca93f2147b6c5ba126fa1af005792ef3e",
+    "tests/gui/conftest.py": "6c3bda07bbdb0a413b358217dc6e0a95d5d2dd0b3eaa64489208790b000623f7",
+    "tests/gui/support.py": "03d5c5577b07e4d4892e0fb50b74afd0eea29e874df59baeff2d99633019337e",
+    "tests/gui/test_s05_gui.py": "1f51d415bd9057514d80d1b59ea5a202c6ded4510b6beae67d638c647c115d31",
+    "docs/handoff/S05.md": "5370ad0a9517fd5a93cd4074b0ea34544ea371bc37683cd218aa49bd6c0a625c",
+    "docs/handoff/S05_250k_table.png": "f49c18d814f3f39b1eccff06f14ce5c902228f4d5e4fcc02c3c89892e9346923",
+    "docs/handoff/S05_benchmark.json": "a2f46a7a401fedde2d63d9e6574b2ccdb05f6be59ac9ebc6ae5622cac076e214",
+    "docs/handoff/S05_candidates.png": "ccdd125a4ad5c83ea0b98904c669ba0ccd870248004d89d3d1914e475fe3a014",
+    "docs/handoff/S05_coincidence.png": "d18554c34248b025ba695c1777882426b232fc47ab68bbcb79caa58c3f94f50c",
+    "docs/handoff/S05_cuts.png": "9ea8feaaebe208970220e3c74c7f65e6df00d955624c3cc0f6704e32565e245a",
+    "docs/handoff/S05_data.png": "c34a57cf4dc6eb178cbc6ff03ac967786d53430204ad958265a269193e9d33ac",
+    "docs/handoff/S05_details.png": "9c7ff8ff7f050da96cb0c70e2417e48945823c0648052a05fc0e4c0f9afcc96c",
+    "docs/handoff/S05_dq.png": "b8cc7d826df8266d5ad7e37395560c1316f24ab825e74e4f961b10e6cdb98913",
+    "docs/handoff/S05_jobs.png": "85de53db1d79b0542ea7f60f11598d059304ecbf5be3a089dd33474462e9224d",
+    "docs/handoff/S05_preservation.json": "5f0f8a41696b7a7d760486434ac7cd52892e03a9c598afdbbda6a6d203050829",
+    "docs/handoff/S05_pytest.xml": "156d40469aa05476e6e7024ed81ca9a0e2b40a48f7872f326916e9b486d15800",
+    "docs/handoff/S05_regression_pytest.xml": "36549f831a793e128d49d9a937b0a9682630bea74c7a1c4fcffb7ceea9175d40",
+    "docs/handoff/S05_requests.md": "b57a42525b38f7c6c2a870a559a7ec415e5f75b1dfd9adbaec94e4195acf1a3d"
+  }
+}

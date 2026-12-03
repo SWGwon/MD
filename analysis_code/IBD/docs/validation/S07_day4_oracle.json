@@ -1,0 +1,5345 @@
+{
+  "status": "pass",
+  "parts": [
+    {
+      "part": 1,
+      "sha256": "3cd97ffa9eb841b9d8ced59a65c5b6cf34f7f5b7a052b24314c3d8169ea00fde",
+      "entries": 544524,
+      "generated": 24762,
+      "accepted": 3694,
+      "tag_true": 136717,
+      "tag_unknown": 0,
+      "main_pass": 410555,
+      "main_failed_tag_true": 89084,
+      "ch2_only": 62316,
+      "ch3_only": 62797,
+      "elapsed_ns": 3599942855104,
+      "veto_union_ns": 29839566640,
+      "analysis_exposure_ns": 3570103288464,
+      "pair_cutflow": [
+        {
+          "entered": 24762,
+          "passed": 24762,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24762,
+          "passed": 15092,
+          "rejected": 9670,
+          "unknown": 0
+        },
+        {
+          "entered": 15092,
+          "passed": 15092,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 15092,
+          "passed": 12054,
+          "rejected": 3038,
+          "unknown": 0
+        },
+        {
+          "entered": 12054,
+          "passed": 7255,
+          "rejected": 4799,
+          "unknown": 0
+        },
+        {
+          "entered": 7255,
+          "passed": 7255,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7255,
+          "passed": 5361,
+          "rejected": 1894,
+          "unknown": 0
+        },
+        {
+          "entered": 5361,
+          "passed": 4483,
+          "rejected": 878,
+          "unknown": 0
+        },
+        {
+          "entered": 4483,
+          "passed": 4483,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4483,
+          "passed": 4483,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4483,
+          "passed": 3694,
+          "rejected": 789,
+          "unknown": 0
+        },
+        {
+          "entered": 3694,
+          "passed": 3694,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "869b39c560f7321342af5d6f886859c90a7f59fdb347337ae10e965845a7f74a",
+      "seconds": 0.4791826989967376
+    },
+    {
+      "part": 2,
+      "sha256": "667783b6b8d4a940a42ca638a39eb2ae5cbe06685b8e82598c8060360343a255",
+      "entries": 543446,
+      "generated": 23957,
+      "accepted": 3544,
+      "tag_true": 136273,
+      "tag_unknown": 0,
+      "main_pass": 409127,
+      "main_failed_tag_true": 88971,
+      "ch2_only": 62368,
+      "ch3_only": 62417,
+      "elapsed_ns": 3599974894816,
+      "veto_union_ns": 29746043952,
+      "analysis_exposure_ns": 3570228850864,
+      "pair_cutflow": [
+        {
+          "entered": 23957,
+          "passed": 23957,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 23957,
+          "passed": 14251,
+          "rejected": 9706,
+          "unknown": 0
+        },
+        {
+          "entered": 14251,
+          "passed": 14251,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14251,
+          "passed": 11383,
+          "rejected": 2868,
+          "unknown": 0
+        },
+        {
+          "entered": 11383,
+          "passed": 6948,
+          "rejected": 4435,
+          "unknown": 0
+        },
+        {
+          "entered": 6948,
+          "passed": 6948,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 6948,
+          "passed": 5105,
+          "rejected": 1843,
+          "unknown": 0
+        },
+        {
+          "entered": 5105,
+          "passed": 4219,
+          "rejected": 886,
+          "unknown": 0
+        },
+        {
+          "entered": 4219,
+          "passed": 4219,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4219,
+          "passed": 4219,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4219,
+          "passed": 3544,
+          "rejected": 675,
+          "unknown": 0
+        },
+        {
+          "entered": 3544,
+          "passed": 3544,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "0a5d4374d5f1b06536d3ac6028256151a4a043fa13d1635b88a948b59b576f1d",
+      "seconds": 0.48449497402179986
+    },
+    {
+      "part": 3,
+      "sha256": "c334ec0ddda1d427f25f371afcab9851739211476733448fccfea2b75ad26cf8",
+      "entries": 544286,
+      "generated": 24695,
+      "accepted": 3704,
+      "tag_true": 136270,
+      "tag_unknown": 0,
+      "main_pass": 410075,
+      "main_failed_tag_true": 89005,
+      "ch2_only": 62608,
+      "ch3_only": 62312,
+      "elapsed_ns": 3599962923216,
+      "veto_union_ns": 29743085968,
+      "analysis_exposure_ns": 3570219837248,
+      "pair_cutflow": [
+        {
+          "entered": 24695,
+          "passed": 24695,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24695,
+          "passed": 14859,
+          "rejected": 9836,
+          "unknown": 0
+        },
+        {
+          "entered": 14859,
+          "passed": 14859,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14859,
+          "passed": 11959,
+          "rejected": 2900,
+          "unknown": 0
+        },
+        {
+          "entered": 11959,
+          "passed": 7280,
+          "rejected": 4679,
+          "unknown": 0
+        },
+        {
+          "entered": 7280,
+          "passed": 7280,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7280,
+          "passed": 5468,
+          "rejected": 1812,
+          "unknown": 0
+        },
+        {
+          "entered": 5468,
+          "passed": 4498,
+          "rejected": 970,
+          "unknown": 0
+        },
+        {
+          "entered": 4498,
+          "passed": 4498,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4498,
+          "passed": 4498,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4498,
+          "passed": 3704,
+          "rejected": 794,
+          "unknown": 0
+        },
+        {
+          "entered": 3704,
+          "passed": 3704,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "b3baa34ba02657d48d6155cf5ca7b380dc0929d2a9ff4c95fc2606cc577570b5",
+      "seconds": 0.4733571299875621
+    },
+    {
+      "part": 4,
+      "sha256": "adf27f10f131e2d898780fbd4a594b48b220b32a19a857ad7544b623abe8452d",
+      "entries": 545070,
+      "generated": 24939,
+      "accepted": 3679,
+      "tag_true": 136579,
+      "tag_unknown": 0,
+      "main_pass": 410264,
+      "main_failed_tag_true": 89364,
+      "ch2_only": 62958,
+      "ch3_only": 62222,
+      "elapsed_ns": 3599970251392,
+      "veto_union_ns": 29820409744,
+      "analysis_exposure_ns": 3570149841648,
+      "pair_cutflow": [
+        {
+          "entered": 24939,
+          "passed": 24939,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24939,
+          "passed": 14981,
+          "rejected": 9958,
+          "unknown": 0
+        },
+        {
+          "entered": 14981,
+          "passed": 14981,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14981,
+          "passed": 12014,
+          "rejected": 2967,
+          "unknown": 0
+        },
+        {
+          "entered": 12014,
+          "passed": 7200,
+          "rejected": 4814,
+          "unknown": 0
+        },
+        {
+          "entered": 7200,
+          "passed": 7200,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7200,
+          "passed": 5343,
+          "rejected": 1857,
+          "unknown": 0
+        },
+        {
+          "entered": 5343,
+          "passed": 4405,
+          "rejected": 938,
+          "unknown": 0
+        },
+        {
+          "entered": 4405,
+          "passed": 4405,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4405,
+          "passed": 4405,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4405,
+          "passed": 3679,
+          "rejected": 726,
+          "unknown": 0
+        },
+        {
+          "entered": 3679,
+          "passed": 3679,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "495da8a8e237f55ef58e7c5feab708b2ea9f167d16b38e953e12cfba3843594f",
+      "seconds": 0.4783834629924968
+    },
+    {
+      "part": 5,
+      "sha256": "3005f83df2dd12ea21335390013918243e539e043aedf14a47bff8706ee7d727",
+      "entries": 541900,
+      "generated": 24333,
+      "accepted": 3580,
+      "tag_true": 136266,
+      "tag_unknown": 0,
+      "main_pass": 407614,
+      "main_failed_tag_true": 88998,
+      "ch2_only": 62873,
+      "ch3_only": 61843,
+      "elapsed_ns": 3599969131568,
+      "veto_union_ns": 29742483184,
+      "analysis_exposure_ns": 3570226648384,
+      "pair_cutflow": [
+        {
+          "entered": 24333,
+          "passed": 24333,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24333,
+          "passed": 14675,
+          "rejected": 9658,
+          "unknown": 0
+        },
+        {
+          "entered": 14675,
+          "passed": 14675,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14675,
+          "passed": 11687,
+          "rejected": 2988,
+          "unknown": 0
+        },
+        {
+          "entered": 11687,
+          "passed": 7126,
+          "rejected": 4561,
+          "unknown": 0
+        },
+        {
+          "entered": 7126,
+          "passed": 7126,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7126,
+          "passed": 5377,
+          "rejected": 1749,
+          "unknown": 0
+        },
+        {
+          "entered": 5377,
+          "passed": 4420,
+          "rejected": 957,
+          "unknown": 0
+        },
+        {
+          "entered": 4420,
+          "passed": 4420,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4420,
+          "passed": 4420,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4420,
+          "passed": 3580,
+          "rejected": 840,
+          "unknown": 0
+        },
+        {
+          "entered": 3580,
+          "passed": 3580,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "09b0d442bf6e9cbae4f3fa215f0e0f92ad14b967554814225d6d2d01cc6553d6",
+      "seconds": 0.45062035898445174
+    },
+    {
+      "part": 6,
+      "sha256": "9376db7b275007d8f37afc592bc701badfd5f30ddbcc1efe93aeff184a976755",
+      "entries": 540627,
+      "generated": 23700,
+      "accepted": 3510,
+      "tag_true": 136393,
+      "tag_unknown": 0,
+      "main_pass": 406217,
+      "main_failed_tag_true": 89052,
+      "ch2_only": 62760,
+      "ch3_only": 62323,
+      "elapsed_ns": 3599974702096,
+      "veto_union_ns": 29775852576,
+      "analysis_exposure_ns": 3570198849520,
+      "pair_cutflow": [
+        {
+          "entered": 23700,
+          "passed": 23700,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 23700,
+          "passed": 14112,
+          "rejected": 9588,
+          "unknown": 0
+        },
+        {
+          "entered": 14112,
+          "passed": 14112,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14112,
+          "passed": 11215,
+          "rejected": 2897,
+          "unknown": 0
+        },
+        {
+          "entered": 11215,
+          "passed": 6728,
+          "rejected": 4487,
+          "unknown": 0
+        },
+        {
+          "entered": 6728,
+          "passed": 6728,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 6728,
+          "passed": 5023,
+          "rejected": 1705,
+          "unknown": 0
+        },
+        {
+          "entered": 5023,
+          "passed": 4249,
+          "rejected": 774,
+          "unknown": 0
+        },
+        {
+          "entered": 4249,
+          "passed": 4249,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4249,
+          "passed": 4249,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4249,
+          "passed": 3510,
+          "rejected": 739,
+          "unknown": 0
+        },
+        {
+          "entered": 3510,
+          "passed": 3510,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "f47025e8f90cbfa6be03911c7efa88a4847f09c64f077fd9b20142e633a9c773",
+      "seconds": 0.4689086089783814
+    },
+    {
+      "part": 7,
+      "sha256": "e4e0bce5cc8e4c372e66aa3549d9011ab7345dfcbc36b7206f20e7f1adb00e8a",
+      "entries": 545812,
+      "generated": 25094,
+      "accepted": 3683,
+      "tag_true": 137538,
+      "tag_unknown": 0,
+      "main_pass": 410855,
+      "main_failed_tag_true": 89612,
+      "ch2_only": 63168,
+      "ch3_only": 62671,
+      "elapsed_ns": 3599926673888,
+      "veto_union_ns": 30030302544,
+      "analysis_exposure_ns": 3569896371344,
+      "pair_cutflow": [
+        {
+          "entered": 25094,
+          "passed": 25094,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 25094,
+          "passed": 14959,
+          "rejected": 10135,
+          "unknown": 0
+        },
+        {
+          "entered": 14959,
+          "passed": 14959,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14959,
+          "passed": 11984,
+          "rejected": 2975,
+          "unknown": 0
+        },
+        {
+          "entered": 11984,
+          "passed": 7236,
+          "rejected": 4748,
+          "unknown": 0
+        },
+        {
+          "entered": 7236,
+          "passed": 7236,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7236,
+          "passed": 5443,
+          "rejected": 1793,
+          "unknown": 0
+        },
+        {
+          "entered": 5443,
+          "passed": 4508,
+          "rejected": 935,
+          "unknown": 0
+        },
+        {
+          "entered": 4508,
+          "passed": 4508,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4508,
+          "passed": 4508,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4508,
+          "passed": 3683,
+          "rejected": 825,
+          "unknown": 0
+        },
+        {
+          "entered": 3683,
+          "passed": 3683,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "85eef611094b777767c5e6e1838e31926953ff9fc243e89db3e4829fdf7c66f1",
+      "seconds": 0.4750566750008147
+    },
+    {
+      "part": 8,
+      "sha256": "5bd346af392ca20160633460ec674422025df371c7a4bcdebf444c18cff12ff6",
+      "entries": 544777,
+      "generated": 24795,
+      "accepted": 3609,
+      "tag_true": 138128,
+      "tag_unknown": 0,
+      "main_pass": 409522,
+      "main_failed_tag_true": 89956,
+      "ch2_only": 63645,
+      "ch3_only": 63058,
+      "elapsed_ns": 3599959595312,
+      "veto_union_ns": 30165751552,
+      "analysis_exposure_ns": 3569793843760,
+      "pair_cutflow": [
+        {
+          "entered": 24795,
+          "passed": 24795,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24795,
+          "passed": 14923,
+          "rejected": 9872,
+          "unknown": 0
+        },
+        {
+          "entered": 14923,
+          "passed": 14923,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14923,
+          "passed": 12052,
+          "rejected": 2871,
+          "unknown": 0
+        },
+        {
+          "entered": 12052,
+          "passed": 7328,
+          "rejected": 4724,
+          "unknown": 0
+        },
+        {
+          "entered": 7328,
+          "passed": 7328,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7328,
+          "passed": 5592,
+          "rejected": 1736,
+          "unknown": 0
+        },
+        {
+          "entered": 5592,
+          "passed": 4555,
+          "rejected": 1037,
+          "unknown": 0
+        },
+        {
+          "entered": 4555,
+          "passed": 4555,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4555,
+          "passed": 4555,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4555,
+          "passed": 3609,
+          "rejected": 946,
+          "unknown": 0
+        },
+        {
+          "entered": 3609,
+          "passed": 3609,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "30da1add64f9e18bd31d42cc735b42d63d28bd2da4f83ab9ee4ab9bb213ab17d",
+      "seconds": 0.46042352000949904
+    },
+    {
+      "part": 9,
+      "sha256": "aac641fc1f7fe86e3b4ef36f7942f74d2aede52e3880401a6c35407b789f04ab",
+      "entries": 540769,
+      "generated": 24316,
+      "accepted": 3553,
+      "tag_true": 136818,
+      "tag_unknown": 0,
+      "main_pass": 406392,
+      "main_failed_tag_true": 89257,
+      "ch2_only": 62840,
+      "ch3_only": 62518,
+      "elapsed_ns": 3599960559888,
+      "veto_union_ns": 29873805456,
+      "analysis_exposure_ns": 3570086754432,
+      "pair_cutflow": [
+        {
+          "entered": 24316,
+          "passed": 24316,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24316,
+          "passed": 14607,
+          "rejected": 9709,
+          "unknown": 0
+        },
+        {
+          "entered": 14607,
+          "passed": 14607,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14607,
+          "passed": 11650,
+          "rejected": 2957,
+          "unknown": 0
+        },
+        {
+          "entered": 11650,
+          "passed": 7097,
+          "rejected": 4553,
+          "unknown": 0
+        },
+        {
+          "entered": 7097,
+          "passed": 7097,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7097,
+          "passed": 5303,
+          "rejected": 1794,
+          "unknown": 0
+        },
+        {
+          "entered": 5303,
+          "passed": 4346,
+          "rejected": 957,
+          "unknown": 0
+        },
+        {
+          "entered": 4346,
+          "passed": 4346,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4346,
+          "passed": 4346,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4346,
+          "passed": 3553,
+          "rejected": 793,
+          "unknown": 0
+        },
+        {
+          "entered": 3553,
+          "passed": 3553,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "1782ba884ba78647021f6d6808fa523105b1f8e7f06d5910db42067406123c59",
+      "seconds": 0.4790812589926645
+    },
+    {
+      "part": 10,
+      "sha256": "cd92b2189e654549356fea9def71a9987ccfa61f7a02ccf1a79a649298fd8c71",
+      "entries": 541271,
+      "generated": 25224,
+      "accepted": 3592,
+      "tag_true": 137799,
+      "tag_unknown": 0,
+      "main_pass": 406372,
+      "main_failed_tag_true": 89468,
+      "ch2_only": 63185,
+      "ch3_only": 62864,
+      "elapsed_ns": 3599952155440,
+      "veto_union_ns": 30084989360,
+      "analysis_exposure_ns": 3569867166080,
+      "pair_cutflow": [
+        {
+          "entered": 25224,
+          "passed": 25224,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 25224,
+          "passed": 14896,
+          "rejected": 10328,
+          "unknown": 0
+        },
+        {
+          "entered": 14896,
+          "passed": 14896,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14896,
+          "passed": 11895,
+          "rejected": 3001,
+          "unknown": 0
+        },
+        {
+          "entered": 11895,
+          "passed": 7313,
+          "rejected": 4582,
+          "unknown": 0
+        },
+        {
+          "entered": 7313,
+          "passed": 7313,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7313,
+          "passed": 5479,
+          "rejected": 1834,
+          "unknown": 0
+        },
+        {
+          "entered": 5479,
+          "passed": 4461,
+          "rejected": 1018,
+          "unknown": 0
+        },
+        {
+          "entered": 4461,
+          "passed": 4461,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4461,
+          "passed": 4461,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4461,
+          "passed": 3592,
+          "rejected": 869,
+          "unknown": 0
+        },
+        {
+          "entered": 3592,
+          "passed": 3592,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "513fcfac4a89f9563d3101dba4e510835d24e8f2c5745bca3681941a4e9970f7",
+      "seconds": 0.45668786999885924
+    },
+    {
+      "part": 11,
+      "sha256": "106e1b1b9a5ad1a77c4207e3618ad2909e124ac30dd325a9f769e3ef4cc5629f",
+      "entries": 541524,
+      "generated": 24814,
+      "accepted": 3575,
+      "tag_true": 137361,
+      "tag_unknown": 0,
+      "main_pass": 407121,
+      "main_failed_tag_true": 89232,
+      "ch2_only": 63184,
+      "ch3_only": 62621,
+      "elapsed_ns": 3599927361712,
+      "veto_union_ns": 29982778352,
+      "analysis_exposure_ns": 3569944583360,
+      "pair_cutflow": [
+        {
+          "entered": 24814,
+          "passed": 24814,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24814,
+          "passed": 15078,
+          "rejected": 9736,
+          "unknown": 0
+        },
+        {
+          "entered": 15078,
+          "passed": 15078,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 15078,
+          "passed": 11946,
+          "rejected": 3132,
+          "unknown": 0
+        },
+        {
+          "entered": 11946,
+          "passed": 7251,
+          "rejected": 4695,
+          "unknown": 0
+        },
+        {
+          "entered": 7251,
+          "passed": 7251,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7251,
+          "passed": 5399,
+          "rejected": 1852,
+          "unknown": 0
+        },
+        {
+          "entered": 5399,
+          "passed": 4370,
+          "rejected": 1029,
+          "unknown": 0
+        },
+        {
+          "entered": 4370,
+          "passed": 4370,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4370,
+          "passed": 4370,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4370,
+          "passed": 3575,
+          "rejected": 795,
+          "unknown": 0
+        },
+        {
+          "entered": 3575,
+          "passed": 3575,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "da87608dd86dbe00c5edcf658448c93bcee2d89ba8a908c77fa11b5988ef8a41",
+      "seconds": 0.4759360780008137
+    },
+    {
+      "part": 12,
+      "sha256": "873e679f38d548fb986df869916113ed8871e16ec2149d9095eaf70fd63b46ad",
+      "entries": 541821,
+      "generated": 26067,
+      "accepted": 3535,
+      "tag_true": 136887,
+      "tag_unknown": 0,
+      "main_pass": 406816,
+      "main_failed_tag_true": 89291,
+      "ch2_only": 62854,
+      "ch3_only": 62484,
+      "elapsed_ns": 3599964630096,
+      "veto_union_ns": 29893701024,
+      "analysis_exposure_ns": 3570070929072,
+      "pair_cutflow": [
+        {
+          "entered": 26067,
+          "passed": 26067,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 26067,
+          "passed": 15690,
+          "rejected": 10377,
+          "unknown": 0
+        },
+        {
+          "entered": 15690,
+          "passed": 15690,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 15690,
+          "passed": 12390,
+          "rejected": 3300,
+          "unknown": 0
+        },
+        {
+          "entered": 12390,
+          "passed": 7547,
+          "rejected": 4843,
+          "unknown": 0
+        },
+        {
+          "entered": 7547,
+          "passed": 7547,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7547,
+          "passed": 5683,
+          "rejected": 1864,
+          "unknown": 0
+        },
+        {
+          "entered": 5683,
+          "passed": 4308,
+          "rejected": 1375,
+          "unknown": 0
+        },
+        {
+          "entered": 4308,
+          "passed": 4308,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4308,
+          "passed": 4308,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4308,
+          "passed": 3535,
+          "rejected": 773,
+          "unknown": 0
+        },
+        {
+          "entered": 3535,
+          "passed": 3535,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "8b20f9f5ce3eca8d4f8542f42bab393b5e5f1d940598b99a40e71ec0be9908c5",
+      "seconds": 0.47997657299856655
+    },
+    {
+      "part": 13,
+      "sha256": "54f6841440bbed582b5ce3e79553b408285c2f2f931227f9cd0ce9bc1a30b355",
+      "entries": 541143,
+      "generated": 24698,
+      "accepted": 3571,
+      "tag_true": 136810,
+      "tag_unknown": 0,
+      "main_pass": 406716,
+      "main_failed_tag_true": 89280,
+      "ch2_only": 63012,
+      "ch3_only": 62296,
+      "elapsed_ns": 3599947400464,
+      "veto_union_ns": 29874076048,
+      "analysis_exposure_ns": 3570073324416,
+      "pair_cutflow": [
+        {
+          "entered": 24698,
+          "passed": 24698,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24698,
+          "passed": 14853,
+          "rejected": 9845,
+          "unknown": 0
+        },
+        {
+          "entered": 14853,
+          "passed": 14853,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14853,
+          "passed": 11950,
+          "rejected": 2903,
+          "unknown": 0
+        },
+        {
+          "entered": 11950,
+          "passed": 7262,
+          "rejected": 4688,
+          "unknown": 0
+        },
+        {
+          "entered": 7262,
+          "passed": 7262,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7262,
+          "passed": 5443,
+          "rejected": 1819,
+          "unknown": 0
+        },
+        {
+          "entered": 5443,
+          "passed": 4377,
+          "rejected": 1066,
+          "unknown": 0
+        },
+        {
+          "entered": 4377,
+          "passed": 4377,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4377,
+          "passed": 4377,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4377,
+          "passed": 3571,
+          "rejected": 806,
+          "unknown": 0
+        },
+        {
+          "entered": 3571,
+          "passed": 3571,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "7139ed7235be290869a9bb7781fc9f39529dadc7328424c3739dd3070eb23b4d",
+      "seconds": 0.45228490501176566
+    },
+    {
+      "part": 14,
+      "sha256": "752f0cea3c25e402452a2acbe4d8d0d423541234e8d93c68338fde2aafabd59d",
+      "entries": 540177,
+      "generated": 25174,
+      "accepted": 3670,
+      "tag_true": 136943,
+      "tag_unknown": 0,
+      "main_pass": 405911,
+      "main_failed_tag_true": 89302,
+      "ch2_only": 63047,
+      "ch3_only": 62346,
+      "elapsed_ns": 3599951322880,
+      "veto_union_ns": 29909554720,
+      "analysis_exposure_ns": 3570041768160,
+      "pair_cutflow": [
+        {
+          "entered": 25174,
+          "passed": 25174,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 25174,
+          "passed": 15390,
+          "rejected": 9784,
+          "unknown": 0
+        },
+        {
+          "entered": 15390,
+          "passed": 15390,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 15390,
+          "passed": 12447,
+          "rejected": 2943,
+          "unknown": 0
+        },
+        {
+          "entered": 12447,
+          "passed": 7672,
+          "rejected": 4775,
+          "unknown": 0
+        },
+        {
+          "entered": 7672,
+          "passed": 7672,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7672,
+          "passed": 5805,
+          "rejected": 1867,
+          "unknown": 0
+        },
+        {
+          "entered": 5805,
+          "passed": 4589,
+          "rejected": 1216,
+          "unknown": 0
+        },
+        {
+          "entered": 4589,
+          "passed": 4589,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4589,
+          "passed": 4589,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4589,
+          "passed": 3670,
+          "rejected": 919,
+          "unknown": 0
+        },
+        {
+          "entered": 3670,
+          "passed": 3670,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "62950a3649daa7e0ddc194639bbf8b17551dead69f5aa9d01ab9745568466f10",
+      "seconds": 0.4833083339908626
+    },
+    {
+      "part": 15,
+      "sha256": "f5fffc6f25a5b30811441be444d4d3a9a4910498b03432b54b53854c14c97204",
+      "entries": 540686,
+      "generated": 25159,
+      "accepted": 3631,
+      "tag_true": 136801,
+      "tag_unknown": 0,
+      "main_pass": 406716,
+      "main_failed_tag_true": 89312,
+      "ch2_only": 62675,
+      "ch3_only": 62655,
+      "elapsed_ns": 3599960680432,
+      "veto_union_ns": 29855761856,
+      "analysis_exposure_ns": 3570104918576,
+      "pair_cutflow": [
+        {
+          "entered": 25159,
+          "passed": 25159,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 25159,
+          "passed": 15057,
+          "rejected": 10102,
+          "unknown": 0
+        },
+        {
+          "entered": 15057,
+          "passed": 15057,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 15057,
+          "passed": 12002,
+          "rejected": 3055,
+          "unknown": 0
+        },
+        {
+          "entered": 12002,
+          "passed": 7374,
+          "rejected": 4628,
+          "unknown": 0
+        },
+        {
+          "entered": 7374,
+          "passed": 7374,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7374,
+          "passed": 5567,
+          "rejected": 1807,
+          "unknown": 0
+        },
+        {
+          "entered": 5567,
+          "passed": 4446,
+          "rejected": 1121,
+          "unknown": 0
+        },
+        {
+          "entered": 4446,
+          "passed": 4446,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4446,
+          "passed": 4446,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4446,
+          "passed": 3631,
+          "rejected": 815,
+          "unknown": 0
+        },
+        {
+          "entered": 3631,
+          "passed": 3631,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "8c2c9cfda0fe3240f5f5348454d125cd68288f4496765e07de68236610ad1b10",
+      "seconds": 0.4547472190170083
+    },
+    {
+      "part": 16,
+      "sha256": "31a093783432dfb1661112fad6f34da968b33af8b396a2e337fd576611849315",
+      "entries": 538255,
+      "generated": 24162,
+      "accepted": 3580,
+      "tag_true": 137012,
+      "tag_unknown": 0,
+      "main_pass": 404280,
+      "main_failed_tag_true": 89190,
+      "ch2_only": 62750,
+      "ch3_only": 62782,
+      "elapsed_ns": 3599965476752,
+      "veto_union_ns": 29907751248,
+      "analysis_exposure_ns": 3570057725504,
+      "pair_cutflow": [
+        {
+          "entered": 24162,
+          "passed": 24162,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24162,
+          "passed": 14510,
+          "rejected": 9652,
+          "unknown": 0
+        },
+        {
+          "entered": 14510,
+          "passed": 14510,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14510,
+          "passed": 11733,
+          "rejected": 2777,
+          "unknown": 0
+        },
+        {
+          "entered": 11733,
+          "passed": 7231,
+          "rejected": 4502,
+          "unknown": 0
+        },
+        {
+          "entered": 7231,
+          "passed": 7231,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7231,
+          "passed": 5451,
+          "rejected": 1780,
+          "unknown": 0
+        },
+        {
+          "entered": 5451,
+          "passed": 4390,
+          "rejected": 1061,
+          "unknown": 0
+        },
+        {
+          "entered": 4390,
+          "passed": 4390,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4390,
+          "passed": 4390,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4390,
+          "passed": 3580,
+          "rejected": 810,
+          "unknown": 0
+        },
+        {
+          "entered": 3580,
+          "passed": 3580,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "5f89efe9d40b8787a50ec0246f2827662c3a23afb57eccb4822d18ec3c058feb",
+      "seconds": 0.485927805013489
+    },
+    {
+      "part": 17,
+      "sha256": "5b8ca6bae92d03d360592c31a877e52aec252720186aa400c7c93cf0f5d9c1aa",
+      "entries": 540819,
+      "generated": 24423,
+      "accepted": 3469,
+      "tag_true": 136488,
+      "tag_unknown": 0,
+      "main_pass": 407135,
+      "main_failed_tag_true": 89000,
+      "ch2_only": 62921,
+      "ch3_only": 62082,
+      "elapsed_ns": 3599967931712,
+      "veto_union_ns": 29810184512,
+      "analysis_exposure_ns": 3570157747200,
+      "pair_cutflow": [
+        {
+          "entered": 24423,
+          "passed": 24423,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24423,
+          "passed": 14454,
+          "rejected": 9969,
+          "unknown": 0
+        },
+        {
+          "entered": 14454,
+          "passed": 14454,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14454,
+          "passed": 11531,
+          "rejected": 2923,
+          "unknown": 0
+        },
+        {
+          "entered": 11531,
+          "passed": 6870,
+          "rejected": 4661,
+          "unknown": 0
+        },
+        {
+          "entered": 6870,
+          "passed": 6870,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 6870,
+          "passed": 5147,
+          "rejected": 1723,
+          "unknown": 0
+        },
+        {
+          "entered": 5147,
+          "passed": 4281,
+          "rejected": 866,
+          "unknown": 0
+        },
+        {
+          "entered": 4281,
+          "passed": 4281,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4281,
+          "passed": 4281,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4281,
+          "passed": 3469,
+          "rejected": 812,
+          "unknown": 0
+        },
+        {
+          "entered": 3469,
+          "passed": 3469,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "b0ad22841de7dae04aacf2730318fb66ec9e3a8789b2e1f0cb673d4ea85299f2",
+      "seconds": 0.45397362200310454
+    },
+    {
+      "part": 18,
+      "sha256": "40117bb8e3d4cb55736c0ef282e7e7cd5a95b53a242db7ad2500bad58b246862",
+      "entries": 539845,
+      "generated": 23438,
+      "accepted": 3532,
+      "tag_true": 135910,
+      "tag_unknown": 0,
+      "main_pass": 406533,
+      "main_failed_tag_true": 88677,
+      "ch2_only": 62704,
+      "ch3_only": 61969,
+      "elapsed_ns": 3599965354192,
+      "veto_union_ns": 29680844848,
+      "analysis_exposure_ns": 3570284509344,
+      "pair_cutflow": [
+        {
+          "entered": 23438,
+          "passed": 23438,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 23438,
+          "passed": 14052,
+          "rejected": 9386,
+          "unknown": 0
+        },
+        {
+          "entered": 14052,
+          "passed": 14052,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14052,
+          "passed": 11178,
+          "rejected": 2874,
+          "unknown": 0
+        },
+        {
+          "entered": 11178,
+          "passed": 6691,
+          "rejected": 4487,
+          "unknown": 0
+        },
+        {
+          "entered": 6691,
+          "passed": 6691,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 6691,
+          "passed": 5006,
+          "rejected": 1685,
+          "unknown": 0
+        },
+        {
+          "entered": 5006,
+          "passed": 4329,
+          "rejected": 677,
+          "unknown": 0
+        },
+        {
+          "entered": 4329,
+          "passed": 4329,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4329,
+          "passed": 4329,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4329,
+          "passed": 3532,
+          "rejected": 797,
+          "unknown": 0
+        },
+        {
+          "entered": 3532,
+          "passed": 3532,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "0e5919dac4f29864a639ff8d68f56ef6aeaf08aff74b86d2be5e36d302d0b0fd",
+      "seconds": 0.47902798900031485
+    },
+    {
+      "part": 19,
+      "sha256": "b9438ec06121889aef471d1a83d4db7b0fead02e873e08241f94971bf9c9aebf",
+      "entries": 538925,
+      "generated": 23971,
+      "accepted": 3563,
+      "tag_true": 136769,
+      "tag_unknown": 0,
+      "main_pass": 404612,
+      "main_failed_tag_true": 89434,
+      "ch2_only": 62898,
+      "ch3_only": 62409,
+      "elapsed_ns": 3599961096592,
+      "veto_union_ns": 29869141040,
+      "analysis_exposure_ns": 3570091955552,
+      "pair_cutflow": [
+        {
+          "entered": 23971,
+          "passed": 23971,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 23971,
+          "passed": 14348,
+          "rejected": 9623,
+          "unknown": 0
+        },
+        {
+          "entered": 14348,
+          "passed": 14348,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14348,
+          "passed": 11590,
+          "rejected": 2758,
+          "unknown": 0
+        },
+        {
+          "entered": 11590,
+          "passed": 7119,
+          "rejected": 4471,
+          "unknown": 0
+        },
+        {
+          "entered": 7119,
+          "passed": 7119,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7119,
+          "passed": 5326,
+          "rejected": 1793,
+          "unknown": 0
+        },
+        {
+          "entered": 5326,
+          "passed": 4380,
+          "rejected": 946,
+          "unknown": 0
+        },
+        {
+          "entered": 4380,
+          "passed": 4380,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4380,
+          "passed": 4380,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4380,
+          "passed": 3563,
+          "rejected": 817,
+          "unknown": 0
+        },
+        {
+          "entered": 3563,
+          "passed": 3563,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "748692027b41f82ab41550ce05d7b9eed115f855de6cda2b1d3a34db823edc36",
+      "seconds": 0.4826162179815583
+    },
+    {
+      "part": 20,
+      "sha256": "4642e44150e993e0849ce71dbf892dd31b4694d3e3fcf72a811616e3651b000a",
+      "entries": 537262,
+      "generated": 23762,
+      "accepted": 3556,
+      "tag_true": 135671,
+      "tag_unknown": 0,
+      "main_pass": 404117,
+      "main_failed_tag_true": 88546,
+      "ch2_only": 62369,
+      "ch3_only": 62085,
+      "elapsed_ns": 3599968973104,
+      "veto_union_ns": 29620534304,
+      "analysis_exposure_ns": 3570348438800,
+      "pair_cutflow": [
+        {
+          "entered": 23762,
+          "passed": 23762,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 23762,
+          "passed": 14426,
+          "rejected": 9336,
+          "unknown": 0
+        },
+        {
+          "entered": 14426,
+          "passed": 14426,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14426,
+          "passed": 11625,
+          "rejected": 2801,
+          "unknown": 0
+        },
+        {
+          "entered": 11625,
+          "passed": 7046,
+          "rejected": 4579,
+          "unknown": 0
+        },
+        {
+          "entered": 7046,
+          "passed": 7046,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7046,
+          "passed": 5273,
+          "rejected": 1773,
+          "unknown": 0
+        },
+        {
+          "entered": 5273,
+          "passed": 4311,
+          "rejected": 962,
+          "unknown": 0
+        },
+        {
+          "entered": 4311,
+          "passed": 4311,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4311,
+          "passed": 4311,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4311,
+          "passed": 3556,
+          "rejected": 755,
+          "unknown": 0
+        },
+        {
+          "entered": 3556,
+          "passed": 3556,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "495815a8e251b99688c8bb61658570c0471d9f29bc1d2acd0a2fb50ba8b6b97b",
+      "seconds": 0.45711840700823814
+    },
+    {
+      "part": 21,
+      "sha256": "98386ac6fc1f126ca52ec2dd9171b81f67abd7d01874df315edc07a5b6d2439b",
+      "entries": 540260,
+      "generated": 23343,
+      "accepted": 3565,
+      "tag_true": 136550,
+      "tag_unknown": 0,
+      "main_pass": 405915,
+      "main_failed_tag_true": 89359,
+      "ch2_only": 62922,
+      "ch3_only": 62296,
+      "elapsed_ns": 3599964022208,
+      "veto_union_ns": 29833376352,
+      "analysis_exposure_ns": 3570130645856,
+      "pair_cutflow": [
+        {
+          "entered": 23343,
+          "passed": 23343,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 23343,
+          "passed": 14130,
+          "rejected": 9213,
+          "unknown": 0
+        },
+        {
+          "entered": 14130,
+          "passed": 14130,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14130,
+          "passed": 11416,
+          "rejected": 2714,
+          "unknown": 0
+        },
+        {
+          "entered": 11416,
+          "passed": 6900,
+          "rejected": 4516,
+          "unknown": 0
+        },
+        {
+          "entered": 6900,
+          "passed": 6900,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 6900,
+          "passed": 5178,
+          "rejected": 1722,
+          "unknown": 0
+        },
+        {
+          "entered": 5178,
+          "passed": 4366,
+          "rejected": 812,
+          "unknown": 0
+        },
+        {
+          "entered": 4366,
+          "passed": 4366,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4366,
+          "passed": 4366,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4366,
+          "passed": 3565,
+          "rejected": 801,
+          "unknown": 0
+        },
+        {
+          "entered": 3565,
+          "passed": 3565,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "28a1adf1e1c943d4e526e69548161682be9bec51fb82c4e78fc23e83f29bc31b",
+      "seconds": 0.4853881869930774
+    },
+    {
+      "part": 22,
+      "sha256": "69e15e654680ff53ab2b1ba97d66831b08f54e6706cac969efd7d00712b31d44",
+      "entries": 538878,
+      "generated": 24368,
+      "accepted": 3548,
+      "tag_true": 135946,
+      "tag_unknown": 0,
+      "main_pass": 404783,
+      "main_failed_tag_true": 88963,
+      "ch2_only": 62553,
+      "ch3_only": 61956,
+      "elapsed_ns": 3599956509808,
+      "veto_union_ns": 29680580256,
+      "analysis_exposure_ns": 3570275929552,
+      "pair_cutflow": [
+        {
+          "entered": 24368,
+          "passed": 24368,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24368,
+          "passed": 14664,
+          "rejected": 9704,
+          "unknown": 0
+        },
+        {
+          "entered": 14664,
+          "passed": 14664,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14664,
+          "passed": 11663,
+          "rejected": 3001,
+          "unknown": 0
+        },
+        {
+          "entered": 11663,
+          "passed": 7131,
+          "rejected": 4532,
+          "unknown": 0
+        },
+        {
+          "entered": 7131,
+          "passed": 7131,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7131,
+          "passed": 5281,
+          "rejected": 1850,
+          "unknown": 0
+        },
+        {
+          "entered": 5281,
+          "passed": 4343,
+          "rejected": 938,
+          "unknown": 0
+        },
+        {
+          "entered": 4343,
+          "passed": 4343,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4343,
+          "passed": 4343,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4343,
+          "passed": 3548,
+          "rejected": 795,
+          "unknown": 0
+        },
+        {
+          "entered": 3548,
+          "passed": 3548,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "1d46cf3a9c558e6343ee7fc25f92b3ea116d4a5001c5fe76fa28f9237f5984b1",
+      "seconds": 0.4817098369821906
+    },
+    {
+      "part": 23,
+      "sha256": "f6860bd2cd0f932b628f36d2cf095ec8e96acf58443f7601adeff6b845a932d3",
+      "entries": 538209,
+      "generated": 24931,
+      "accepted": 3586,
+      "tag_true": 135473,
+      "tag_unknown": 0,
+      "main_pass": 404889,
+      "main_failed_tag_true": 88569,
+      "ch2_only": 62188,
+      "ch3_only": 61766,
+      "elapsed_ns": 3599967834704,
+      "veto_union_ns": 29559111392,
+      "analysis_exposure_ns": 3570408723312,
+      "pair_cutflow": [
+        {
+          "entered": 24931,
+          "passed": 24931,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24931,
+          "passed": 15084,
+          "rejected": 9847,
+          "unknown": 0
+        },
+        {
+          "entered": 15084,
+          "passed": 15084,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 15084,
+          "passed": 12042,
+          "rejected": 3042,
+          "unknown": 0
+        },
+        {
+          "entered": 12042,
+          "passed": 7477,
+          "rejected": 4565,
+          "unknown": 0
+        },
+        {
+          "entered": 7477,
+          "passed": 7477,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7477,
+          "passed": 5497,
+          "rejected": 1980,
+          "unknown": 0
+        },
+        {
+          "entered": 5497,
+          "passed": 4377,
+          "rejected": 1120,
+          "unknown": 0
+        },
+        {
+          "entered": 4377,
+          "passed": 4377,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4377,
+          "passed": 4377,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4377,
+          "passed": 3586,
+          "rejected": 791,
+          "unknown": 0
+        },
+        {
+          "entered": 3586,
+          "passed": 3586,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "cb43f22d99e33f863be225f076d31f9e316144419d96f2edd12f477ea60d2673",
+      "seconds": 0.5091582000022754
+    },
+    {
+      "part": 24,
+      "sha256": "ba0ed9a298b27ab9c6bc659e89e84516b0b14b4c2e24daeb9428781a4b4c4b1b",
+      "entries": 540894,
+      "generated": 24894,
+      "accepted": 3641,
+      "tag_true": 136164,
+      "tag_unknown": 0,
+      "main_pass": 407095,
+      "main_failed_tag_true": 88790,
+      "ch2_only": 63042,
+      "ch3_only": 61634,
+      "elapsed_ns": 3599954417072,
+      "veto_union_ns": 29726521360,
+      "analysis_exposure_ns": 3570227895712,
+      "pair_cutflow": [
+        {
+          "entered": 24894,
+          "passed": 24894,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24894,
+          "passed": 15004,
+          "rejected": 9890,
+          "unknown": 0
+        },
+        {
+          "entered": 15004,
+          "passed": 15004,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 15004,
+          "passed": 12016,
+          "rejected": 2988,
+          "unknown": 0
+        },
+        {
+          "entered": 12016,
+          "passed": 7290,
+          "rejected": 4726,
+          "unknown": 0
+        },
+        {
+          "entered": 7290,
+          "passed": 7290,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7290,
+          "passed": 5519,
+          "rejected": 1771,
+          "unknown": 0
+        },
+        {
+          "entered": 5519,
+          "passed": 4390,
+          "rejected": 1129,
+          "unknown": 0
+        },
+        {
+          "entered": 4390,
+          "passed": 4390,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4390,
+          "passed": 4390,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4390,
+          "passed": 3641,
+          "rejected": 749,
+          "unknown": 0
+        },
+        {
+          "entered": 3641,
+          "passed": 3641,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "7168c4b573d812a60a73b4c2d4cbd66046620ffd24721a1f565115826a301604",
+      "seconds": 0.45549171199672855
+    },
+    {
+      "part": 25,
+      "sha256": "0d4a383c091ca8c5b88181e3a4f19dab2250c700c43e8d1242f70162191b79e4",
+      "entries": 538676,
+      "generated": 24999,
+      "accepted": 3585,
+      "tag_true": 135828,
+      "tag_unknown": 0,
+      "main_pass": 405172,
+      "main_failed_tag_true": 88722,
+      "ch2_only": 62897,
+      "ch3_only": 61393,
+      "elapsed_ns": 3599958194176,
+      "veto_union_ns": 29649474864,
+      "analysis_exposure_ns": 3570308719312,
+      "pair_cutflow": [
+        {
+          "entered": 24999,
+          "passed": 24999,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24999,
+          "passed": 15022,
+          "rejected": 9977,
+          "unknown": 0
+        },
+        {
+          "entered": 15022,
+          "passed": 15022,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 15022,
+          "passed": 12041,
+          "rejected": 2981,
+          "unknown": 0
+        },
+        {
+          "entered": 12041,
+          "passed": 7475,
+          "rejected": 4566,
+          "unknown": 0
+        },
+        {
+          "entered": 7475,
+          "passed": 7475,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7475,
+          "passed": 5580,
+          "rejected": 1895,
+          "unknown": 0
+        },
+        {
+          "entered": 5580,
+          "passed": 4381,
+          "rejected": 1199,
+          "unknown": 0
+        },
+        {
+          "entered": 4381,
+          "passed": 4381,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4381,
+          "passed": 4381,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4381,
+          "passed": 3585,
+          "rejected": 796,
+          "unknown": 0
+        },
+        {
+          "entered": 3585,
+          "passed": 3585,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "666104a10e258553e3dd3b90e9eb7d75ae18ecc34990ee8e04ef8631e6e653dc",
+      "seconds": 0.4756697510019876
+    },
+    {
+      "part": 26,
+      "sha256": "2116f22099604d52cd915926985e9f303c239137eb210a7f94a79574e9424a1c",
+      "entries": 540148,
+      "generated": 24912,
+      "accepted": 3590,
+      "tag_true": 136482,
+      "tag_unknown": 0,
+      "main_pass": 405868,
+      "main_failed_tag_true": 89337,
+      "ch2_only": 63004,
+      "ch3_only": 62079,
+      "elapsed_ns": 3599973475296,
+      "veto_union_ns": 29799411024,
+      "analysis_exposure_ns": 3570174064272,
+      "pair_cutflow": [
+        {
+          "entered": 24912,
+          "passed": 24912,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24912,
+          "passed": 14969,
+          "rejected": 9943,
+          "unknown": 0
+        },
+        {
+          "entered": 14969,
+          "passed": 14969,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14969,
+          "passed": 12045,
+          "rejected": 2924,
+          "unknown": 0
+        },
+        {
+          "entered": 12045,
+          "passed": 7387,
+          "rejected": 4658,
+          "unknown": 0
+        },
+        {
+          "entered": 7387,
+          "passed": 7387,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7387,
+          "passed": 5493,
+          "rejected": 1894,
+          "unknown": 0
+        },
+        {
+          "entered": 5493,
+          "passed": 4403,
+          "rejected": 1090,
+          "unknown": 0
+        },
+        {
+          "entered": 4403,
+          "passed": 4403,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4403,
+          "passed": 4403,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4403,
+          "passed": 3590,
+          "rejected": 813,
+          "unknown": 0
+        },
+        {
+          "entered": 3590,
+          "passed": 3590,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "307121ed195012b3c89591d5bfa3ad47ba6a722086e517c33dc77e1435345f31",
+      "seconds": 0.48631786298938096
+    },
+    {
+      "part": 27,
+      "sha256": "c63c383493e4320d853100a03976ebd8bb7f96694e52e9c759f9ab1040602510",
+      "entries": 540605,
+      "generated": 24028,
+      "accepted": 3568,
+      "tag_true": 136056,
+      "tag_unknown": 0,
+      "main_pass": 406624,
+      "main_failed_tag_true": 88787,
+      "ch2_only": 63068,
+      "ch3_only": 61589,
+      "elapsed_ns": 3599941603792,
+      "veto_union_ns": 29710830688,
+      "analysis_exposure_ns": 3570230773104,
+      "pair_cutflow": [
+        {
+          "entered": 24028,
+          "passed": 24028,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24028,
+          "passed": 14384,
+          "rejected": 9644,
+          "unknown": 0
+        },
+        {
+          "entered": 14384,
+          "passed": 14384,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14384,
+          "passed": 11517,
+          "rejected": 2867,
+          "unknown": 0
+        },
+        {
+          "entered": 11517,
+          "passed": 6978,
+          "rejected": 4539,
+          "unknown": 0
+        },
+        {
+          "entered": 6978,
+          "passed": 6978,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 6978,
+          "passed": 5165,
+          "rejected": 1813,
+          "unknown": 0
+        },
+        {
+          "entered": 5165,
+          "passed": 4329,
+          "rejected": 836,
+          "unknown": 0
+        },
+        {
+          "entered": 4329,
+          "passed": 4329,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4329,
+          "passed": 4329,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4329,
+          "passed": 3568,
+          "rejected": 761,
+          "unknown": 0
+        },
+        {
+          "entered": 3568,
+          "passed": 3568,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "bc23bc5d7d6dc955e51e841c127ecfbe947272c3cbb276b9a8108d3276f6a797",
+      "seconds": 0.48122317998786457
+    },
+    {
+      "part": 28,
+      "sha256": "b9dfd885f5b447173441c9e1459131bbe0ecfe78e38522bea71e23e0d3a0c32e",
+      "entries": 541027,
+      "generated": 24571,
+      "accepted": 3507,
+      "tag_true": 136240,
+      "tag_unknown": 0,
+      "main_pass": 406830,
+      "main_failed_tag_true": 89081,
+      "ch2_only": 62883,
+      "ch3_only": 61989,
+      "elapsed_ns": 3599967303504,
+      "veto_union_ns": 29744023040,
+      "analysis_exposure_ns": 3570223280464,
+      "pair_cutflow": [
+        {
+          "entered": 24571,
+          "passed": 24571,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24571,
+          "passed": 14711,
+          "rejected": 9860,
+          "unknown": 0
+        },
+        {
+          "entered": 14711,
+          "passed": 14711,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14711,
+          "passed": 11862,
+          "rejected": 2849,
+          "unknown": 0
+        },
+        {
+          "entered": 11862,
+          "passed": 7221,
+          "rejected": 4641,
+          "unknown": 0
+        },
+        {
+          "entered": 7221,
+          "passed": 7221,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7221,
+          "passed": 5323,
+          "rejected": 1898,
+          "unknown": 0
+        },
+        {
+          "entered": 5323,
+          "passed": 4324,
+          "rejected": 999,
+          "unknown": 0
+        },
+        {
+          "entered": 4324,
+          "passed": 4324,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4324,
+          "passed": 4324,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4324,
+          "passed": 3507,
+          "rejected": 817,
+          "unknown": 0
+        },
+        {
+          "entered": 3507,
+          "passed": 3507,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "c4b2d34e20760a1e7e59da2c15017722e480b952b700e2b3e1af37907cb0c520",
+      "seconds": 0.48178383099730127
+    },
+    {
+      "part": 29,
+      "sha256": "a03536c6a7fb5e008226fc0478784822617da0f29deb814ffdb5b28d710b7177",
+      "entries": 542018,
+      "generated": 24210,
+      "accepted": 3589,
+      "tag_true": 137376,
+      "tag_unknown": 0,
+      "main_pass": 407064,
+      "main_failed_tag_true": 89530,
+      "ch2_only": 63368,
+      "ch3_only": 62389,
+      "elapsed_ns": 3599931227984,
+      "veto_union_ns": 29993729808,
+      "analysis_exposure_ns": 3569937498176,
+      "pair_cutflow": [
+        {
+          "entered": 24210,
+          "passed": 24210,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24210,
+          "passed": 14285,
+          "rejected": 9925,
+          "unknown": 0
+        },
+        {
+          "entered": 14285,
+          "passed": 14285,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14285,
+          "passed": 11421,
+          "rejected": 2864,
+          "unknown": 0
+        },
+        {
+          "entered": 11421,
+          "passed": 6937,
+          "rejected": 4484,
+          "unknown": 0
+        },
+        {
+          "entered": 6937,
+          "passed": 6937,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 6937,
+          "passed": 5222,
+          "rejected": 1715,
+          "unknown": 0
+        },
+        {
+          "entered": 5222,
+          "passed": 4344,
+          "rejected": 878,
+          "unknown": 0
+        },
+        {
+          "entered": 4344,
+          "passed": 4344,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4344,
+          "passed": 4344,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4344,
+          "passed": 3589,
+          "rejected": 755,
+          "unknown": 0
+        },
+        {
+          "entered": 3589,
+          "passed": 3589,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "554ec2377b1bacc209448a488e4086da07226485a9aee60df76a7d020f797db7",
+      "seconds": 0.4539279940072447
+    },
+    {
+      "part": 30,
+      "sha256": "2241f4ad0ae34967a005db8cfb412a2b0ab9d7f26abe87311f8cd623ddf5986d",
+      "entries": 540607,
+      "generated": 24367,
+      "accepted": 3603,
+      "tag_true": 137036,
+      "tag_unknown": 0,
+      "main_pass": 405795,
+      "main_failed_tag_true": 89632,
+      "ch2_only": 63271,
+      "ch3_only": 62333,
+      "elapsed_ns": 3599974255328,
+      "veto_union_ns": 29913387664,
+      "analysis_exposure_ns": 3570060867664,
+      "pair_cutflow": [
+        {
+          "entered": 24367,
+          "passed": 24367,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24367,
+          "passed": 14547,
+          "rejected": 9820,
+          "unknown": 0
+        },
+        {
+          "entered": 14547,
+          "passed": 14547,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14547,
+          "passed": 11641,
+          "rejected": 2906,
+          "unknown": 0
+        },
+        {
+          "entered": 11641,
+          "passed": 7033,
+          "rejected": 4608,
+          "unknown": 0
+        },
+        {
+          "entered": 7033,
+          "passed": 7033,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7033,
+          "passed": 5312,
+          "rejected": 1721,
+          "unknown": 0
+        },
+        {
+          "entered": 5312,
+          "passed": 4387,
+          "rejected": 925,
+          "unknown": 0
+        },
+        {
+          "entered": 4387,
+          "passed": 4387,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4387,
+          "passed": 4387,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4387,
+          "passed": 3603,
+          "rejected": 784,
+          "unknown": 0
+        },
+        {
+          "entered": 3603,
+          "passed": 3603,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "b40229574a86da05f46c75cf1b2f1c1e2131f54086f4adeb1ed533dae9e5f5af",
+      "seconds": 0.4810147720272653
+    },
+    {
+      "part": 31,
+      "sha256": "f61a0f4cf795344c7095382f6b7fb8697c82328536a762f8dd06744115e0cff1",
+      "entries": 541341,
+      "generated": 24260,
+      "accepted": 3589,
+      "tag_true": 137634,
+      "tag_unknown": 0,
+      "main_pass": 406292,
+      "main_failed_tag_true": 89768,
+      "ch2_only": 63485,
+      "ch3_only": 62628,
+      "elapsed_ns": 3599949818720,
+      "veto_union_ns": 30057350688,
+      "analysis_exposure_ns": 3569892468032,
+      "pair_cutflow": [
+        {
+          "entered": 24260,
+          "passed": 24260,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24260,
+          "passed": 14596,
+          "rejected": 9664,
+          "unknown": 0
+        },
+        {
+          "entered": 14596,
+          "passed": 14596,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14596,
+          "passed": 11660,
+          "rejected": 2936,
+          "unknown": 0
+        },
+        {
+          "entered": 11660,
+          "passed": 7116,
+          "rejected": 4544,
+          "unknown": 0
+        },
+        {
+          "entered": 7116,
+          "passed": 7116,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7116,
+          "passed": 5301,
+          "rejected": 1815,
+          "unknown": 0
+        },
+        {
+          "entered": 5301,
+          "passed": 4412,
+          "rejected": 889,
+          "unknown": 0
+        },
+        {
+          "entered": 4412,
+          "passed": 4412,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4412,
+          "passed": 4412,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4412,
+          "passed": 3589,
+          "rejected": 823,
+          "unknown": 0
+        },
+        {
+          "entered": 3589,
+          "passed": 3589,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "e6986fb39948b4ad3dcd160f181062300c5f908e5cb33a1bcd1b6a75312ba50e",
+      "seconds": 0.4589241479989141
+    },
+    {
+      "part": 32,
+      "sha256": "e89184a9cc8293776bc9a52ad5256dce783e9aa15c3befb14e6580b647262c07",
+      "entries": 539755,
+      "generated": 24509,
+      "accepted": 3670,
+      "tag_true": 137361,
+      "tag_unknown": 0,
+      "main_pass": 404900,
+      "main_failed_tag_true": 89728,
+      "ch2_only": 63250,
+      "ch3_only": 62430,
+      "elapsed_ns": 3599959673760,
+      "veto_union_ns": 29987879632,
+      "analysis_exposure_ns": 3569971794128,
+      "pair_cutflow": [
+        {
+          "entered": 24509,
+          "passed": 24509,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24509,
+          "passed": 14432,
+          "rejected": 10077,
+          "unknown": 0
+        },
+        {
+          "entered": 14432,
+          "passed": 14432,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14432,
+          "passed": 11638,
+          "rejected": 2794,
+          "unknown": 0
+        },
+        {
+          "entered": 11638,
+          "passed": 7133,
+          "rejected": 4505,
+          "unknown": 0
+        },
+        {
+          "entered": 7133,
+          "passed": 7133,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7133,
+          "passed": 5336,
+          "rejected": 1797,
+          "unknown": 0
+        },
+        {
+          "entered": 5336,
+          "passed": 4453,
+          "rejected": 883,
+          "unknown": 0
+        },
+        {
+          "entered": 4453,
+          "passed": 4453,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4453,
+          "passed": 4453,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4453,
+          "passed": 3670,
+          "rejected": 783,
+          "unknown": 0
+        },
+        {
+          "entered": 3670,
+          "passed": 3670,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "dfda2f60414851e2047f1214bcbd62b8d5f3c706ff383602601725b84a3ccf25",
+      "seconds": 0.4856088240048848
+    },
+    {
+      "part": 33,
+      "sha256": "6a5d2ad88d44fa0631c8049ca1cc33bbceb8c16fe36f9d0106c8decde93f04b0",
+      "entries": 542721,
+      "generated": 24821,
+      "accepted": 3594,
+      "tag_true": 137417,
+      "tag_unknown": 0,
+      "main_pass": 407909,
+      "main_failed_tag_true": 89547,
+      "ch2_only": 63412,
+      "ch3_only": 62429,
+      "elapsed_ns": 3599974480032,
+      "veto_union_ns": 30010818704,
+      "analysis_exposure_ns": 3569963661328,
+      "pair_cutflow": [
+        {
+          "entered": 24821,
+          "passed": 24821,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24821,
+          "passed": 14986,
+          "rejected": 9835,
+          "unknown": 0
+        },
+        {
+          "entered": 14986,
+          "passed": 14986,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14986,
+          "passed": 11865,
+          "rejected": 3121,
+          "unknown": 0
+        },
+        {
+          "entered": 11865,
+          "passed": 7284,
+          "rejected": 4581,
+          "unknown": 0
+        },
+        {
+          "entered": 7284,
+          "passed": 7284,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7284,
+          "passed": 5506,
+          "rejected": 1778,
+          "unknown": 0
+        },
+        {
+          "entered": 5506,
+          "passed": 4499,
+          "rejected": 1007,
+          "unknown": 0
+        },
+        {
+          "entered": 4499,
+          "passed": 4499,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4499,
+          "passed": 4499,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4499,
+          "passed": 3594,
+          "rejected": 905,
+          "unknown": 0
+        },
+        {
+          "entered": 3594,
+          "passed": 3594,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "a90b5dca49b2d3acb0fb288794a7f6800cf2b9fe85094e9dfdd93095461e12a9",
+      "seconds": 0.4821797469921876
+    },
+    {
+      "part": 34,
+      "sha256": "80a9454c7107674644d0bfae997b8314dcbe132995463c99d019c3948668c958",
+      "entries": 539191,
+      "generated": 24990,
+      "accepted": 3550,
+      "tag_true": 136627,
+      "tag_unknown": 0,
+      "main_pass": 405231,
+      "main_failed_tag_true": 88934,
+      "ch2_only": 62925,
+      "ch3_only": 62071,
+      "elapsed_ns": 3599976208512,
+      "veto_union_ns": 29834404208,
+      "analysis_exposure_ns": 3570141804304,
+      "pair_cutflow": [
+        {
+          "entered": 24990,
+          "passed": 24990,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24990,
+          "passed": 14869,
+          "rejected": 10121,
+          "unknown": 0
+        },
+        {
+          "entered": 14869,
+          "passed": 14869,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14869,
+          "passed": 11926,
+          "rejected": 2943,
+          "unknown": 0
+        },
+        {
+          "entered": 11926,
+          "passed": 7261,
+          "rejected": 4665,
+          "unknown": 0
+        },
+        {
+          "entered": 7261,
+          "passed": 7261,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7261,
+          "passed": 5491,
+          "rejected": 1770,
+          "unknown": 0
+        },
+        {
+          "entered": 5491,
+          "passed": 4370,
+          "rejected": 1121,
+          "unknown": 0
+        },
+        {
+          "entered": 4370,
+          "passed": 4370,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4370,
+          "passed": 4370,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4370,
+          "passed": 3550,
+          "rejected": 820,
+          "unknown": 0
+        },
+        {
+          "entered": 3550,
+          "passed": 3550,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "86e6f5c3ad31ba63b28695a6d5e8275569ea2aa576b2eee747cade04b5af21eb",
+      "seconds": 0.4653853269992396
+    },
+    {
+      "part": 35,
+      "sha256": "e28b2dcd4021239667d2e3e5289d68da47eb6788734de81086258b4e638dfca6",
+      "entries": 539496,
+      "generated": 23719,
+      "accepted": 3476,
+      "tag_true": 136447,
+      "tag_unknown": 0,
+      "main_pass": 405610,
+      "main_failed_tag_true": 89028,
+      "ch2_only": 62943,
+      "ch3_only": 61952,
+      "elapsed_ns": 3599960877792,
+      "veto_union_ns": 29797080800,
+      "analysis_exposure_ns": 3570163796992,
+      "pair_cutflow": [
+        {
+          "entered": 23719,
+          "passed": 23719,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 23719,
+          "passed": 14305,
+          "rejected": 9414,
+          "unknown": 0
+        },
+        {
+          "entered": 14305,
+          "passed": 14305,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14305,
+          "passed": 11412,
+          "rejected": 2893,
+          "unknown": 0
+        },
+        {
+          "entered": 11412,
+          "passed": 6793,
+          "rejected": 4619,
+          "unknown": 0
+        },
+        {
+          "entered": 6793,
+          "passed": 6793,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 6793,
+          "passed": 5086,
+          "rejected": 1707,
+          "unknown": 0
+        },
+        {
+          "entered": 5086,
+          "passed": 4261,
+          "rejected": 825,
+          "unknown": 0
+        },
+        {
+          "entered": 4261,
+          "passed": 4261,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4261,
+          "passed": 4261,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4261,
+          "passed": 3476,
+          "rejected": 785,
+          "unknown": 0
+        },
+        {
+          "entered": 3476,
+          "passed": 3476,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "f14e615788f118a93623413146a60499f783ba5d095d964c446149f44fb6ba72",
+      "seconds": 0.49359745599213056
+    },
+    {
+      "part": 36,
+      "sha256": "d0e9aab1933cb13acf4f2b33544d4923e71dacfa534934b609926fdb2cb1f467",
+      "entries": 539298,
+      "generated": 24510,
+      "accepted": 3552,
+      "tag_true": 137135,
+      "tag_unknown": 0,
+      "main_pass": 405006,
+      "main_failed_tag_true": 89368,
+      "ch2_only": 63263,
+      "ch3_only": 62266,
+      "elapsed_ns": 3599973076624,
+      "veto_union_ns": 29943463120,
+      "analysis_exposure_ns": 3570029613504,
+      "pair_cutflow": [
+        {
+          "entered": 24510,
+          "passed": 24510,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24510,
+          "passed": 14634,
+          "rejected": 9876,
+          "unknown": 0
+        },
+        {
+          "entered": 14634,
+          "passed": 14634,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14634,
+          "passed": 11694,
+          "rejected": 2940,
+          "unknown": 0
+        },
+        {
+          "entered": 11694,
+          "passed": 7054,
+          "rejected": 4640,
+          "unknown": 0
+        },
+        {
+          "entered": 7054,
+          "passed": 7054,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7054,
+          "passed": 5333,
+          "rejected": 1721,
+          "unknown": 0
+        },
+        {
+          "entered": 5333,
+          "passed": 4318,
+          "rejected": 1015,
+          "unknown": 0
+        },
+        {
+          "entered": 4318,
+          "passed": 4318,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4318,
+          "passed": 4318,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4318,
+          "passed": 3552,
+          "rejected": 766,
+          "unknown": 0
+        },
+        {
+          "entered": 3552,
+          "passed": 3552,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "61bb02df27b25fc9e9ea8ea615c638eaaaae63a104c904cd57b6c3402a12b31e",
+      "seconds": 0.4700417169951834
+    },
+    {
+      "part": 37,
+      "sha256": "ecd325a3fd7fdb24439c870986ed45417a461036bbec8c5c0bbdfa8ca7eea5e1",
+      "entries": 538521,
+      "generated": 24257,
+      "accepted": 3527,
+      "tag_true": 136297,
+      "tag_unknown": 0,
+      "main_pass": 404626,
+      "main_failed_tag_true": 88856,
+      "ch2_only": 62652,
+      "ch3_only": 62092,
+      "elapsed_ns": 3599959912848,
+      "veto_union_ns": 29770709648,
+      "analysis_exposure_ns": 3570189203200,
+      "pair_cutflow": [
+        {
+          "entered": 24257,
+          "passed": 24257,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24257,
+          "passed": 14543,
+          "rejected": 9714,
+          "unknown": 0
+        },
+        {
+          "entered": 14543,
+          "passed": 14543,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14543,
+          "passed": 11688,
+          "rejected": 2855,
+          "unknown": 0
+        },
+        {
+          "entered": 11688,
+          "passed": 7112,
+          "rejected": 4576,
+          "unknown": 0
+        },
+        {
+          "entered": 7112,
+          "passed": 7112,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7112,
+          "passed": 5392,
+          "rejected": 1720,
+          "unknown": 0
+        },
+        {
+          "entered": 5392,
+          "passed": 4423,
+          "rejected": 969,
+          "unknown": 0
+        },
+        {
+          "entered": 4423,
+          "passed": 4423,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4423,
+          "passed": 4423,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4423,
+          "passed": 3527,
+          "rejected": 896,
+          "unknown": 0
+        },
+        {
+          "entered": 3527,
+          "passed": 3527,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "9a135aa7b3b28b8a7a48d615ffd322fdb1a7e0dd56bbc71775dadb2a5baba92d",
+      "seconds": 0.48921466097817756
+    },
+    {
+      "part": 38,
+      "sha256": "9bc7de5ded0aa99b461e89ba415c1db5b3a6aefe6acb199618a95d67ec0c7e0d",
+      "entries": 538447,
+      "generated": 24550,
+      "accepted": 3586,
+      "tag_true": 136376,
+      "tag_unknown": 0,
+      "main_pass": 404192,
+      "main_failed_tag_true": 88936,
+      "ch2_only": 62889,
+      "ch3_only": 62153,
+      "elapsed_ns": 3599949503024,
+      "veto_union_ns": 29770454592,
+      "analysis_exposure_ns": 3570179048432,
+      "pair_cutflow": [
+        {
+          "entered": 24550,
+          "passed": 24550,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24550,
+          "passed": 14495,
+          "rejected": 10055,
+          "unknown": 0
+        },
+        {
+          "entered": 14495,
+          "passed": 14495,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14495,
+          "passed": 11616,
+          "rejected": 2879,
+          "unknown": 0
+        },
+        {
+          "entered": 11616,
+          "passed": 7062,
+          "rejected": 4554,
+          "unknown": 0
+        },
+        {
+          "entered": 7062,
+          "passed": 7062,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7062,
+          "passed": 5299,
+          "rejected": 1763,
+          "unknown": 0
+        },
+        {
+          "entered": 5299,
+          "passed": 4384,
+          "rejected": 915,
+          "unknown": 0
+        },
+        {
+          "entered": 4384,
+          "passed": 4384,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4384,
+          "passed": 4384,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4384,
+          "passed": 3586,
+          "rejected": 798,
+          "unknown": 0
+        },
+        {
+          "entered": 3586,
+          "passed": 3586,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "0904718956308b04f5c951e1ee0a733e88c6937b77ed2c70e896c7f0d1805c3a",
+      "seconds": 0.4871860569983255
+    },
+    {
+      "part": 39,
+      "sha256": "c505cce926f8ffe41e5c301a2ac5af11241281129da19d98d4de224c4a7ae93d",
+      "entries": 539685,
+      "generated": 24331,
+      "accepted": 3532,
+      "tag_true": 136611,
+      "tag_unknown": 0,
+      "main_pass": 405606,
+      "main_failed_tag_true": 89027,
+      "ch2_only": 63167,
+      "ch3_only": 61967,
+      "elapsed_ns": 3599957718368,
+      "veto_union_ns": 29831774912,
+      "analysis_exposure_ns": 3570125943456,
+      "pair_cutflow": [
+        {
+          "entered": 24331,
+          "passed": 24331,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24331,
+          "passed": 14502,
+          "rejected": 9829,
+          "unknown": 0
+        },
+        {
+          "entered": 14502,
+          "passed": 14502,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14502,
+          "passed": 11514,
+          "rejected": 2988,
+          "unknown": 0
+        },
+        {
+          "entered": 11514,
+          "passed": 7001,
+          "rejected": 4513,
+          "unknown": 0
+        },
+        {
+          "entered": 7001,
+          "passed": 7001,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7001,
+          "passed": 5285,
+          "rejected": 1716,
+          "unknown": 0
+        },
+        {
+          "entered": 5285,
+          "passed": 4406,
+          "rejected": 879,
+          "unknown": 0
+        },
+        {
+          "entered": 4406,
+          "passed": 4406,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4406,
+          "passed": 4406,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4406,
+          "passed": 3532,
+          "rejected": 874,
+          "unknown": 0
+        },
+        {
+          "entered": 3532,
+          "passed": 3532,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "d5df9b31c202f217d70a2fa3af59dc0a701190660900743cbe9bc3d6a6e14934",
+      "seconds": 0.45481105797807686
+    },
+    {
+      "part": 40,
+      "sha256": "d27d915fa164352446f08a2ec928aedf3e1e8f05dbc6434181c7c67d9b64ed96",
+      "entries": 538214,
+      "generated": 24781,
+      "accepted": 3564,
+      "tag_true": 136470,
+      "tag_unknown": 0,
+      "main_pass": 404287,
+      "main_failed_tag_true": 88995,
+      "ch2_only": 62747,
+      "ch3_only": 62210,
+      "elapsed_ns": 3599972418976,
+      "veto_union_ns": 29793064768,
+      "analysis_exposure_ns": 3570179354208,
+      "pair_cutflow": [
+        {
+          "entered": 24781,
+          "passed": 24781,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24781,
+          "passed": 14823,
+          "rejected": 9958,
+          "unknown": 0
+        },
+        {
+          "entered": 14823,
+          "passed": 14823,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14823,
+          "passed": 11813,
+          "rejected": 3010,
+          "unknown": 0
+        },
+        {
+          "entered": 11813,
+          "passed": 7342,
+          "rejected": 4471,
+          "unknown": 0
+        },
+        {
+          "entered": 7342,
+          "passed": 7342,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7342,
+          "passed": 5514,
+          "rejected": 1828,
+          "unknown": 0
+        },
+        {
+          "entered": 5514,
+          "passed": 4464,
+          "rejected": 1050,
+          "unknown": 0
+        },
+        {
+          "entered": 4464,
+          "passed": 4464,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4464,
+          "passed": 4464,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4464,
+          "passed": 3564,
+          "rejected": 900,
+          "unknown": 0
+        },
+        {
+          "entered": 3564,
+          "passed": 3564,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "2bb74a1a2b78be1c13aa3711d4f7546049f03c0b99a4fa09b88027af9f771eab",
+      "seconds": 0.4926760960079264
+    },
+    {
+      "part": 41,
+      "sha256": "e54298e76dcec6b8e943403abc42dd7b6bfab73de5a68bd9272d607d9f20b771",
+      "entries": 540955,
+      "generated": 24701,
+      "accepted": 3656,
+      "tag_true": 136764,
+      "tag_unknown": 0,
+      "main_pass": 406523,
+      "main_failed_tag_true": 89244,
+      "ch2_only": 63236,
+      "ch3_only": 61946,
+      "elapsed_ns": 3599965966672,
+      "veto_union_ns": 29854927504,
+      "analysis_exposure_ns": 3570111039168,
+      "pair_cutflow": [
+        {
+          "entered": 24701,
+          "passed": 24701,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24701,
+          "passed": 14749,
+          "rejected": 9952,
+          "unknown": 0
+        },
+        {
+          "entered": 14749,
+          "passed": 14749,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14749,
+          "passed": 11880,
+          "rejected": 2869,
+          "unknown": 0
+        },
+        {
+          "entered": 11880,
+          "passed": 7312,
+          "rejected": 4568,
+          "unknown": 0
+        },
+        {
+          "entered": 7312,
+          "passed": 7312,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7312,
+          "passed": 5527,
+          "rejected": 1785,
+          "unknown": 0
+        },
+        {
+          "entered": 5527,
+          "passed": 4504,
+          "rejected": 1023,
+          "unknown": 0
+        },
+        {
+          "entered": 4504,
+          "passed": 4504,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4504,
+          "passed": 4504,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4504,
+          "passed": 3656,
+          "rejected": 848,
+          "unknown": 0
+        },
+        {
+          "entered": 3656,
+          "passed": 3656,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "78eace5a7bc0cb26bf1f1104932ab72865e7423beb4b2edb51f8a68fa4c6c6a1",
+      "seconds": 0.4711029730096925
+    },
+    {
+      "part": 42,
+      "sha256": "7e1b1e0f79e26ae6d1b74c91cb55c9a37e7f375b9e3a25f85b9f348df7bf35d5",
+      "entries": 540436,
+      "generated": 25035,
+      "accepted": 3662,
+      "tag_true": 136785,
+      "tag_unknown": 0,
+      "main_pass": 406290,
+      "main_failed_tag_true": 89226,
+      "ch2_only": 63134,
+      "ch3_only": 62127,
+      "elapsed_ns": 3599967895696,
+      "veto_union_ns": 29867088192,
+      "analysis_exposure_ns": 3570100807504,
+      "pair_cutflow": [
+        {
+          "entered": 25035,
+          "passed": 25035,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 25035,
+          "passed": 14905,
+          "rejected": 10130,
+          "unknown": 0
+        },
+        {
+          "entered": 14905,
+          "passed": 14905,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14905,
+          "passed": 11933,
+          "rejected": 2972,
+          "unknown": 0
+        },
+        {
+          "entered": 11933,
+          "passed": 7367,
+          "rejected": 4566,
+          "unknown": 0
+        },
+        {
+          "entered": 7367,
+          "passed": 7367,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7367,
+          "passed": 5535,
+          "rejected": 1832,
+          "unknown": 0
+        },
+        {
+          "entered": 5535,
+          "passed": 4457,
+          "rejected": 1078,
+          "unknown": 0
+        },
+        {
+          "entered": 4457,
+          "passed": 4457,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4457,
+          "passed": 4457,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4457,
+          "passed": 3662,
+          "rejected": 795,
+          "unknown": 0
+        },
+        {
+          "entered": 3662,
+          "passed": 3662,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "d3fe144d3a28acc0830efd847644368565fda6a8b06fc2e4f810cf7e90ee9108",
+      "seconds": 0.5042898579849862
+    },
+    {
+      "part": 43,
+      "sha256": "b931b5755c7e4d315221a2d57f88b382bd750eecf178d65a2f5a32341fb6a651",
+      "entries": 538962,
+      "generated": 25497,
+      "accepted": 3562,
+      "tag_true": 135810,
+      "tag_unknown": 0,
+      "main_pass": 405075,
+      "main_failed_tag_true": 88911,
+      "ch2_only": 62299,
+      "ch3_only": 62140,
+      "elapsed_ns": 3599969212720,
+      "veto_union_ns": 29647907216,
+      "analysis_exposure_ns": 3570321305504,
+      "pair_cutflow": [
+        {
+          "entered": 25497,
+          "passed": 25497,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 25497,
+          "passed": 15386,
+          "rejected": 10111,
+          "unknown": 0
+        },
+        {
+          "entered": 15386,
+          "passed": 15386,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 15386,
+          "passed": 12162,
+          "rejected": 3224,
+          "unknown": 0
+        },
+        {
+          "entered": 12162,
+          "passed": 7417,
+          "rejected": 4745,
+          "unknown": 0
+        },
+        {
+          "entered": 7417,
+          "passed": 7417,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7417,
+          "passed": 5589,
+          "rejected": 1828,
+          "unknown": 0
+        },
+        {
+          "entered": 5589,
+          "passed": 4454,
+          "rejected": 1135,
+          "unknown": 0
+        },
+        {
+          "entered": 4454,
+          "passed": 4454,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4454,
+          "passed": 4454,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4454,
+          "passed": 3562,
+          "rejected": 892,
+          "unknown": 0
+        },
+        {
+          "entered": 3562,
+          "passed": 3562,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "06003bb5695afa99622df309716fafe0d378a8e279683c106c164de0b0c80914",
+      "seconds": 0.4580365550064016
+    },
+    {
+      "part": 44,
+      "sha256": "26cbc6eda37444034495f4d0fcfac411d1cb86dcdfcd120f23db2a34a54d86d3",
+      "entries": 537835,
+      "generated": 24683,
+      "accepted": 3497,
+      "tag_true": 136277,
+      "tag_unknown": 0,
+      "main_pass": 402992,
+      "main_failed_tag_true": 89339,
+      "ch2_only": 62918,
+      "ch3_only": 62116,
+      "elapsed_ns": 3599970619328,
+      "veto_union_ns": 29746844880,
+      "analysis_exposure_ns": 3570223774448,
+      "pair_cutflow": [
+        {
+          "entered": 24683,
+          "passed": 24683,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24683,
+          "passed": 14801,
+          "rejected": 9882,
+          "unknown": 0
+        },
+        {
+          "entered": 14801,
+          "passed": 14801,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14801,
+          "passed": 11816,
+          "rejected": 2985,
+          "unknown": 0
+        },
+        {
+          "entered": 11816,
+          "passed": 7175,
+          "rejected": 4641,
+          "unknown": 0
+        },
+        {
+          "entered": 7175,
+          "passed": 7175,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7175,
+          "passed": 5311,
+          "rejected": 1864,
+          "unknown": 0
+        },
+        {
+          "entered": 5311,
+          "passed": 4365,
+          "rejected": 946,
+          "unknown": 0
+        },
+        {
+          "entered": 4365,
+          "passed": 4365,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4365,
+          "passed": 4365,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4365,
+          "passed": 3497,
+          "rejected": 868,
+          "unknown": 0
+        },
+        {
+          "entered": 3497,
+          "passed": 3497,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "53a96d2a86cbfbef3014eabe39c21fd0e63e330fa7fab0b76db78f47b11396f7",
+      "seconds": 0.4827290469838772
+    },
+    {
+      "part": 45,
+      "sha256": "1bdecd758f1eb8cf8aa722b11efaec4f7610d52328a6f27efe6c7c0bff2d6934",
+      "entries": 538378,
+      "generated": 24350,
+      "accepted": 3567,
+      "tag_true": 136531,
+      "tag_unknown": 0,
+      "main_pass": 403574,
+      "main_failed_tag_true": 89448,
+      "ch2_only": 63223,
+      "ch3_only": 61914,
+      "elapsed_ns": 3599973764080,
+      "veto_union_ns": 29798052480,
+      "analysis_exposure_ns": 3570175711600,
+      "pair_cutflow": [
+        {
+          "entered": 24350,
+          "passed": 24350,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24350,
+          "passed": 14427,
+          "rejected": 9923,
+          "unknown": 0
+        },
+        {
+          "entered": 14427,
+          "passed": 14427,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14427,
+          "passed": 11613,
+          "rejected": 2814,
+          "unknown": 0
+        },
+        {
+          "entered": 11613,
+          "passed": 7149,
+          "rejected": 4464,
+          "unknown": 0
+        },
+        {
+          "entered": 7149,
+          "passed": 7149,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7149,
+          "passed": 5341,
+          "rejected": 1808,
+          "unknown": 0
+        },
+        {
+          "entered": 5341,
+          "passed": 4393,
+          "rejected": 948,
+          "unknown": 0
+        },
+        {
+          "entered": 4393,
+          "passed": 4393,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4393,
+          "passed": 4393,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4393,
+          "passed": 3567,
+          "rejected": 826,
+          "unknown": 0
+        },
+        {
+          "entered": 3567,
+          "passed": 3567,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "54c115dbc300e625372bb809e01fb4990edc84277caf8b3e0ed62bd9a1e0da03",
+      "seconds": 0.4789267409942113
+    },
+    {
+      "part": 46,
+      "sha256": "964b0eacf1e935bb3b8dc83e9a885d9745ae1e2ec7f27c8d6832417759ee26a8",
+      "entries": 538720,
+      "generated": 24434,
+      "accepted": 3623,
+      "tag_true": 136910,
+      "tag_unknown": 0,
+      "main_pass": 403945,
+      "main_failed_tag_true": 90039,
+      "ch2_only": 63340,
+      "ch3_only": 62054,
+      "elapsed_ns": 3599962437472,
+      "veto_union_ns": 29895338144,
+      "analysis_exposure_ns": 3570067099328,
+      "pair_cutflow": [
+        {
+          "entered": 24434,
+          "passed": 24434,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24434,
+          "passed": 14742,
+          "rejected": 9692,
+          "unknown": 0
+        },
+        {
+          "entered": 14742,
+          "passed": 14742,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14742,
+          "passed": 11851,
+          "rejected": 2891,
+          "unknown": 0
+        },
+        {
+          "entered": 11851,
+          "passed": 7333,
+          "rejected": 4518,
+          "unknown": 0
+        },
+        {
+          "entered": 7333,
+          "passed": 7333,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7333,
+          "passed": 5602,
+          "rejected": 1731,
+          "unknown": 0
+        },
+        {
+          "entered": 5602,
+          "passed": 4476,
+          "rejected": 1126,
+          "unknown": 0
+        },
+        {
+          "entered": 4476,
+          "passed": 4476,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4476,
+          "passed": 4476,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4476,
+          "passed": 3623,
+          "rejected": 853,
+          "unknown": 0
+        },
+        {
+          "entered": 3623,
+          "passed": 3623,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "ab8854927406b4476a7358e1938a6ab3e2f6566581761d546d3ac8afcf141749",
+      "seconds": 0.4587342749873642
+    },
+    {
+      "part": 47,
+      "sha256": "7bb1a49fab8fc036e96262a7214daa485d974858cf8493b16cc991dc834a5184",
+      "entries": 540951,
+      "generated": 24540,
+      "accepted": 3572,
+      "tag_true": 135824,
+      "tag_unknown": 0,
+      "main_pass": 407216,
+      "main_failed_tag_true": 88720,
+      "ch2_only": 62793,
+      "ch3_only": 61655,
+      "elapsed_ns": 3599960389744,
+      "veto_union_ns": 29642846512,
+      "analysis_exposure_ns": 3570317543232,
+      "pair_cutflow": [
+        {
+          "entered": 24540,
+          "passed": 24540,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24540,
+          "passed": 14550,
+          "rejected": 9990,
+          "unknown": 0
+        },
+        {
+          "entered": 14550,
+          "passed": 14550,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14550,
+          "passed": 11675,
+          "rejected": 2875,
+          "unknown": 0
+        },
+        {
+          "entered": 11675,
+          "passed": 7110,
+          "rejected": 4565,
+          "unknown": 0
+        },
+        {
+          "entered": 7110,
+          "passed": 7110,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7110,
+          "passed": 5394,
+          "rejected": 1716,
+          "unknown": 0
+        },
+        {
+          "entered": 5394,
+          "passed": 4389,
+          "rejected": 1005,
+          "unknown": 0
+        },
+        {
+          "entered": 4389,
+          "passed": 4389,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4389,
+          "passed": 4389,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4389,
+          "passed": 3572,
+          "rejected": 817,
+          "unknown": 0
+        },
+        {
+          "entered": 3572,
+          "passed": 3572,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "10c19c2dc1e005d69723765e33a5ea73b84be23dc7bf19405b89bb3dcde53fd6",
+      "seconds": 0.4886369959858712
+    },
+    {
+      "part": 48,
+      "sha256": "a7eeed87a0f3e771a0bcf77e2ddd8ffb5978dbb0c18d233771857b32009c7522",
+      "entries": 539225,
+      "generated": 24215,
+      "accepted": 3563,
+      "tag_true": 135795,
+      "tag_unknown": 0,
+      "main_pass": 404579,
+      "main_failed_tag_true": 89261,
+      "ch2_only": 62815,
+      "ch3_only": 61764,
+      "elapsed_ns": 3599968818768,
+      "veto_union_ns": 29648268432,
+      "analysis_exposure_ns": 3570320550336,
+      "pair_cutflow": [
+        {
+          "entered": 24215,
+          "passed": 24214,
+          "rejected": 1,
+          "unknown": 0
+        },
+        {
+          "entered": 24214,
+          "passed": 14543,
+          "rejected": 9671,
+          "unknown": 0
+        },
+        {
+          "entered": 14543,
+          "passed": 14543,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14543,
+          "passed": 11745,
+          "rejected": 2798,
+          "unknown": 0
+        },
+        {
+          "entered": 11745,
+          "passed": 7181,
+          "rejected": 4564,
+          "unknown": 0
+        },
+        {
+          "entered": 7181,
+          "passed": 7181,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7181,
+          "passed": 5362,
+          "rejected": 1819,
+          "unknown": 0
+        },
+        {
+          "entered": 5362,
+          "passed": 4410,
+          "rejected": 952,
+          "unknown": 0
+        },
+        {
+          "entered": 4410,
+          "passed": 4410,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4410,
+          "passed": 4410,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4410,
+          "passed": 3563,
+          "rejected": 847,
+          "unknown": 0
+        },
+        {
+          "entered": 3563,
+          "passed": 3563,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "facecd84511a00df57a4c4711e5c027bd8036883e693ffc8f20d0c33b2c72316",
+      "seconds": 0.4658457659825217
+    },
+    {
+      "part": 49,
+      "sha256": "04b1de67776380eb3567f18b804c816d6554640621e4d1f1d0147b7747259c52",
+      "entries": 538903,
+      "generated": 24004,
+      "accepted": 3532,
+      "tag_true": 136093,
+      "tag_unknown": 0,
+      "main_pass": 404455,
+      "main_failed_tag_true": 89256,
+      "ch2_only": 62965,
+      "ch3_only": 61722,
+      "elapsed_ns": 3599971365504,
+      "veto_union_ns": 29710046672,
+      "analysis_exposure_ns": 3570261318832,
+      "pair_cutflow": [
+        {
+          "entered": 24004,
+          "passed": 24004,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24004,
+          "passed": 14158,
+          "rejected": 9846,
+          "unknown": 0
+        },
+        {
+          "entered": 14158,
+          "passed": 14158,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14158,
+          "passed": 11318,
+          "rejected": 2840,
+          "unknown": 0
+        },
+        {
+          "entered": 11318,
+          "passed": 6895,
+          "rejected": 4423,
+          "unknown": 0
+        },
+        {
+          "entered": 6895,
+          "passed": 6895,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 6895,
+          "passed": 5257,
+          "rejected": 1638,
+          "unknown": 0
+        },
+        {
+          "entered": 5257,
+          "passed": 4437,
+          "rejected": 820,
+          "unknown": 0
+        },
+        {
+          "entered": 4437,
+          "passed": 4437,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4437,
+          "passed": 4437,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4437,
+          "passed": 3532,
+          "rejected": 905,
+          "unknown": 0
+        },
+        {
+          "entered": 3532,
+          "passed": 3532,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "65b1095f569f0d12579dfe70a9500bea9cdd2190e22191c620db0af06f2767f1",
+      "seconds": 0.4910483230196405
+    },
+    {
+      "part": 50,
+      "sha256": "295e89eeaa4afee6259940a22bf44a6b53b840ecc7270e93fcd00ac729aa432e",
+      "entries": 539350,
+      "generated": 24670,
+      "accepted": 3607,
+      "tag_true": 136435,
+      "tag_unknown": 0,
+      "main_pass": 404322,
+      "main_failed_tag_true": 89806,
+      "ch2_only": 62862,
+      "ch3_only": 62169,
+      "elapsed_ns": 3599971265632,
+      "veto_union_ns": 29783511328,
+      "analysis_exposure_ns": 3570187754304,
+      "pair_cutflow": [
+        {
+          "entered": 24670,
+          "passed": 24670,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24670,
+          "passed": 14722,
+          "rejected": 9948,
+          "unknown": 0
+        },
+        {
+          "entered": 14722,
+          "passed": 14722,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14722,
+          "passed": 11820,
+          "rejected": 2902,
+          "unknown": 0
+        },
+        {
+          "entered": 11820,
+          "passed": 7238,
+          "rejected": 4582,
+          "unknown": 0
+        },
+        {
+          "entered": 7238,
+          "passed": 7238,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7238,
+          "passed": 5487,
+          "rejected": 1751,
+          "unknown": 0
+        },
+        {
+          "entered": 5487,
+          "passed": 4417,
+          "rejected": 1070,
+          "unknown": 0
+        },
+        {
+          "entered": 4417,
+          "passed": 4417,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4417,
+          "passed": 4417,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4417,
+          "passed": 3607,
+          "rejected": 810,
+          "unknown": 0
+        },
+        {
+          "entered": 3607,
+          "passed": 3607,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "081a24fe11c03a52cf55dfa4902cf49813e01a6f8486825ba8bbe381516af2cc",
+      "seconds": 0.4700702079862822
+    },
+    {
+      "part": 51,
+      "sha256": "6f4302ee312521baab0dde8f0013ed8ba004cec5c4737dfdbf24e16aefb66e9e",
+      "entries": 541007,
+      "generated": 24413,
+      "accepted": 3594,
+      "tag_true": 136760,
+      "tag_unknown": 0,
+      "main_pass": 405801,
+      "main_failed_tag_true": 89626,
+      "ch2_only": 62996,
+      "ch3_only": 62231,
+      "elapsed_ns": 3599970001328,
+      "veto_union_ns": 29861426288,
+      "analysis_exposure_ns": 3570108575040,
+      "pair_cutflow": [
+        {
+          "entered": 24413,
+          "passed": 24413,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24413,
+          "passed": 14586,
+          "rejected": 9827,
+          "unknown": 0
+        },
+        {
+          "entered": 14586,
+          "passed": 14586,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14586,
+          "passed": 11616,
+          "rejected": 2970,
+          "unknown": 0
+        },
+        {
+          "entered": 11616,
+          "passed": 7151,
+          "rejected": 4465,
+          "unknown": 0
+        },
+        {
+          "entered": 7151,
+          "passed": 7151,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7151,
+          "passed": 5338,
+          "rejected": 1813,
+          "unknown": 0
+        },
+        {
+          "entered": 5338,
+          "passed": 4411,
+          "rejected": 927,
+          "unknown": 0
+        },
+        {
+          "entered": 4411,
+          "passed": 4411,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4411,
+          "passed": 4411,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4411,
+          "passed": 3594,
+          "rejected": 817,
+          "unknown": 0
+        },
+        {
+          "entered": 3594,
+          "passed": 3594,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "2c1a5bde5087ec2f13d7032df9ba357e77c6417ad9abd080fb8b234621252e8a",
+      "seconds": 0.49129034898942336
+    },
+    {
+      "part": 52,
+      "sha256": "5cc27e0bbb4e946e32e788b7960c187dd15111d02e20757187181487cfff9e9d",
+      "entries": 539042,
+      "generated": 24673,
+      "accepted": 3428,
+      "tag_true": 136888,
+      "tag_unknown": 0,
+      "main_pass": 403691,
+      "main_failed_tag_true": 89739,
+      "ch2_only": 63203,
+      "ch3_only": 62235,
+      "elapsed_ns": 3599966929568,
+      "veto_union_ns": 29878602704,
+      "analysis_exposure_ns": 3570088326864,
+      "pair_cutflow": [
+        {
+          "entered": 24673,
+          "passed": 24673,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24673,
+          "passed": 14719,
+          "rejected": 9954,
+          "unknown": 0
+        },
+        {
+          "entered": 14719,
+          "passed": 14719,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14719,
+          "passed": 11678,
+          "rejected": 3041,
+          "unknown": 0
+        },
+        {
+          "entered": 11678,
+          "passed": 7177,
+          "rejected": 4501,
+          "unknown": 0
+        },
+        {
+          "entered": 7177,
+          "passed": 7177,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7177,
+          "passed": 5283,
+          "rejected": 1894,
+          "unknown": 0
+        },
+        {
+          "entered": 5283,
+          "passed": 4249,
+          "rejected": 1034,
+          "unknown": 0
+        },
+        {
+          "entered": 4249,
+          "passed": 4249,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4249,
+          "passed": 4249,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4249,
+          "passed": 3428,
+          "rejected": 821,
+          "unknown": 0
+        },
+        {
+          "entered": 3428,
+          "passed": 3428,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "4676b4151c2e61af01f2092d01573326308263bc3527717d97753f0b78139ed3",
+      "seconds": 0.49819717500940897
+    },
+    {
+      "part": 53,
+      "sha256": "e79f87b6cb3caf6da7d267ca421cc216503f17a71cf21168ff0c8fe4a57fc436",
+      "entries": 540617,
+      "generated": 25401,
+      "accepted": 3628,
+      "tag_true": 136844,
+      "tag_unknown": 0,
+      "main_pass": 404902,
+      "main_failed_tag_true": 89916,
+      "ch2_only": 63119,
+      "ch3_only": 62244,
+      "elapsed_ns": 3599963522288,
+      "veto_union_ns": 29871459248,
+      "analysis_exposure_ns": 3570092063040,
+      "pair_cutflow": [
+        {
+          "entered": 25401,
+          "passed": 25401,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 25401,
+          "passed": 15364,
+          "rejected": 10037,
+          "unknown": 0
+        },
+        {
+          "entered": 15364,
+          "passed": 15364,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 15364,
+          "passed": 12410,
+          "rejected": 2954,
+          "unknown": 0
+        },
+        {
+          "entered": 12410,
+          "passed": 7588,
+          "rejected": 4822,
+          "unknown": 0
+        },
+        {
+          "entered": 7588,
+          "passed": 7588,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7588,
+          "passed": 5614,
+          "rejected": 1974,
+          "unknown": 0
+        },
+        {
+          "entered": 5614,
+          "passed": 4500,
+          "rejected": 1114,
+          "unknown": 0
+        },
+        {
+          "entered": 4500,
+          "passed": 4500,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4500,
+          "passed": 4500,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4500,
+          "passed": 3628,
+          "rejected": 872,
+          "unknown": 0
+        },
+        {
+          "entered": 3628,
+          "passed": 3628,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "d15296b1dfced649bfbb4f545cb2aa9c648e1c5d0104cb7c35d5efc63452ca47",
+      "seconds": 0.4776650329877157
+    },
+    {
+      "part": 54,
+      "sha256": "e8078f4d2cc2fbe748c1bdf1a1a5e99d557516d0ea8b156d1db4066862f5669a",
+      "entries": 540800,
+      "generated": 24856,
+      "accepted": 3577,
+      "tag_true": 137325,
+      "tag_unknown": 0,
+      "main_pass": 405603,
+      "main_failed_tag_true": 89886,
+      "ch2_only": 63392,
+      "ch3_only": 62335,
+      "elapsed_ns": 3599965495024,
+      "veto_union_ns": 29975234672,
+      "analysis_exposure_ns": 3569990260352,
+      "pair_cutflow": [
+        {
+          "entered": 24856,
+          "passed": 24856,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24856,
+          "passed": 14885,
+          "rejected": 9971,
+          "unknown": 0
+        },
+        {
+          "entered": 14885,
+          "passed": 14885,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14885,
+          "passed": 11868,
+          "rejected": 3017,
+          "unknown": 0
+        },
+        {
+          "entered": 11868,
+          "passed": 7235,
+          "rejected": 4633,
+          "unknown": 0
+        },
+        {
+          "entered": 7235,
+          "passed": 7235,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7235,
+          "passed": 5472,
+          "rejected": 1763,
+          "unknown": 0
+        },
+        {
+          "entered": 5472,
+          "passed": 4434,
+          "rejected": 1038,
+          "unknown": 0
+        },
+        {
+          "entered": 4434,
+          "passed": 4434,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4434,
+          "passed": 4434,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4434,
+          "passed": 3577,
+          "rejected": 857,
+          "unknown": 0
+        },
+        {
+          "entered": 3577,
+          "passed": 3577,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "5063ac9a13556428500a441c10bba445ad9660a34e3f966e5248b9d1550a04bf",
+      "seconds": 0.5095591789868195
+    },
+    {
+      "part": 55,
+      "sha256": "30e93d986c8f7ba126441fbb79aa83f6d99f7d92ea0a21a6c4eebfc0777ce1d2",
+      "entries": 540613,
+      "generated": 25199,
+      "accepted": 3572,
+      "tag_true": 137063,
+      "tag_unknown": 0,
+      "main_pass": 405623,
+      "main_failed_tag_true": 89408,
+      "ch2_only": 63087,
+      "ch3_only": 62346,
+      "elapsed_ns": 3599972514848,
+      "veto_union_ns": 29912858736,
+      "analysis_exposure_ns": 3570059656112,
+      "pair_cutflow": [
+        {
+          "entered": 25199,
+          "passed": 25199,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 25199,
+          "passed": 15072,
+          "rejected": 10127,
+          "unknown": 0
+        },
+        {
+          "entered": 15072,
+          "passed": 15072,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 15072,
+          "passed": 12105,
+          "rejected": 2967,
+          "unknown": 0
+        },
+        {
+          "entered": 12105,
+          "passed": 7363,
+          "rejected": 4742,
+          "unknown": 0
+        },
+        {
+          "entered": 7363,
+          "passed": 7363,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7363,
+          "passed": 5490,
+          "rejected": 1873,
+          "unknown": 0
+        },
+        {
+          "entered": 5490,
+          "passed": 4411,
+          "rejected": 1079,
+          "unknown": 0
+        },
+        {
+          "entered": 4411,
+          "passed": 4411,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4411,
+          "passed": 4411,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4411,
+          "passed": 3572,
+          "rejected": 839,
+          "unknown": 0
+        },
+        {
+          "entered": 3572,
+          "passed": 3572,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "d4843add4f66d46b9c11527db769bbaec50c2274b1fc8f274fca8521ca37178d",
+      "seconds": 0.4728620520036202
+    },
+    {
+      "part": 56,
+      "sha256": "e51c4055880e025c26236d637b8f2e3cf8b215cde0d771607d6fb25294588f89",
+      "entries": 540537,
+      "generated": 26919,
+      "accepted": 3520,
+      "tag_true": 137333,
+      "tag_unknown": 0,
+      "main_pass": 404908,
+      "main_failed_tag_true": 89453,
+      "ch2_only": 63579,
+      "ch3_only": 62145,
+      "elapsed_ns": 3599962127232,
+      "veto_union_ns": 29984173920,
+      "analysis_exposure_ns": 3569977953312,
+      "pair_cutflow": [
+        {
+          "entered": 26919,
+          "passed": 26919,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 26919,
+          "passed": 16607,
+          "rejected": 10312,
+          "unknown": 0
+        },
+        {
+          "entered": 16607,
+          "passed": 16607,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 16607,
+          "passed": 13267,
+          "rejected": 3340,
+          "unknown": 0
+        },
+        {
+          "entered": 13267,
+          "passed": 8379,
+          "rejected": 4888,
+          "unknown": 0
+        },
+        {
+          "entered": 8379,
+          "passed": 8379,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 8379,
+          "passed": 6234,
+          "rejected": 2145,
+          "unknown": 0
+        },
+        {
+          "entered": 6234,
+          "passed": 4491,
+          "rejected": 1743,
+          "unknown": 0
+        },
+        {
+          "entered": 4491,
+          "passed": 4491,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4491,
+          "passed": 4490,
+          "rejected": 0,
+          "unknown": 1
+        },
+        {
+          "entered": 4490,
+          "passed": 3520,
+          "rejected": 970,
+          "unknown": 0
+        },
+        {
+          "entered": 3520,
+          "passed": 3520,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "57fae2716b9be28ccce89727fe8fd48bf514d0518ad944d17d4a3362d65f6be7",
+      "seconds": 0.5013868130045012
+    },
+    {
+      "part": 57,
+      "sha256": "371565cdad0332b800e4cad8ae1705a8a19782755371e08ec547f37822abca5c",
+      "entries": 542270,
+      "generated": 24817,
+      "accepted": 3681,
+      "tag_true": 136817,
+      "tag_unknown": 0,
+      "main_pass": 407644,
+      "main_failed_tag_true": 89054,
+      "ch2_only": 63049,
+      "ch3_only": 62037,
+      "elapsed_ns": 3599966972944,
+      "veto_union_ns": 29873912768,
+      "analysis_exposure_ns": 3570093060176,
+      "pair_cutflow": [
+        {
+          "entered": 24817,
+          "passed": 24817,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24817,
+          "passed": 14877,
+          "rejected": 9940,
+          "unknown": 0
+        },
+        {
+          "entered": 14877,
+          "passed": 14877,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14877,
+          "passed": 12001,
+          "rejected": 2876,
+          "unknown": 0
+        },
+        {
+          "entered": 12001,
+          "passed": 7204,
+          "rejected": 4797,
+          "unknown": 0
+        },
+        {
+          "entered": 7204,
+          "passed": 7204,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7204,
+          "passed": 5426,
+          "rejected": 1778,
+          "unknown": 0
+        },
+        {
+          "entered": 5426,
+          "passed": 4488,
+          "rejected": 938,
+          "unknown": 0
+        },
+        {
+          "entered": 4488,
+          "passed": 4488,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4488,
+          "passed": 4488,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 4488,
+          "passed": 3681,
+          "rejected": 807,
+          "unknown": 0
+        },
+        {
+          "entered": 3681,
+          "passed": 3681,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "752987d38507bb578857f88486ba3441809bf9d9b77b9c8897f176eba326e665",
+      "seconds": 0.49156414199387655
+    },
+    {
+      "part": 58,
+      "sha256": "2863727f2a02328b7cd01c0081148a1640b88e1c6b8a2827c070461b97498f96",
+      "entries": 527267,
+      "generated": 24077,
+      "accepted": 3122,
+      "tag_true": 163217,
+      "tag_unknown": 0,
+      "main_pass": 395153,
+      "main_failed_tag_true": 90837,
+      "ch2_only": 90810,
+      "ch3_only": 55488,
+      "elapsed_ns": 3545253794720,
+      "veto_union_ns": 35495353168,
+      "analysis_exposure_ns": 3509758441552,
+      "pair_cutflow": [
+        {
+          "entered": 24077,
+          "passed": 24077,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 24077,
+          "passed": 14565,
+          "rejected": 9512,
+          "unknown": 0
+        },
+        {
+          "entered": 14565,
+          "passed": 14565,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 14565,
+          "passed": 11712,
+          "rejected": 2853,
+          "unknown": 0
+        },
+        {
+          "entered": 11712,
+          "passed": 7164,
+          "rejected": 4548,
+          "unknown": 0
+        },
+        {
+          "entered": 7164,
+          "passed": 7164,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 7164,
+          "passed": 4683,
+          "rejected": 2481,
+          "unknown": 0
+        },
+        {
+          "entered": 4683,
+          "passed": 3920,
+          "rejected": 763,
+          "unknown": 0
+        },
+        {
+          "entered": 3920,
+          "passed": 3920,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 3920,
+          "passed": 3920,
+          "rejected": 0,
+          "unknown": 0
+        },
+        {
+          "entered": 3920,
+          "passed": 3122,
+          "rejected": 798,
+          "unknown": 0
+        },
+        {
+          "entered": 3122,
+          "passed": 3122,
+          "rejected": 0,
+          "unknown": 0
+        }
+      ],
+      "accepted_id_sha256": "03b47c00f242940dc7f787ea0a9fc40caeff6a151be5b2dbaf18b86daba922be",
+      "seconds": 0.45373847798327915
+    }
+  ],
+  "source": "direct ROOT, no production features/selection/background calls",
+  "seconds": 27.664249040011782,
+  "peak_rss_mib": 704.76953125,
+  "comparison_report": "S07_day4_comparison_verified.json"
+}

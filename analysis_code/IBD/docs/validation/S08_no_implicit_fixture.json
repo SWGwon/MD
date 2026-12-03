@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "command": [
+    ".venv-s08/bin/ibd-gui"
+  ],
+  "exit_code": 2,
+  "stderr": "{\"error\": \"--manifest and explicit --config are required (or --job)\"}\n"
+}

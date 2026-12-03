@@ -1,0 +1,2629 @@
+{
+  "status": "pass",
+  "result": "/home/sgwon/MD/results/ibd_gui/S07/all58_cli_verified",
+  "parts": [
+    {
+      "part": 1,
+      "controls": {
+        "forward": {
+          "rows": 24762,
+          "accepted": 3693,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24762,
+          "accepted": 1281,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24762,
+          "accepted": 271,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24762,
+          "accepted": 3502,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 16163,
+          "accepted": 2835,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 16172,
+          "accepted": 2766,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15903,
+          "accepted": 2749,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 16119,
+          "accepted": 2796,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 2,
+      "controls": {
+        "forward": {
+          "rows": 23957,
+          "accepted": 3544,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 23957,
+          "accepted": 1229,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 23957,
+          "accepted": 252,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 23957,
+          "accepted": 3409,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 16017,
+          "accepted": 2799,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15874,
+          "accepted": 2819,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15859,
+          "accepted": 2702,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15916,
+          "accepted": 2799,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 3,
+      "controls": {
+        "forward": {
+          "rows": 24695,
+          "accepted": 3704,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24695,
+          "accepted": 1243,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24695,
+          "accepted": 249,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24695,
+          "accepted": 3576,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15917,
+          "accepted": 2799,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 16062,
+          "accepted": 2767,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 16024,
+          "accepted": 2817,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 16298,
+          "accepted": 2805,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 4,
+      "controls": {
+        "forward": {
+          "rows": 24939,
+          "accepted": 3679,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24939,
+          "accepted": 1288,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24939,
+          "accepted": 251,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24939,
+          "accepted": 3592,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 16036,
+          "accepted": 2816,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 16119,
+          "accepted": 2761,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 16170,
+          "accepted": 2752,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 16118,
+          "accepted": 2791,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 5,
+      "controls": {
+        "forward": {
+          "rows": 24333,
+          "accepted": 3580,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24333,
+          "accepted": 1218,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24333,
+          "accepted": 224,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24333,
+          "accepted": 3479,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15992,
+          "accepted": 2765,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15954,
+          "accepted": 2705,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15918,
+          "accepted": 2763,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15999,
+          "accepted": 2762,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 6,
+      "controls": {
+        "forward": {
+          "rows": 23700,
+          "accepted": 3510,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 23700,
+          "accepted": 1208,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 23700,
+          "accepted": 228,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 23700,
+          "accepted": 3500,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15744,
+          "accepted": 2731,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15829,
+          "accepted": 2754,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15927,
+          "accepted": 2738,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15822,
+          "accepted": 2708,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 7,
+      "controls": {
+        "forward": {
+          "rows": 25094,
+          "accepted": 3683,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 25094,
+          "accepted": 1236,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 25094,
+          "accepted": 236,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 25094,
+          "accepted": 3563,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 16233,
+          "accepted": 2877,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15910,
+          "accepted": 2780,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 16451,
+          "accepted": 2865,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 16297,
+          "accepted": 2866,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 8,
+      "controls": {
+        "forward": {
+          "rows": 24795,
+          "accepted": 3609,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24795,
+          "accepted": 1192,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24795,
+          "accepted": 287,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24795,
+          "accepted": 3531,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 16208,
+          "accepted": 2747,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15894,
+          "accepted": 2786,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15937,
+          "accepted": 2671,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15849,
+          "accepted": 2774,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 9,
+      "controls": {
+        "forward": {
+          "rows": 24316,
+          "accepted": 3553,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24316,
+          "accepted": 1221,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24316,
+          "accepted": 253,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24316,
+          "accepted": 3399,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15939,
+          "accepted": 2731,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15766,
+          "accepted": 2737,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15911,
+          "accepted": 2766,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15557,
+          "accepted": 2624,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 10,
+      "controls": {
+        "forward": {
+          "rows": 25224,
+          "accepted": 3592,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 25224,
+          "accepted": 1231,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 25224,
+          "accepted": 270,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 25224,
+          "accepted": 3538,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 16014,
+          "accepted": 2742,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15801,
+          "accepted": 2806,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15916,
+          "accepted": 2750,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15875,
+          "accepted": 2716,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 11,
+      "controls": {
+        "forward": {
+          "rows": 24814,
+          "accepted": 3575,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24814,
+          "accepted": 1228,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24814,
+          "accepted": 259,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24814,
+          "accepted": 3419,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15559,
+          "accepted": 2608,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15919,
+          "accepted": 2658,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15906,
+          "accepted": 2656,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15801,
+          "accepted": 2738,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 12,
+      "controls": {
+        "forward": {
+          "rows": 26067,
+          "accepted": 3535,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 26067,
+          "accepted": 1236,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 26067,
+          "accepted": 240,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 26067,
+          "accepted": 3514,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15997,
+          "accepted": 2785,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15715,
+          "accepted": 2710,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15983,
+          "accepted": 2719,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 16039,
+          "accepted": 2778,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 13,
+      "controls": {
+        "forward": {
+          "rows": 24698,
+          "accepted": 3571,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24698,
+          "accepted": 1187,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24698,
+          "accepted": 269,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24698,
+          "accepted": 3518,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15959,
+          "accepted": 2760,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15826,
+          "accepted": 2776,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 16095,
+          "accepted": 2819,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15858,
+          "accepted": 2655,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 14,
+      "controls": {
+        "forward": {
+          "rows": 25174,
+          "accepted": 3670,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 25174,
+          "accepted": 1235,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 25174,
+          "accepted": 242,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 25174,
+          "accepted": 3568,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15794,
+          "accepted": 2744,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15854,
+          "accepted": 2907,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15817,
+          "accepted": 2766,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15859,
+          "accepted": 2768,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 15,
+      "controls": {
+        "forward": {
+          "rows": 25159,
+          "accepted": 3631,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 25159,
+          "accepted": 1223,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 25159,
+          "accepted": 249,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 25159,
+          "accepted": 3579,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15749,
+          "accepted": 2752,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15840,
+          "accepted": 2774,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15764,
+          "accepted": 2795,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15830,
+          "accepted": 2813,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 16,
+      "controls": {
+        "forward": {
+          "rows": 24162,
+          "accepted": 3580,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24162,
+          "accepted": 1248,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24162,
+          "accepted": 248,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24162,
+          "accepted": 3489,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15735,
+          "accepted": 2706,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15735,
+          "accepted": 2760,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15754,
+          "accepted": 2723,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15776,
+          "accepted": 2692,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 17,
+      "controls": {
+        "forward": {
+          "rows": 24423,
+          "accepted": 3469,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24423,
+          "accepted": 1182,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24423,
+          "accepted": 263,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24423,
+          "accepted": 3490,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15809,
+          "accepted": 2729,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15800,
+          "accepted": 2727,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15879,
+          "accepted": 2734,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15894,
+          "accepted": 2795,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 18,
+      "controls": {
+        "forward": {
+          "rows": 23438,
+          "accepted": 3532,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 23438,
+          "accepted": 1228,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 23438,
+          "accepted": 268,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 23438,
+          "accepted": 3559,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15706,
+          "accepted": 2747,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15568,
+          "accepted": 2761,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15797,
+          "accepted": 2746,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15726,
+          "accepted": 2726,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 19,
+      "controls": {
+        "forward": {
+          "rows": 23971,
+          "accepted": 3563,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 23971,
+          "accepted": 1246,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 23971,
+          "accepted": 244,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 23971,
+          "accepted": 3531,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15474,
+          "accepted": 2649,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15865,
+          "accepted": 2804,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15624,
+          "accepted": 2764,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15920,
+          "accepted": 2692,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 20,
+      "controls": {
+        "forward": {
+          "rows": 23762,
+          "accepted": 3556,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 23762,
+          "accepted": 1237,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 23762,
+          "accepted": 251,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 23762,
+          "accepted": 3404,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15687,
+          "accepted": 2729,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15776,
+          "accepted": 2817,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15684,
+          "accepted": 2725,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15474,
+          "accepted": 2680,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 21,
+      "controls": {
+        "forward": {
+          "rows": 23343,
+          "accepted": 3565,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 23343,
+          "accepted": 1172,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 23343,
+          "accepted": 244,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 23343,
+          "accepted": 3435,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 16144,
+          "accepted": 2753,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15731,
+          "accepted": 2699,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15775,
+          "accepted": 2721,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15904,
+          "accepted": 2639,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 22,
+      "controls": {
+        "forward": {
+          "rows": 24368,
+          "accepted": 3548,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24368,
+          "accepted": 1248,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24368,
+          "accepted": 286,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24368,
+          "accepted": 3488,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15646,
+          "accepted": 2745,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15646,
+          "accepted": 2644,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15913,
+          "accepted": 2644,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15777,
+          "accepted": 2744,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 23,
+      "controls": {
+        "forward": {
+          "rows": 24931,
+          "accepted": 3586,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24931,
+          "accepted": 1228,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24931,
+          "accepted": 233,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24931,
+          "accepted": 3419,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15671,
+          "accepted": 2728,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15538,
+          "accepted": 2771,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15683,
+          "accepted": 2657,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15569,
+          "accepted": 2671,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 24,
+      "controls": {
+        "forward": {
+          "rows": 24894,
+          "accepted": 3641,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24894,
+          "accepted": 1194,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24894,
+          "accepted": 242,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24894,
+          "accepted": 3540,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15724,
+          "accepted": 2627,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15922,
+          "accepted": 2754,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15760,
+          "accepted": 2672,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15708,
+          "accepted": 2696,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 25,
+      "controls": {
+        "forward": {
+          "rows": 24999,
+          "accepted": 3585,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24999,
+          "accepted": 1265,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24999,
+          "accepted": 258,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24999,
+          "accepted": 3424,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15756,
+          "accepted": 2795,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15868,
+          "accepted": 2613,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15832,
+          "accepted": 2682,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15642,
+          "accepted": 2681,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 26,
+      "controls": {
+        "forward": {
+          "rows": 24912,
+          "accepted": 3590,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24912,
+          "accepted": 1195,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24912,
+          "accepted": 246,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24912,
+          "accepted": 3531,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15816,
+          "accepted": 2701,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15791,
+          "accepted": 2724,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15775,
+          "accepted": 2691,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15850,
+          "accepted": 2665,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 27,
+      "controls": {
+        "forward": {
+          "rows": 24028,
+          "accepted": 3568,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24028,
+          "accepted": 1282,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24028,
+          "accepted": 281,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24028,
+          "accepted": 3520,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15744,
+          "accepted": 2699,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 16047,
+          "accepted": 2791,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15906,
+          "accepted": 2684,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15903,
+          "accepted": 2666,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 28,
+      "controls": {
+        "forward": {
+          "rows": 24571,
+          "accepted": 3507,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24571,
+          "accepted": 1279,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24571,
+          "accepted": 247,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24571,
+          "accepted": 3433,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15855,
+          "accepted": 2795,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15711,
+          "accepted": 2646,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15820,
+          "accepted": 2708,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15783,
+          "accepted": 2702,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 29,
+      "controls": {
+        "forward": {
+          "rows": 24210,
+          "accepted": 3589,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24210,
+          "accepted": 1207,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24210,
+          "accepted": 241,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24210,
+          "accepted": 3505,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15976,
+          "accepted": 2806,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15972,
+          "accepted": 2752,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15845,
+          "accepted": 2822,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15767,
+          "accepted": 2781,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 30,
+      "controls": {
+        "forward": {
+          "rows": 24367,
+          "accepted": 3603,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24367,
+          "accepted": 1174,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24367,
+          "accepted": 245,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24367,
+          "accepted": 3441,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15866,
+          "accepted": 2734,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15895,
+          "accepted": 2703,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15964,
+          "accepted": 2720,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15901,
+          "accepted": 2758,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 31,
+      "controls": {
+        "forward": {
+          "rows": 24260,
+          "accepted": 3589,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24260,
+          "accepted": 1250,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24260,
+          "accepted": 285,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24260,
+          "accepted": 3534,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15760,
+          "accepted": 2614,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15866,
+          "accepted": 2707,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15765,
+          "accepted": 2726,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 16032,
+          "accepted": 2763,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 32,
+      "controls": {
+        "forward": {
+          "rows": 24509,
+          "accepted": 3670,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24509,
+          "accepted": 1249,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24509,
+          "accepted": 249,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24509,
+          "accepted": 3568,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15698,
+          "accepted": 2714,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15708,
+          "accepted": 2695,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15732,
+          "accepted": 2619,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15755,
+          "accepted": 2776,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 33,
+      "controls": {
+        "forward": {
+          "rows": 24821,
+          "accepted": 3594,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24821,
+          "accepted": 1202,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24821,
+          "accepted": 252,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24821,
+          "accepted": 3518,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15802,
+          "accepted": 2771,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 16018,
+          "accepted": 2700,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 16028,
+          "accepted": 2763,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 16079,
+          "accepted": 2697,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 34,
+      "controls": {
+        "forward": {
+          "rows": 24990,
+          "accepted": 3550,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24990,
+          "accepted": 1186,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24990,
+          "accepted": 262,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24990,
+          "accepted": 3446,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15751,
+          "accepted": 2797,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15882,
+          "accepted": 2789,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 16143,
+          "accepted": 2828,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15883,
+          "accepted": 2693,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 35,
+      "controls": {
+        "forward": {
+          "rows": 23719,
+          "accepted": 3476,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 23719,
+          "accepted": 1175,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 23719,
+          "accepted": 267,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 23719,
+          "accepted": 3369,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15653,
+          "accepted": 2651,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15611,
+          "accepted": 2698,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15774,
+          "accepted": 2734,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15854,
+          "accepted": 2776,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 36,
+      "controls": {
+        "forward": {
+          "rows": 24510,
+          "accepted": 3552,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24510,
+          "accepted": 1210,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24510,
+          "accepted": 242,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24510,
+          "accepted": 3484,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15753,
+          "accepted": 2725,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 16078,
+          "accepted": 2680,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15672,
+          "accepted": 2581,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15632,
+          "accepted": 2621,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 37,
+      "controls": {
+        "forward": {
+          "rows": 24257,
+          "accepted": 3527,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24257,
+          "accepted": 1242,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24257,
+          "accepted": 245,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24257,
+          "accepted": 3476,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15836,
+          "accepted": 2717,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15671,
+          "accepted": 2643,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15588,
+          "accepted": 2645,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15684,
+          "accepted": 2671,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 38,
+      "controls": {
+        "forward": {
+          "rows": 24550,
+          "accepted": 3586,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24550,
+          "accepted": 1219,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24550,
+          "accepted": 246,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24550,
+          "accepted": 3461,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15833,
+          "accepted": 2754,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15659,
+          "accepted": 2735,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15776,
+          "accepted": 2649,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15782,
+          "accepted": 2742,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 39,
+      "controls": {
+        "forward": {
+          "rows": 24331,
+          "accepted": 3532,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24331,
+          "accepted": 1201,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24331,
+          "accepted": 289,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24331,
+          "accepted": 3532,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15864,
+          "accepted": 2719,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15664,
+          "accepted": 2700,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15932,
+          "accepted": 2821,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15573,
+          "accepted": 2689,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 40,
+      "controls": {
+        "forward": {
+          "rows": 24781,
+          "accepted": 3564,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24781,
+          "accepted": 1264,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24781,
+          "accepted": 264,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24781,
+          "accepted": 3431,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15754,
+          "accepted": 2669,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15514,
+          "accepted": 2690,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15538,
+          "accepted": 2650,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15757,
+          "accepted": 2794,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 41,
+      "controls": {
+        "forward": {
+          "rows": 24701,
+          "accepted": 3656,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24701,
+          "accepted": 1248,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24701,
+          "accepted": 264,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24701,
+          "accepted": 3518,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15866,
+          "accepted": 2812,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15983,
+          "accepted": 2790,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15904,
+          "accepted": 2640,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15878,
+          "accepted": 2770,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 42,
+      "controls": {
+        "forward": {
+          "rows": 25035,
+          "accepted": 3662,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 25035,
+          "accepted": 1233,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 25035,
+          "accepted": 261,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 25035,
+          "accepted": 3501,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15658,
+          "accepted": 2681,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15693,
+          "accepted": 2698,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15779,
+          "accepted": 2693,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15910,
+          "accepted": 2724,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 43,
+      "controls": {
+        "forward": {
+          "rows": 25497,
+          "accepted": 3562,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 25497,
+          "accepted": 1199,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 25497,
+          "accepted": 249,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 25497,
+          "accepted": 3568,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15935,
+          "accepted": 2752,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15741,
+          "accepted": 2586,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15642,
+          "accepted": 2600,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15821,
+          "accepted": 2668,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 44,
+      "controls": {
+        "forward": {
+          "rows": 24683,
+          "accepted": 3497,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24683,
+          "accepted": 1242,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24683,
+          "accepted": 231,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24683,
+          "accepted": 3446,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15812,
+          "accepted": 2739,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15429,
+          "accepted": 2626,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15606,
+          "accepted": 2604,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15597,
+          "accepted": 2618,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 45,
+      "controls": {
+        "forward": {
+          "rows": 24350,
+          "accepted": 3567,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24350,
+          "accepted": 1213,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24350,
+          "accepted": 235,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24350,
+          "accepted": 3554,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15784,
+          "accepted": 2759,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15759,
+          "accepted": 2692,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15986,
+          "accepted": 2723,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15829,
+          "accepted": 2620,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 46,
+      "controls": {
+        "forward": {
+          "rows": 24434,
+          "accepted": 3623,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24434,
+          "accepted": 1140,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24434,
+          "accepted": 256,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24434,
+          "accepted": 3433,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15877,
+          "accepted": 2695,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15817,
+          "accepted": 2787,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15908,
+          "accepted": 2745,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15777,
+          "accepted": 2764,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 47,
+      "controls": {
+        "forward": {
+          "rows": 24540,
+          "accepted": 3572,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24540,
+          "accepted": 1178,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24540,
+          "accepted": 268,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24540,
+          "accepted": 3452,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15636,
+          "accepted": 2716,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 16079,
+          "accepted": 2764,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15815,
+          "accepted": 2779,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15807,
+          "accepted": 2661,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 48,
+      "controls": {
+        "forward": {
+          "rows": 24215,
+          "accepted": 3563,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24215,
+          "accepted": 1255,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24215,
+          "accepted": 250,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24215,
+          "accepted": 3437,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15673,
+          "accepted": 2714,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15449,
+          "accepted": 2568,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15655,
+          "accepted": 2683,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15508,
+          "accepted": 2707,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 49,
+      "controls": {
+        "forward": {
+          "rows": 24004,
+          "accepted": 3532,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24004,
+          "accepted": 1167,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24004,
+          "accepted": 255,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24004,
+          "accepted": 3416,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15916,
+          "accepted": 2734,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15712,
+          "accepted": 2690,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15901,
+          "accepted": 2731,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15938,
+          "accepted": 2795,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 50,
+      "controls": {
+        "forward": {
+          "rows": 24670,
+          "accepted": 3607,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24670,
+          "accepted": 1123,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24670,
+          "accepted": 249,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24670,
+          "accepted": 3528,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15572,
+          "accepted": 2658,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 16003,
+          "accepted": 2832,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15519,
+          "accepted": 2656,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15883,
+          "accepted": 2712,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 51,
+      "controls": {
+        "forward": {
+          "rows": 24413,
+          "accepted": 3594,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24413,
+          "accepted": 1228,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24413,
+          "accepted": 244,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24413,
+          "accepted": 3401,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 16103,
+          "accepted": 2832,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15715,
+          "accepted": 2696,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15928,
+          "accepted": 2763,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15927,
+          "accepted": 2787,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 52,
+      "controls": {
+        "forward": {
+          "rows": 24673,
+          "accepted": 3428,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24673,
+          "accepted": 1258,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24673,
+          "accepted": 258,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24673,
+          "accepted": 3434,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15809,
+          "accepted": 2672,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15698,
+          "accepted": 2651,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15796,
+          "accepted": 2697,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15766,
+          "accepted": 2677,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 53,
+      "controls": {
+        "forward": {
+          "rows": 25401,
+          "accepted": 3627,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 25401,
+          "accepted": 1237,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 25401,
+          "accepted": 240,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 25401,
+          "accepted": 3436,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15652,
+          "accepted": 2642,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15942,
+          "accepted": 2772,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15715,
+          "accepted": 2656,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 16009,
+          "accepted": 2699,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 54,
+      "controls": {
+        "forward": {
+          "rows": 24856,
+          "accepted": 3577,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24856,
+          "accepted": 1226,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24856,
+          "accepted": 246,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24856,
+          "accepted": 3481,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15650,
+          "accepted": 2694,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15575,
+          "accepted": 2636,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15696,
+          "accepted": 2703,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15691,
+          "accepted": 2705,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 55,
+      "controls": {
+        "forward": {
+          "rows": 25199,
+          "accepted": 3572,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 25199,
+          "accepted": 1234,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 25199,
+          "accepted": 254,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 25199,
+          "accepted": 3544,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 16082,
+          "accepted": 2780,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15709,
+          "accepted": 2693,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15970,
+          "accepted": 2743,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15470,
+          "accepted": 2700,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 56,
+      "controls": {
+        "forward": {
+          "rows": 26919,
+          "accepted": 3520,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 26919,
+          "accepted": 1254,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 26919,
+          "accepted": 246,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 26919,
+          "accepted": 3484,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15923,
+          "accepted": 2644,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15873,
+          "accepted": 2694,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15665,
+          "accepted": 2709,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15643,
+          "accepted": 2566,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 57,
+      "controls": {
+        "forward": {
+          "rows": 24817,
+          "accepted": 3681,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24817,
+          "accepted": 1231,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24817,
+          "accepted": 260,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24817,
+          "accepted": 3619,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15883,
+          "accepted": 2697,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15982,
+          "accepted": 2781,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 16023,
+          "accepted": 2793,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15903,
+          "accepted": 2753,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    },
+    {
+      "part": 58,
+      "controls": {
+        "forward": {
+          "rows": 24077,
+          "accepted": 3122,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24077,
+          "accepted": 1579,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24077,
+          "accepted": 213,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24077,
+          "accepted": 3138,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 15364,
+          "accepted": 2363,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 15446,
+          "accepted": 2299,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15383,
+          "accepted": 2417,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 15473,
+          "accepted": 2418,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    }
+  ],
+  "rows": 9379900,
+  "alpha_independent": 0.25210822644615044,
+  "alpha_saved": 0.2521082264461511,
+  "excess_independent": 48175.06329452203,
+  "alpha_tolerance": 1e-14,
+  "excess_tolerance": 1e-08,
+  "full_opportunity_integration": "independent integer prompt-time CDF integral on all blocks",
+  "opportunity_absolute_max_error_s2": 0.0,
+  "opportunity_tolerance": {
+    "rtol": 2e-15,
+    "atol_s2": 1e-30
+  },
+  "seconds": 79.09656752299634
+}

@@ -1,0 +1,347 @@
+{
+  "files": {
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/cli.py": "ef0c8358e16ee891075ac8ccb79be758b29d2a0ac39af78aaa73e23f87d2d9e4",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/__init__.py": "403e2dab26b7f06784cf1c1c85a13ddd3c468bca11dfbdafe14e1bb78f526470",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/io/legacy.py": "3b2630aede5ab570b8e825255247a48110a69da7014eaa1e45c30dc795d7257e",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/io/manifest.py": "455e4bd43c26ff74b73c9fc7a40fff9f19a62d06a603f7d37bea260185dbccc1",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/io/root_metadata.py": "82f580aae43416652cd3c285a9bd5a44f13bca4fa86305f598f59e44db2b3fce",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/io/root.py": "f225328446649b84a6826b1b37fdf03e8db2eca3a41ff25ca44939e5a0b51f98",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/io/cache.py": "fd4400a12ebb691206d6ba0865fc574223712168d3e603c83e5e3c0f681ee442",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/io/raw.py": "27ad7f89d821ebdbbc33844057e1a606c2f57f0a5904b15788fa112719f4b8cd",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/gui/fixture.py": "6c9d0d3478818cec69a82593fe18c18d10519f6952e975547859d2a26400451f",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/gui/window.py": "2c033f81ee87652b1a4941a61b6a8dad3ef965aa0c7de20e951e2c55b4a87f83",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/gui/profiles.py": "c29774cb53fd8ed115bebf259d4ffc65a8b2ad03075e7a7411cebc02cc41bd97",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/gui/widgets.py": "fb861205ce79a51c21e7a27d4bfbe350c3929ed157d19478a64d0ac1134d46ff",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/gui/controller.py": "01bf59e9266e4ffa410999e58fa65c02af6ece6ee97d342d39bbab744e36b9cb",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/gui/__init__.py": "b681f66b31359b5e6a8acfb53c09d3985c6fc74c90458406e89f381c89e39789",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/gui/models.py": "17c50ef640c68514b0dc92e33bf9b16582d1d423ef5ce1d9cca25471a2c73845",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/gui/viewmodels.py": "3960e36fbd104893e987bc748a3f172164a7ca82a859faf81bf1ddf0ef0a035d",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/gui/__main__.py": "ca9ae4fe1e8791228acd88c0ba7209626a0514c6619898cf81efa2b0d588a126",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/features/calibration.py": "6423631ed46280754fdd64eaf32538abd37b212bc46c46cfb5f0e1f400229c27",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/features/provenance.py": "b98ee8e4bbe8f3901600e837438877be0257f41f61b9aa5e57203c8ca90d6c85",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/features/core.py": "c6f0b58a1316a30582c9c825c2a13a4df94c4e8e576278b97a158893dfbc564f",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/features/__init__.py": "95f010f2d93515fb6dbd85d12a497fbe236e0ac4c83c8e049cfe66f389ce3249",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/features/dq.py": "3b5d093806d8a92de352979d99f10cafacc7c6d0286df4508661e87e29c11ece",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/features/settings.py": "2fe15538803da93f62d24e2522d168b9d869ff28d039a83bb528304abe3a34f2",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/contracts/manifest.py": "9bc9ea7e86d670b3878d9a8194471a5748595b94120aa56eb36d818232d10418",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/contracts/capabilities.py": "6304faa74076c1a72aa5c874a2f024026508ca37e82485b65f2d8d847dc47541",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/contracts/config.py": "0dbd69bb3090e69768169444e2d26b29359b21938e65dc723cd66dcfa1f73dcd",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/contracts/base.py": "51b6ec7b4b05b40ad1fa1073b0e08793a8f9ac02d9cf14a9ef55b2d1e6201519",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/contracts/__init__.py": "57c7478a28523be3999f0356928d5c1abfba48deb1721a3627646473af3ac2f8",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/contracts/ids.py": "2684e65ebb178580f1268a3145fe3cf93dbfc1301123e030eab6b5bd4a74336f",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/contracts/events.py": "ac422d80decdcf5404b532a76864750435dceea84906ae30c6d99fcc5acfc7bd",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/contracts/results.py": "000e039bde3a067b45c39be8d99c6958a16e2cf59ab5be6bd57d289917df0ad7",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/contracts/api.py": "46fac7500381a8d3be6ac58e5d19c7ab17b9ba699e66b4615cad3dddc43d0aec",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/timebase/timing.py": "90c890e97822b6c3195a6a9f79b46b483033316b717bc1d96f19d6a022c1ea62",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/timebase/__init__.py": "b14ac949d1507d2cf204d86a22e2438b3a039114991f2a5aa64d252be471b05e",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/timebase/intervals.py": "5d4b5bc0f59ad604b3849ba5dbdaaf24fc035ab66015839fa8a3c4269607179a",
+    "/home/sgwon/MD/analysis_code/IBD/tests/s01/verify_day4.py": "9435bd7bf75018fee8812152ce53e124c7942369ff102f8bf4b461a78e000f3b",
+    "/home/sgwon/MD/analysis_code/IBD/tests/s01/conftest.py": "48e8a418f99833bcf0c4a963ec940262b8bd3915cefb976a19279fa48309bb0e",
+    "/home/sgwon/MD/analysis_code/IBD/tests/s01/test_cache_timebase.py": "506c1ec56d3202b0463fc4a843383940fbc43fdc37671fa6b571ab102d89f9e7",
+    "/home/sgwon/MD/analysis_code/IBD/tests/s01/test_ingestion.py": "af5837a33cbf5762b9130e631859751fb6441925096e22f71342ef52ec59e053",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/environment_smoke.py": "81f4334206f5b2128a5cb41dd8f82669f565cd28abf00f1efc0350d9f884e49f",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/test_s00_contracts.py": "d586cfb67aaf96ee206ac2545961bef4ca49bdcefcd18a53b904735abb9c3a40",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/README.md": "ef38faab30ba3d5663531386db36bc7f95504a8268106c3c6b496d709769be1e",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/generate_s00.py": "84544e1e0c0fb45be753024457cab3e6c45bb66126173750c94d2b7cbe94dfd5",
+    "/home/sgwon/MD/analysis_code/IBD/tests/s02/conftest.py": "66482b5d368efbc401b8a7c744d87dec115da19371c7b92d83fae3a27ab0a224",
+    "/home/sgwon/MD/analysis_code/IBD/tests/s02/test_legacy.py": "f7ac334ca93437c9682f04864033d9b55d324844a0042773618f28ca7e54b457",
+    "/home/sgwon/MD/analysis_code/IBD/tests/s02/test_raw.py": "08a21b50e1fa16661f549d739f0b283b5ca1af530a9cce9ab701287471ae30da",
+    "/home/sgwon/MD/analysis_code/IBD/tests/s02/run_validation.py": "16c452cb5172c4a811dab31e004c1e5b7790aaf5f6391425d594e3573ad857d0",
+    "/home/sgwon/MD/analysis_code/IBD/tests/s02/test_features.py": "3f70d8ce4b6252acfabb79992bfdc8383f125ab1515e43fe521f1c997835a93d",
+    "/home/sgwon/MD/analysis_code/IBD/tests/s02/test_calibration.py": "ddf1c593d6355f3b28e67bdc228f4b36ce0d36b5d977bb7a1a970484230deae7",
+    "/home/sgwon/MD/analysis_code/IBD/tests/gui/benchmark.py": "1ab1e77fc956fbd6fc4dda9c0fef090ca93f2147b6c5ba126fa1af005792ef3e",
+    "/home/sgwon/MD/analysis_code/IBD/tests/gui/support.py": "03d5c5577b07e4d4892e0fb50b74afd0eea29e874df59baeff2d99633019337e",
+    "/home/sgwon/MD/analysis_code/IBD/tests/gui/conftest.py": "6c3bda07bbdb0a413b358217dc6e0a95d5d2dd0b3eaa64489208790b000623f7",
+    "/home/sgwon/MD/analysis_code/IBD/tests/gui/__init__.py": "e15f89cf92450a680c744354e0897939e7901afcc77c2011f0bbfa034326ef9f",
+    "/home/sgwon/MD/analysis_code/IBD/tests/gui/test_s05_gui.py": "1f51d415bd9057514d80d1b59ea5a202c6ded4510b6beae67d638c647c115d31",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/s00/result.json": "699d9be04c00ad4cbca5adec5da0eceba3515d8c81707a03d806fa3d2aab1686",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/s00/manifest.json": "753330503583f109450cddde8ff60f447e1ae19800c543de9b8ad83b797bcdd3",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/s00/waveform_lookups.json": "e442db69094ec27169c56a8fdd81df11e0acdfdf01175b15c53d2ec72b4bc954",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/s00/events.json": "a2d6bf676a48a6a232ccd34265cb8a09efb92b9776cd87ca6d29dfd57da16e0e",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/s00/part02.source.json": "c1c23a1ab93f7b0fdee31ffb1ea3f17d17198ed0cbbe886790e06901c2119f03",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/s00/config.json": "e093fbebacadc98b2a2dd44827c425eff07336a913321c0ef41b42fea4108e92",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/s00/part01.source.json": "69e086a160cb55a91788d500f25e00729555f04ead724d6df16defe4b4a61848",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/s00/expected.json": "394df29b8a59f9e28c6962552184524e368e917ab1a9d44e50129eaa0569ab10",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/s00/tags.json": "76c52639d43ff6385868e369c24670ce1b784fb8289eef4f02615199168e3d13",
+    "/home/sgwon/MD/analysis_code/IBD/docs/decisions.md": "48d11066d935ed1486e31e7c3c2c3f07888b906ba49ea961a59e4248d71fbaef",
+    "/home/sgwon/MD/analysis_code/IBD/docs/contracts.md": "73370d651bd8839b174f07ef50ad5ec81740456b47a3a00ece1dee6cc4dbfbec",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/parallel_stage_check_probe.py": "24dcdeeb3dea86880681611eff9fedcbe03dc1ba049dc8e326664b95dfaefe0e",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S00.md": "329d9f5a32de2e92d365d6ce9855034909cd7029d3c6304418c01ee59398a2aa",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S02_requests.md": "92bd228a03dad10f14fbbd77ff9928b4a2226c4d79ca33420a26385cb99de8e7",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/parallel_stage_check_probe.json": "749f3e7fdd8bbd826828673bc8174e9d9cca7c84c0084735a53e83279f0d9a50",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S00_preservation.json": "8121a19ed10002ba0fc3eb64058d57a85b04d8c44dde5af4cbccd7b601685aac",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S01_verification.json": "aa980e13db8e1d7309ab61a941a53c470674f72bb7d8f1586fdf4aedc9eb43a1",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S01_preservation.json": "718d74646199a70e7c9858e441cecb32521f155b82472da9b519ec102be1b420",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/parallel_stage_check_verification.json": "e09c321826aaccf89fae13e008b8618c4a9db9eeec98299ff1db57e160eb777b",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S00_lock_environment.json": "de93fba9c397d61b5fe674d00a1de1689b641dd8ec176eb59efe74911399728c",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S05_requests.md": "b57a42525b38f7c6c2a870a559a7ec415e5f75b1dfd9adbaec94e4195acf1a3d",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S02.md": "e7e5247e1ac9bf00bfceb31490e88885d921bfb73c7da0d64bc52faa6cdda0c8",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S05_verification.json": "f838dc289e8deba4208a00bf60ff3cdd65538c18fc5c64ce5dc081ac285f1554",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S05.md": "5370ad0a9517fd5a93cd4074b0ea34544ea371bc37683cd218aa49bd6c0a625c",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S00_verification.json": "1b0eddc126439e348151133d969515928fa00b1ef53a208402d2fc8911693ecb",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S00_environment.json": "a7bc5bb2320e7d43fdbdace6f9b71ad8a6fbb282a911002734d3c1e8e0683794",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S01.md": "4acdfe624579e0ebfd69c23f42740aedd051f0dfa44c7e89db7a77ff57298d36",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S01_requests.md": "2c18c3e32e6c4250d632a225efa99147836fdf2989e027a069b746fec9ea90e6",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/parallel_stage_check.md": "4e4c60d9c2c0f416fefa284d1e9fd926f612690ff1661cf380165e1f6d760719",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S02_verification.json": "dca197ce897f571539f11fdc23be855837aa76d38504820efea268a109d96802",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S05_preservation.json": "5f0f8a41696b7a7d760486434ac7cd52892e03a9c598afdbbda6a6d203050829",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S01_preservation_initial.json": "6c2f37f12af837cd219e2bac4c903145d23076ed4ce9def465817d28bf6624c2",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S05_benchmark.json": "a2f46a7a401fedde2d63d9e6574b2ccdb05f6be59ac9ebc6ae5622cac076e214",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S02_validation.json": "6aa516931331ef38fec8587179d8f3b86ceca854c2113ca07313f21f13eac8e4",
+    "/home/sgwon/MD/analysis_code/IBD/docs/inspection/day4_summary.json": "aa16baec6b31aee41e83cf3908d9d891fc806dc90e574f8715fa63008a4fd028",
+    "/home/sgwon/MD/analysis_code/IBD/docs/inspection/prior_day4_audit.md": "37e3bb48d9ea1eeba93de9b8d0a7423fa458edbb62556392fe991270550fea53",
+    "/home/sgwon/MD/analysis_code/IBD/docs/inspection/existing_code_audit.md": "15fc8bf560a83d4dba28cb173e642a080a765be581e8be8a96a75228dc0c1d0e",
+    "/home/sgwon/MD/analysis_code/IBD/docs/inspection/day4_inventory.json": "c30acdcb55712b30a04fadea4c5723189a747e2cce5c32f5e6109dda47056213",
+    "/home/sgwon/MD/analysis_code/IBD/docs/inspection/geometry_audit.md": "891ad262380cdc59041e5b66d3565f047c53c67bbe3a2cdb1393b442268561dd",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S01_artifacts/inventory_timing_part1_chunk100000.json": "4ea09daf0966869864294df6fd779e7369936d1d19114f4cda8021068d85887b",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S01_artifacts/scalar_cache-fill_all_chunk131071.json": "e292be3c0e19d98f98aa0ab6ff724a9d68422a78a4160e28f03cb00cdaec1a0c",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S01_artifacts/scalar_root_all_chunk100000.json": "2fbf6987026e0ba148e7c8ea8e761af6f1522b7bc6c77a49d3e20e6fe3beaeb2",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S01_artifacts/scalar_root_part29_chunk77777.json": "aa1cfa3a269000cb866fff37fec9495f6125645c3944fcda93865c46eb60e9e5",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S01_artifacts/scalar_cache_all_chunk262144.json": "f1d7f71f5b93865c88b23967ecd11aaf727ff9458cb2278c9a57ed544254a15d",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S01_artifacts/inventory_timing_all_chunk262144.json": "c06f55c8f66a959b2d3f080f1eabfa1500695ebc6454162deabd4750dc93dfff",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S01_artifacts/manifest.json": "d3180f9c5ffbbeacb4e86b6fd5ad5ed61d9711103c6b237e269e09a6e25af0ad",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S01_artifacts/scalar_cache_part58_chunk65536.json": "10d25ddf6fcb5067c3ae81da41ca4d128dc6a2f07944b262d02ef3d41e585de6",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S01_artifacts/scalar_root_part1_chunk100000.json": "5104e07d4514a8a13da77acfa52a04368acb968ff2a0aaf65046ffa594d4dddd",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S01_artifacts/inventory_timing_all_chunk100000.json": "422b7c432ccf990c8a64bd762203ca371a945b489509f220bf060764c346b35b",
+    "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S01_artifacts/scalar_cache_part1_chunk65536.json": "f12caf53a4041591ccd906fe0278e3fbc28257230a720e74f4faf30f119a80c7",
+    "/home/sgwon/MD/analysis_code/IBD/pyproject.toml": "5787524affef8dd70c195449769774534699edf46bb8c93277dbc911f70e0211",
+    "/home/sgwon/MD/analysis_code/IBD/requirements.lock": "847c530e18773d4b028305eb8ab8bf498ee9c94fe166a9484534fbf447e90cf5",
+    "/home/sgwon/MD/analysis_code/IBD/README.md": "ba7ff53c532ba8a913d852294b240f64ee163fe5dc0655f2161bfd302b3eaa7b",
+    "/home/sgwon/MD/analysis_code/IBD/IBD_GUI_DEVELOPMENT_PLAN_KO.md": "7e1cc2d114e212c13dabc8eb23299ca3d2c2fd5780bad15bd1366aeaca25da97",
+    "/home/sgwon/MD/analysis_code/IBD/CODEX_SESSION_TASKS_KO.md": "f7d9c3a4a30df908a94c88bb6dd65604e964f110640510ad6cd2de191de81465"
+  },
+  "data": {
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part12_prod.root": [
+      47373892,
+      1788916877727378391
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part35_prod.root": [
+      47137490,
+      1788916902052274213
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part20_prod.root": [
+      47027297,
+      1788916886180342025
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part38_prod.root": [
+      47048762,
+      1788916905216260768
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part09_prod.root": [
+      47315324,
+      1788916874546392124
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part17_prod.root": [
+      47284637,
+      1788916883014355624
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part48_prod.root": [
+      47189715,
+      1788916915786216022
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part50_prod.root": [
+      47178394,
+      1788916917899207108
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part34_prod.root": [
+      47122022,
+      1788916900997278702
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part47_prod.root": [
+      47340543,
+      1788916914729220484
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part26_prod.root": [
+      47258973,
+      1788916892523314851
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part46_prod.root": [
+      47164947,
+      1788916913669224962
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part40_prod.root": [
+      47137600,
+      1788916907329251800
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part19_prod.root": [
+      47150079,
+      1788916885127346545
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part21_prod.root": [
+      47254951,
+      1788916887238337487
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part23_prod.root": [
+      47110677,
+      1788916889349328438
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part29_prod.root": [
+      47358531,
+      1788916895702301271
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part02_prod.root": [
+      47488385,
+      1788916867099424365
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part30_prod.root": [
+      47287653,
+      1788916896761296752
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part24_prod.root": [
+      47308522,
+      1788916890408323901
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part05_prod.root": [
+      47371675,
+      1788916870293410519
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part42_prod.root": [
+      47322023,
+      1788916909450242811
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part14_prod.root": [
+      47219207,
+      1788916879844369267
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part44_prod.root": [
+      47043191,
+      1788916911559233883
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part33_prod.root": [
+      47407852,
+      1788916899942283193
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part36_prod.root": [
+      47151582,
+      1788916903108269723
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part39_prod.root": [
+      47205336,
+      1788916906274256277
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part15_prod.root": [
+      47246371,
+      1788916880901364714
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part55_prod.root": [
+      47268410,
+      1788916923272184492
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part16_prod.root": [
+      47060093,
+      1788916881955360179
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part18_prod.root": [
+      47205590,
+      1788916884071351082
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part32_prod.root": [
+      47242683,
+      1788916898880287718
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part11_prod.root": [
+      47367913,
+      1788916876666382968
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part41_prod.root": [
+      47391119,
+      1788916908390247301
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part01_prod.root": [
+      47576957,
+      1788916866036428980
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part25_prod.root": [
+      47144020,
+      1788916891464319381
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part10_prod.root": [
+      47358655,
+      1788916875606387545
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part49_prod.root": [
+      47140414,
+      1788916916842211565
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part58_prod.root": [
+      46311038,
+      1788916926431171225
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part04_prod.root": [
+      47623323,
+      1788916869232415117
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part43_prod.root": [
+      47164562,
+      1788916910506238339
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part54_prod.root": [
+      47257583,
+      1788916922214188940
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part07_prod.root": [
+      47721091,
+      1788916872420401314
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part31_prod.root": [
+      47366326,
+      1788916897822292228
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part06_prod.root": [
+      47262221,
+      1788916871351405941
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part03_prod.root": [
+      47613632,
+      1788916868166419737
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part37_prod.root": [
+      47072954,
+      1788916904162265244
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part56_prod.root": [
+      47243964,
+      1788916924330180045
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part53_prod.root": [
+      47252936,
+      1788916921155193395
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part22_prod.root": [
+      47147874,
+      1788916888294332959
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part27_prod.root": [
+      47288072,
+      1788916893582310325
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part08_prod.root": [
+      47635030,
+      1788916873486396705
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part28_prod.root": [
+      47303933,
+      1788916894641305800
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part52_prod.root": [
+      47136697,
+      1788916920015198193
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part45_prod.root": [
+      47058226,
+      1788916912613229426
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part51_prod.root": [
+      47332713,
+      1788916918960202637
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part13_prod.root": [
+      47308360,
+      1788916878786373826
+    ],
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part57_prod.root": [
+      47428122,
+      1788916925393175582
+    ]
+  }
+}

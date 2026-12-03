@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "selector_version": "s03-selection-1",
+  "python": "3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]",
+  "platform": "Linux-7.0.0-31-generic-x86_64-with-glibc2.39",
+  "cpu": "AMD Ryzen 9 9950X 16-Core Processor",
+  "code_sha256": {
+    "src/ibd_analysis/selection/__init__.py": "52defc2f9e081b8c56ab0cc3ca8b15a9b69034e2cc28eeead7eb7d6b0ed68b1a",
+    "src/ibd_analysis/selection/artifacts.py": "8358676ff330535e3eee8d1ba03bd5d4640b9c75da8895e7f5bb54817366666e",
+    "src/ibd_analysis/selection/inputs.py": "b422ffd1ab348ad0b8a78419f90c74c063f239fb5d82b39918f7ef2ac6c61950",
+    "src/ibd_analysis/selection/legacy.py": "e842875a0cc33c5680f479fa9ca32d0e2154b0c338e32da63bce0aae751d54bd",
+    "src/ibd_analysis/selection/pairs.py": "53aca0d7d7dd3d78d130451d0496f7a3394151afca9bb5c1a299f56df0f734ff",
+    "src/ibd_analysis/selection/profiles.py": "8b647d0297809dfce5f37bcfd96deb4d5ef4811cf4e5ab20e2e2c93e98677510",
+    "src/ibd_analysis/selection/stage.py": "a94523ab87322e10f4f5fd45f7df0bb7e592e723fe1a1a3e512bbd7e97c6e465",
+    "src/ibd_analysis/selection/veto.py": "d2a4f1aa542d52996197e229067333174187c2a391b3822f749efb0ea4d24b0c",
+    "tests/s03/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/s03/benchmark_density.py": "babbe139bac1204ed34c6c89cc5af02328ce6cd8946e224768e721d5ee3a4d71",
+    "tests/s03/oracle.py": "e4152a67d179e2472064778b7dd25e9e448c60d6f48793d93ec1a4d64fd9bfb6",
+    "tests/s03/run_day4.py": "866d5a4490291b530634da9fe014eb0ebb6b5a7cefdf7d2b8ab7901c5db85c75",
+    "tests/s03/support.py": "25ab6742916f76b89630f9eb7c8b2cac341738da93becc18f7d2587d135f6045",
+    "tests/s03/test_calibration_artifacts.py": "7a309c650a58543a8fc844f5bb777c28241025853c3c489001116d1bac7ed53c",
+    "tests/s03/test_legacy.py": "4c710f185df91c47840ff216ad0ed847052b057bb8c4729a48797f35f5f5c3bc",
+    "tests/s03/test_selection.py": "077874f8f312c426e21889cb4f42046757154e45dd95b895a75b32b372b0cde7",
+    "tests/s03/verify_artifacts.py": "57fd3dc3e743e4d740e2e5c8423b45457c711dad75cef9872bf6e3184fac6b2a"
+  },
+  "test_suites": {
+    "S03_pytest.xml": {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "92",
+      "time": "14.713",
+      "timestamp": "2026-09-12T03:22:33.009731+09:00",
+      "hostname": "system"
+    },
+    "S03_regression_pytest.xml": {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "313",
+      "time": "23.860",
+      "timestamp": "2026-09-12T03:18:42.112907+09:00",
+      "hostname": "system"
+    }
+  },
+  "checks": {
+    "ruff_check_src_tests": "passed",
+    "ruff_format_check_src_tests": "passed (71 files)",
+    "compileall_selection": "passed",
+    "pip_check": "passed",
+    "real_artifact_parity_and_final_selector_replay": "passed"
+  },
+  "evidence_sha256": {
+    "docs/handoff/S03_validation.json": "5e68791de636864ad6b820a902dc176430d47888d9f11c17bfd029ee1aa0be55",
+    "docs/handoff/S03_density.json": "797a0e0054e2b516091fc8fc4a82f95ba5c61c479a3336a433d5c73fd59d6521",
+    "docs/handoff/S03_regression_pytest.xml": "60af30ad355e9fff08e09a8f547eb7109559ba7fa74bff60f0214072e679e94d",
+    "docs/handoff/S03_preservation_initial.json": "a30277a435474e4fe00d1acb1bac6fd3ab808f3f9af70c720a5281a069bb7c2e",
+    "docs/handoff/S03_preservation.json": "ffe50df3c7204747e0c75056c62e95d297d4e8479b3afc663a9e6a1d33f3a733",
+    "docs/handoff/S03.md": "cc3fde99402d899c4bddfe99bbca3dc766060e39401f7e24804b007f9ad2da54",
+    "docs/handoff/S03_pytest.xml": "9725b98aad24919e95baeb5ccb0b6784dcc0cf3ec31e3ce8eeb0c3425ef4383d"
+  },
+  "scope": "S03 only; S04 not started; 58-part selection not executed"
+}

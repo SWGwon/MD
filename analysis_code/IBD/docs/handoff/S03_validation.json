@@ -1,0 +1,1700 @@
+{
+  "status": "passed",
+  "command": ".venv/bin/python tests/s03/verify_artifacts.py",
+  "python": "3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]",
+  "platform": "Linux-7.0.0-31-generic-x86_64-with-glibc2.39",
+  "runs": {
+    "part01_chunk100000": {
+      "command": [
+        "tests/s03/run_day4.py",
+        "--parts",
+        "1",
+        "--chunk",
+        "100000",
+        "--output",
+        "/home/sgwon/MD/results/ibd_gui/S03/part01_chunk100000"
+      ],
+      "manifest_hash": "3213ff94f3552c5bb05b02cc04a46ca2e7ae2ced1ca978f1dfd23ddf955f8644",
+      "config_hash": "c5e3e322c1011ee7490552dbae41251b40cfd91b94def982c3a4380db9f44d33",
+      "elapsed_seconds": 48.867143065988785,
+      "peak_rss_mib": 429.19140625,
+      "parts": [
+        {
+          "part": 1,
+          "seconds": 47.85800381199806,
+          "records": 544524,
+          "generated_pairs": 24762,
+          "accepted_pairs": 3694,
+          "input_sha256": "3cd97ffa9eb841b9d8ced59a65c5b6cf34f7f5b7a052b24314c3d8169ea00fde"
+        }
+      ],
+      "generated_pairs": 24762,
+      "accepted_pairs": 3694,
+      "accepted_id_sha256": "869b39c560f7321342af5d6f886859c90a7f59fdb347337ae10e965845a7f74a",
+      "all_id_sha256": "69a067752c5b400c6e2d0ac20186bfde59e3f1d491376c19adc6d4062dfc1ca6",
+      "legacy_comparison": null,
+      "pair_artifact_sha256": "ac2203c90613d4267cc7fc5cb0741a67dc2a7ee81e8915c1b8a6e2a905626f4b",
+      "output": "/home/sgwon/MD/results/ibd_gui/S03/part01_chunk100000",
+      "stages": [
+        {
+          "selector_version": "s03-selection-1",
+          "execution_id": "c8bde191e985ef9ade86468ac3db97fd6dcec7a4dbef122ec6b4584bba2df330",
+          "segment_id": "segment:v1:0aefcfdcd094820d9585978a48459b9bdc85cabf661d6948ef1e4886000004c0",
+          "complete": true,
+          "source_records": {
+            "source": 544524,
+            "tag_true": 136717,
+            "tag_false": 407807,
+            "tag_unknown": 0,
+            "main_pass": 410555,
+            "calibration_pass": 544524,
+            "main_failed_tag_true": 89084,
+            "ch2_only": 62316,
+            "ch3_only": 62797,
+            "stream_unknown": 0
+          },
+          "generated_pairs": 24762,
+          "accepted_pairs": 3694,
+          "halo_ns": 600000,
+          "max_buffer_records": 100001,
+          "cutflow": [
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.tag_state",
+              "population": "records",
+              "entered": 544524,
+              "passed": 407807,
+              "rejected": 136717,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.main_pass",
+              "population": "records",
+              "entered": 544524,
+              "passed": 410555,
+              "rejected": 133969,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.calibration_pass",
+              "population": "records",
+              "entered": 544524,
+              "passed": 544524,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.input_time",
+              "population": "pairs",
+              "entered": 24762,
+              "passed": 24762,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.main_quality",
+              "population": "pairs",
+              "entered": 24762,
+              "passed": 15092,
+              "rejected": 9670,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.calibration",
+              "population": "pairs",
+              "entered": 15092,
+              "passed": 15092,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.prompt_range",
+              "population": "pairs",
+              "entered": 15092,
+              "passed": 12054,
+              "rejected": 3038,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.delayed_range",
+              "population": "pairs",
+              "entered": 12054,
+              "passed": 7255,
+              "rejected": 4799,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.dt_window",
+              "population": "pairs",
+              "entered": 7255,
+              "passed": 7255,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.same_record_tag",
+              "population": "pairs",
+              "entered": 7255,
+              "passed": 5361,
+              "rejected": 1894,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.observed_veto_window",
+              "population": "pairs",
+              "entered": 5361,
+              "passed": 4483,
+              "rejected": 878,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.veto_unknown",
+              "population": "pairs",
+              "entered": 4483,
+              "passed": 4483,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.context_truncated",
+              "population": "pairs",
+              "entered": 4483,
+              "passed": 4483,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.multiplicity",
+              "population": "pairs",
+              "entered": 4483,
+              "passed": 3694,
+              "rejected": 789,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.shared_event",
+              "population": "pairs",
+              "entered": 3694,
+              "passed": 3694,
+              "rejected": 0,
+              "unknown": 0
+            }
+          ],
+          "failed_bit_counts": {
+            "INPUT_TIME": 0,
+            "MAIN_QUALITY": 9670,
+            "CALIBRATION": 0,
+            "PROMPT_RANGE": 9865,
+            "DELAYED_RANGE": 12768,
+            "DT_WINDOW": 0,
+            "SAME_RECORD_TAG": 10281,
+            "OBSERVED_VETO_WINDOW": 12489,
+            "VETO_UNKNOWN": 0,
+            "CONTEXT_TRUNCATED": 0,
+            "MULTIPLICITY": 6505,
+            "SHARED_EVENT": 0
+          },
+          "history_scope": "observed_muon_tags",
+          "complete_muon_history": "unavailable: no independent veto trigger",
+          "daq_live_time_s": null,
+          "observed_veto_interval_count": 135046,
+          "observed_veto_union_ns": 29839566640
+        }
+      ],
+      "final_selector_replayed_pairs": 24762
+    },
+    "parts01_02_chunk65537": {
+      "command": [
+        "tests/s03/run_day4.py",
+        "--parts",
+        "1",
+        "2",
+        "--chunk",
+        "65537",
+        "--output",
+        "/home/sgwon/MD/results/ibd_gui/S03/parts01_02_chunk65537"
+      ],
+      "manifest_hash": "3213ff94f3552c5bb05b02cc04a46ca2e7ae2ced1ca978f1dfd23ddf955f8644",
+      "config_hash": "c5e3e322c1011ee7490552dbae41251b40cfd91b94def982c3a4380db9f44d33",
+      "elapsed_seconds": 96.3700116849941,
+      "peak_rss_mib": 472.81640625,
+      "parts": [
+        {
+          "part": 1,
+          "seconds": 48.063334888996906,
+          "records": 544524,
+          "generated_pairs": 24762,
+          "accepted_pairs": 3694,
+          "input_sha256": "3cd97ffa9eb841b9d8ced59a65c5b6cf34f7f5b7a052b24314c3d8169ea00fde"
+        },
+        {
+          "part": 2,
+          "seconds": 46.42052950100333,
+          "records": 543446,
+          "generated_pairs": 23957,
+          "accepted_pairs": 3544,
+          "input_sha256": "667783b6b8d4a940a42ca638a39eb2ae5cbe06685b8e82598c8060360343a255"
+        }
+      ],
+      "generated_pairs": 48719,
+      "accepted_pairs": 7238,
+      "accepted_id_sha256": "178c11d6d6e1ef7fc5ae145163a41d889d340363954c71873da8433cd6c086af",
+      "all_id_sha256": "17fef90c9be538f4b0061585f3a0db3b538803919b287882182abf0f88699d00",
+      "legacy_comparison": null,
+      "pair_artifact_sha256": "760551f32b8cff5ecfbb1636b778b6a2683557050fb05483a720c7d49786d6e2",
+      "output": "/home/sgwon/MD/results/ibd_gui/S03/parts01_02_chunk65537",
+      "stages": [
+        {
+          "selector_version": "s03-selection-1",
+          "execution_id": "c8bde191e985ef9ade86468ac3db97fd6dcec7a4dbef122ec6b4584bba2df330",
+          "segment_id": "segment:v1:0aefcfdcd094820d9585978a48459b9bdc85cabf661d6948ef1e4886000004c0",
+          "complete": true,
+          "source_records": {
+            "source": 544524,
+            "tag_true": 136717,
+            "tag_false": 407807,
+            "tag_unknown": 0,
+            "main_pass": 410555,
+            "calibration_pass": 544524,
+            "main_failed_tag_true": 89084,
+            "ch2_only": 62316,
+            "ch3_only": 62797,
+            "stream_unknown": 0
+          },
+          "generated_pairs": 24762,
+          "accepted_pairs": 3694,
+          "halo_ns": 600000,
+          "max_buffer_records": 65539,
+          "cutflow": [
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.tag_state",
+              "population": "records",
+              "entered": 544524,
+              "passed": 407807,
+              "rejected": 136717,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.main_pass",
+              "population": "records",
+              "entered": 544524,
+              "passed": 410555,
+              "rejected": 133969,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.calibration_pass",
+              "population": "records",
+              "entered": 544524,
+              "passed": 544524,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.input_time",
+              "population": "pairs",
+              "entered": 24762,
+              "passed": 24762,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.main_quality",
+              "population": "pairs",
+              "entered": 24762,
+              "passed": 15092,
+              "rejected": 9670,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.calibration",
+              "population": "pairs",
+              "entered": 15092,
+              "passed": 15092,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.prompt_range",
+              "population": "pairs",
+              "entered": 15092,
+              "passed": 12054,
+              "rejected": 3038,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.delayed_range",
+              "population": "pairs",
+              "entered": 12054,
+              "passed": 7255,
+              "rejected": 4799,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.dt_window",
+              "population": "pairs",
+              "entered": 7255,
+              "passed": 7255,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.same_record_tag",
+              "population": "pairs",
+              "entered": 7255,
+              "passed": 5361,
+              "rejected": 1894,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.observed_veto_window",
+              "population": "pairs",
+              "entered": 5361,
+              "passed": 4483,
+              "rejected": 878,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.veto_unknown",
+              "population": "pairs",
+              "entered": 4483,
+              "passed": 4483,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.context_truncated",
+              "population": "pairs",
+              "entered": 4483,
+              "passed": 4483,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.multiplicity",
+              "population": "pairs",
+              "entered": 4483,
+              "passed": 3694,
+              "rejected": 789,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.shared_event",
+              "population": "pairs",
+              "entered": 3694,
+              "passed": 3694,
+              "rejected": 0,
+              "unknown": 0
+            }
+          ],
+          "failed_bit_counts": {
+            "INPUT_TIME": 0,
+            "MAIN_QUALITY": 9670,
+            "CALIBRATION": 0,
+            "PROMPT_RANGE": 9865,
+            "DELAYED_RANGE": 12768,
+            "DT_WINDOW": 0,
+            "SAME_RECORD_TAG": 10281,
+            "OBSERVED_VETO_WINDOW": 12489,
+            "VETO_UNKNOWN": 0,
+            "CONTEXT_TRUNCATED": 0,
+            "MULTIPLICITY": 6505,
+            "SHARED_EVENT": 0
+          },
+          "history_scope": "observed_muon_tags",
+          "complete_muon_history": "unavailable: no independent veto trigger",
+          "daq_live_time_s": null,
+          "observed_veto_interval_count": 135046,
+          "observed_veto_union_ns": 29839566640
+        },
+        {
+          "selector_version": "s03-selection-1",
+          "execution_id": "66f562f21adf988b09b617861f15c646625f1160fb744cbe36d1456e1c463a73",
+          "segment_id": "segment:v1:ada273be64064f9e757ea3a6f833ab6ccc3caf903edeac2e4d6c8aaf3fcf4f94",
+          "complete": true,
+          "source_records": {
+            "source": 543446,
+            "tag_true": 136273,
+            "tag_false": 407173,
+            "tag_unknown": 0,
+            "main_pass": 409127,
+            "calibration_pass": 543446,
+            "main_failed_tag_true": 88971,
+            "ch2_only": 62368,
+            "ch3_only": 62417,
+            "stream_unknown": 0
+          },
+          "generated_pairs": 23957,
+          "accepted_pairs": 3544,
+          "halo_ns": 600000,
+          "max_buffer_records": 65540,
+          "cutflow": [
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.tag_state",
+              "population": "records",
+              "entered": 543446,
+              "passed": 407173,
+              "rejected": 136273,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.main_pass",
+              "population": "records",
+              "entered": 543446,
+              "passed": 409127,
+              "rejected": 134319,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.calibration_pass",
+              "population": "records",
+              "entered": 543446,
+              "passed": 543446,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.input_time",
+              "population": "pairs",
+              "entered": 23957,
+              "passed": 23957,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.main_quality",
+              "population": "pairs",
+              "entered": 23957,
+              "passed": 14251,
+              "rejected": 9706,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.calibration",
+              "population": "pairs",
+              "entered": 14251,
+              "passed": 14251,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.prompt_range",
+              "population": "pairs",
+              "entered": 14251,
+              "passed": 11383,
+              "rejected": 2868,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.delayed_range",
+              "population": "pairs",
+              "entered": 11383,
+              "passed": 6948,
+              "rejected": 4435,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.dt_window",
+              "population": "pairs",
+              "entered": 6948,
+              "passed": 6948,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.same_record_tag",
+              "population": "pairs",
+              "entered": 6948,
+              "passed": 5105,
+              "rejected": 1843,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.observed_veto_window",
+              "population": "pairs",
+              "entered": 5105,
+              "passed": 4219,
+              "rejected": 886,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.veto_unknown",
+              "population": "pairs",
+              "entered": 4219,
+              "passed": 4219,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.context_truncated",
+              "population": "pairs",
+              "entered": 4219,
+              "passed": 4219,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.multiplicity",
+              "population": "pairs",
+              "entered": 4219,
+              "passed": 3544,
+              "rejected": 675,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.shared_event",
+              "population": "pairs",
+              "entered": 3544,
+              "passed": 3544,
+              "rejected": 0,
+              "unknown": 0
+            }
+          ],
+          "failed_bit_counts": {
+            "INPUT_TIME": 0,
+            "MAIN_QUALITY": 9706,
+            "CALIBRATION": 0,
+            "PROMPT_RANGE": 9746,
+            "DELAYED_RANGE": 12293,
+            "DT_WINDOW": 0,
+            "SAME_RECORD_TAG": 10346,
+            "OBSERVED_VETO_WINDOW": 12374,
+            "VETO_UNKNOWN": 0,
+            "CONTEXT_TRUNCATED": 0,
+            "MULTIPLICITY": 5972,
+            "SHARED_EVENT": 0
+          },
+          "history_scope": "observed_muon_tags",
+          "complete_muon_history": "unavailable: no independent veto trigger",
+          "daq_live_time_s": null,
+          "observed_veto_interval_count": 134640,
+          "observed_veto_union_ns": 29746043952
+        }
+      ],
+      "final_selector_replayed_pairs": 48719
+    },
+    "parts01_02_chunk100000": {
+      "command": [
+        "tests/s03/run_day4.py",
+        "--parts",
+        "1",
+        "2",
+        "--chunk",
+        "100000",
+        "--output",
+        "/home/sgwon/MD/results/ibd_gui/S03/parts01_02_chunk100000"
+      ],
+      "manifest_hash": "3213ff94f3552c5bb05b02cc04a46ca2e7ae2ced1ca978f1dfd23ddf955f8644",
+      "config_hash": "c5e3e322c1011ee7490552dbae41251b40cfd91b94def982c3a4380db9f44d33",
+      "elapsed_seconds": 97.15621412100154,
+      "peak_rss_mib": 528.00390625,
+      "parts": [
+        {
+          "part": 1,
+          "seconds": 48.73931345400342,
+          "records": 544524,
+          "generated_pairs": 24762,
+          "accepted_pairs": 3694,
+          "input_sha256": "3cd97ffa9eb841b9d8ced59a65c5b6cf34f7f5b7a052b24314c3d8169ea00fde"
+        },
+        {
+          "part": 2,
+          "seconds": 46.52209198998753,
+          "records": 543446,
+          "generated_pairs": 23957,
+          "accepted_pairs": 3544,
+          "input_sha256": "667783b6b8d4a940a42ca638a39eb2ae5cbe06685b8e82598c8060360343a255"
+        }
+      ],
+      "generated_pairs": 48719,
+      "accepted_pairs": 7238,
+      "accepted_id_sha256": "178c11d6d6e1ef7fc5ae145163a41d889d340363954c71873da8433cd6c086af",
+      "all_id_sha256": "17fef90c9be538f4b0061585f3a0db3b538803919b287882182abf0f88699d00",
+      "legacy_comparison": null,
+      "pair_artifact_sha256": "760551f32b8cff5ecfbb1636b778b6a2683557050fb05483a720c7d49786d6e2",
+      "output": "/home/sgwon/MD/results/ibd_gui/S03/parts01_02_chunk100000",
+      "stages": [
+        {
+          "selector_version": "s03-selection-1",
+          "execution_id": "c8bde191e985ef9ade86468ac3db97fd6dcec7a4dbef122ec6b4584bba2df330",
+          "segment_id": "segment:v1:0aefcfdcd094820d9585978a48459b9bdc85cabf661d6948ef1e4886000004c0",
+          "complete": true,
+          "source_records": {
+            "source": 544524,
+            "tag_true": 136717,
+            "tag_false": 407807,
+            "tag_unknown": 0,
+            "main_pass": 410555,
+            "calibration_pass": 544524,
+            "main_failed_tag_true": 89084,
+            "ch2_only": 62316,
+            "ch3_only": 62797,
+            "stream_unknown": 0
+          },
+          "generated_pairs": 24762,
+          "accepted_pairs": 3694,
+          "halo_ns": 600000,
+          "max_buffer_records": 100001,
+          "cutflow": [
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.tag_state",
+              "population": "records",
+              "entered": 544524,
+              "passed": 407807,
+              "rejected": 136717,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.main_pass",
+              "population": "records",
+              "entered": 544524,
+              "passed": 410555,
+              "rejected": 133969,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.calibration_pass",
+              "population": "records",
+              "entered": 544524,
+              "passed": 544524,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.input_time",
+              "population": "pairs",
+              "entered": 24762,
+              "passed": 24762,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.main_quality",
+              "population": "pairs",
+              "entered": 24762,
+              "passed": 15092,
+              "rejected": 9670,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.calibration",
+              "population": "pairs",
+              "entered": 15092,
+              "passed": 15092,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.prompt_range",
+              "population": "pairs",
+              "entered": 15092,
+              "passed": 12054,
+              "rejected": 3038,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.delayed_range",
+              "population": "pairs",
+              "entered": 12054,
+              "passed": 7255,
+              "rejected": 4799,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.dt_window",
+              "population": "pairs",
+              "entered": 7255,
+              "passed": 7255,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.same_record_tag",
+              "population": "pairs",
+              "entered": 7255,
+              "passed": 5361,
+              "rejected": 1894,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.observed_veto_window",
+              "population": "pairs",
+              "entered": 5361,
+              "passed": 4483,
+              "rejected": 878,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.veto_unknown",
+              "population": "pairs",
+              "entered": 4483,
+              "passed": 4483,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.context_truncated",
+              "population": "pairs",
+              "entered": 4483,
+              "passed": 4483,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.multiplicity",
+              "population": "pairs",
+              "entered": 4483,
+              "passed": 3694,
+              "rejected": 789,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.shared_event",
+              "population": "pairs",
+              "entered": 3694,
+              "passed": 3694,
+              "rejected": 0,
+              "unknown": 0
+            }
+          ],
+          "failed_bit_counts": {
+            "INPUT_TIME": 0,
+            "MAIN_QUALITY": 9670,
+            "CALIBRATION": 0,
+            "PROMPT_RANGE": 9865,
+            "DELAYED_RANGE": 12768,
+            "DT_WINDOW": 0,
+            "SAME_RECORD_TAG": 10281,
+            "OBSERVED_VETO_WINDOW": 12489,
+            "VETO_UNKNOWN": 0,
+            "CONTEXT_TRUNCATED": 0,
+            "MULTIPLICITY": 6505,
+            "SHARED_EVENT": 0
+          },
+          "history_scope": "observed_muon_tags",
+          "complete_muon_history": "unavailable: no independent veto trigger",
+          "daq_live_time_s": null,
+          "observed_veto_interval_count": 135046,
+          "observed_veto_union_ns": 29839566640
+        },
+        {
+          "selector_version": "s03-selection-1",
+          "execution_id": "66f562f21adf988b09b617861f15c646625f1160fb744cbe36d1456e1c463a73",
+          "segment_id": "segment:v1:ada273be64064f9e757ea3a6f833ab6ccc3caf903edeac2e4d6c8aaf3fcf4f94",
+          "complete": true,
+          "source_records": {
+            "source": 543446,
+            "tag_true": 136273,
+            "tag_false": 407173,
+            "tag_unknown": 0,
+            "main_pass": 409127,
+            "calibration_pass": 543446,
+            "main_failed_tag_true": 88971,
+            "ch2_only": 62368,
+            "ch3_only": 62417,
+            "stream_unknown": 0
+          },
+          "generated_pairs": 23957,
+          "accepted_pairs": 3544,
+          "halo_ns": 600000,
+          "max_buffer_records": 100002,
+          "cutflow": [
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.tag_state",
+              "population": "records",
+              "entered": 543446,
+              "passed": 407173,
+              "rejected": 136273,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.main_pass",
+              "population": "records",
+              "entered": 543446,
+              "passed": 409127,
+              "rejected": 134319,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.calibration_pass",
+              "population": "records",
+              "entered": 543446,
+              "passed": 543446,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.input_time",
+              "population": "pairs",
+              "entered": 23957,
+              "passed": 23957,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.main_quality",
+              "population": "pairs",
+              "entered": 23957,
+              "passed": 14251,
+              "rejected": 9706,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.calibration",
+              "population": "pairs",
+              "entered": 14251,
+              "passed": 14251,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.prompt_range",
+              "population": "pairs",
+              "entered": 14251,
+              "passed": 11383,
+              "rejected": 2868,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.delayed_range",
+              "population": "pairs",
+              "entered": 11383,
+              "passed": 6948,
+              "rejected": 4435,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.dt_window",
+              "population": "pairs",
+              "entered": 6948,
+              "passed": 6948,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.same_record_tag",
+              "population": "pairs",
+              "entered": 6948,
+              "passed": 5105,
+              "rejected": 1843,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.observed_veto_window",
+              "population": "pairs",
+              "entered": 5105,
+              "passed": 4219,
+              "rejected": 886,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.veto_unknown",
+              "population": "pairs",
+              "entered": 4219,
+              "passed": 4219,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.context_truncated",
+              "population": "pairs",
+              "entered": 4219,
+              "passed": 4219,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.multiplicity",
+              "population": "pairs",
+              "entered": 4219,
+              "passed": 3544,
+              "rejected": 675,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.shared_event",
+              "population": "pairs",
+              "entered": 3544,
+              "passed": 3544,
+              "rejected": 0,
+              "unknown": 0
+            }
+          ],
+          "failed_bit_counts": {
+            "INPUT_TIME": 0,
+            "MAIN_QUALITY": 9706,
+            "CALIBRATION": 0,
+            "PROMPT_RANGE": 9746,
+            "DELAYED_RANGE": 12293,
+            "DT_WINDOW": 0,
+            "SAME_RECORD_TAG": 10346,
+            "OBSERVED_VETO_WINDOW": 12374,
+            "VETO_UNKNOWN": 0,
+            "CONTEXT_TRUNCATED": 0,
+            "MULTIPLICITY": 5972,
+            "SHARED_EVENT": 0
+          },
+          "history_scope": "observed_muon_tags",
+          "complete_muon_history": "unavailable: no independent veto trigger",
+          "daq_live_time_s": null,
+          "observed_veto_interval_count": 134640,
+          "observed_veto_union_ns": 29746043952
+        }
+      ],
+      "final_selector_replayed_pairs": 48719
+    },
+    "part58_chunk65537": {
+      "command": [
+        "tests/s03/run_day4.py",
+        "--parts",
+        "58",
+        "--chunk",
+        "65537",
+        "--output",
+        "/home/sgwon/MD/results/ibd_gui/S03/part58_chunk65537"
+      ],
+      "manifest_hash": "3213ff94f3552c5bb05b02cc04a46ca2e7ae2ced1ca978f1dfd23ddf955f8644",
+      "config_hash": "c5e3e322c1011ee7490552dbae41251b40cfd91b94def982c3a4380db9f44d33",
+      "elapsed_seconds": 49.31399810400035,
+      "peak_rss_mib": 381.7421875,
+      "parts": [
+        {
+          "part": 58,
+          "seconds": 48.08493057399755,
+          "records": 527267,
+          "generated_pairs": 24077,
+          "accepted_pairs": 3122,
+          "input_sha256": "2863727f2a02328b7cd01c0081148a1640b88e1c6b8a2827c070461b97498f96"
+        }
+      ],
+      "generated_pairs": 24077,
+      "accepted_pairs": 3122,
+      "accepted_id_sha256": "03b47c00f242940dc7f787ea0a9fc40caeff6a151be5b2dbaf18b86daba922be",
+      "all_id_sha256": "5d22c16efcb4def890cc5be4355940a542a570060f8a566e9d5af496763edef0",
+      "legacy_comparison": null,
+      "pair_artifact_sha256": "a357a2e8625fd5557ce23531db38233fb08730ed0fb27ca927d8c6fd55213721",
+      "output": "/home/sgwon/MD/results/ibd_gui/S03/part58_chunk65537",
+      "stages": [
+        {
+          "selector_version": "s03-selection-1",
+          "execution_id": "fe728f8847f79dc84933686ab9e3f8429bed065d7fabd680d9eb869f093ce667",
+          "segment_id": "segment:v1:c22171936ad0dc9b6073f12d96b7d9ff03c2c94509af4058986a66f6cbc2ec44",
+          "complete": true,
+          "source_records": {
+            "source": 527267,
+            "tag_true": 163217,
+            "tag_false": 364050,
+            "tag_unknown": 0,
+            "main_pass": 395153,
+            "calibration_pass": 527267,
+            "main_failed_tag_true": 90837,
+            "ch2_only": 90810,
+            "ch3_only": 55488,
+            "stream_unknown": 0
+          },
+          "generated_pairs": 24077,
+          "accepted_pairs": 3122,
+          "halo_ns": 600000,
+          "max_buffer_records": 65538,
+          "cutflow": [
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.tag_state",
+              "population": "records",
+              "entered": 527267,
+              "passed": 364050,
+              "rejected": 163217,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.main_pass",
+              "population": "records",
+              "entered": 527267,
+              "passed": 395153,
+              "rejected": 132114,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.calibration_pass",
+              "population": "records",
+              "entered": 527267,
+              "passed": 527267,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.input_time",
+              "population": "pairs",
+              "entered": 24077,
+              "passed": 24077,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.main_quality",
+              "population": "pairs",
+              "entered": 24077,
+              "passed": 14565,
+              "rejected": 9512,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.calibration",
+              "population": "pairs",
+              "entered": 14565,
+              "passed": 14565,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.prompt_range",
+              "population": "pairs",
+              "entered": 14565,
+              "passed": 11712,
+              "rejected": 2853,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.delayed_range",
+              "population": "pairs",
+              "entered": 11712,
+              "passed": 7164,
+              "rejected": 4548,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.dt_window",
+              "population": "pairs",
+              "entered": 7164,
+              "passed": 7164,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.same_record_tag",
+              "population": "pairs",
+              "entered": 7164,
+              "passed": 4683,
+              "rejected": 2481,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.observed_veto_window",
+              "population": "pairs",
+              "entered": 4683,
+              "passed": 3920,
+              "rejected": 763,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.veto_unknown",
+              "population": "pairs",
+              "entered": 3920,
+              "passed": 3920,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.context_truncated",
+              "population": "pairs",
+              "entered": 3920,
+              "passed": 3920,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.multiplicity",
+              "population": "pairs",
+              "entered": 3920,
+              "passed": 3122,
+              "rejected": 798,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.shared_event",
+              "population": "pairs",
+              "entered": 3122,
+              "passed": 3122,
+              "rejected": 0,
+              "unknown": 0
+            }
+          ],
+          "failed_bit_counts": {
+            "INPUT_TIME": 0,
+            "MAIN_QUALITY": 9512,
+            "CALIBRATION": 0,
+            "PROMPT_RANGE": 9616,
+            "DELAYED_RANGE": 12168,
+            "DT_WINDOW": 0,
+            "SAME_RECORD_TAG": 11527,
+            "OBSERVED_VETO_WINDOW": 13283,
+            "VETO_UNKNOWN": 0,
+            "CONTEXT_TRUNCATED": 0,
+            "MULTIPLICITY": 6452,
+            "SHARED_EVENT": 0
+          },
+          "history_scope": "observed_muon_tags",
+          "complete_muon_history": "unavailable: no independent veto trigger",
+          "daq_live_time_s": null,
+          "observed_veto_interval_count": 160129,
+          "observed_veto_union_ns": 35495353168
+        }
+      ],
+      "final_selector_replayed_pairs": 24077
+    },
+    "legacy_part01_chunk100000": {
+      "command": [
+        "tests/s03/run_day4.py",
+        "--parts",
+        "1",
+        "--chunk",
+        "100000",
+        "--legacy",
+        "--output",
+        "/home/sgwon/MD/results/ibd_gui/S03/legacy_part01_chunk100000"
+      ],
+      "manifest_hash": "3213ff94f3552c5bb05b02cc04a46ca2e7ae2ced1ca978f1dfd23ddf955f8644",
+      "config_hash": "d9f90704436f2fee0bd28d6747aef2d5afc1bf2610df0d7ee0401596820074b0",
+      "elapsed_seconds": 48.53288751799846,
+      "peak_rss_mib": 469.79296875,
+      "parts": [
+        {
+          "part": 1,
+          "seconds": 43.338449082002626,
+          "records": 544524,
+          "generated_pairs": 23495,
+          "accepted_pairs": 4148,
+          "input_sha256": "3cd97ffa9eb841b9d8ced59a65c5b6cf34f7f5b7a052b24314c3d8169ea00fde"
+        }
+      ],
+      "generated_pairs": 23495,
+      "accepted_pairs": 4148,
+      "accepted_id_sha256": "ce6d789ca2d329162e96737a786275198e603992e87b4be862564630fa618ca3",
+      "all_id_sha256": "a89653c9cf111c109cc284910de4e2c1d515b81f061052577c49ec99ef5bc6bf",
+      "legacy_comparison": {
+        "expected_pairs": 4148,
+        "actual_pairs": 4148,
+        "missing_ids": [],
+        "extra_ids": [],
+        "isolated_annotation_match": true
+      },
+      "pair_artifact_sha256": "da8fc51edf9fbd22b084b7240c4ddc4861b473b18019187b6ddbfdbad0a16ac4",
+      "output": "/home/sgwon/MD/results/ibd_gui/S03/legacy_part01_chunk100000",
+      "stages": [
+        {
+          "selector_version": "s03-selection-1",
+          "execution_id": "7b2521240879660234a8eae2ec154918d67ef9049bfc5418710690d3dea8025d",
+          "segment_id": "segment:v1:0aefcfdcd094820d9585978a48459b9bdc85cabf661d6948ef1e4886000004c0",
+          "complete": true,
+          "source_records": {
+            "source": 544524,
+            "tag_true": 128227,
+            "tag_false": 416297,
+            "tag_unknown": 0,
+            "main_pass": 389727,
+            "calibration_pass": 544524,
+            "main_failed_tag_true": 89342,
+            "ch2_only": 59555,
+            "ch3_only": 58471,
+            "stream_unknown": 0
+          },
+          "generated_pairs": 23495,
+          "accepted_pairs": 4148,
+          "halo_ns": 600001,
+          "max_buffer_records": 100001,
+          "cutflow": [
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.tag_state",
+              "population": "records",
+              "entered": 544524,
+              "passed": 416297,
+              "rejected": 128227,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.main_pass",
+              "population": "records",
+              "entered": 544524,
+              "passed": 389727,
+              "rejected": 154797,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.calibration_pass",
+              "population": "records",
+              "entered": 544524,
+              "passed": 544524,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.input_time",
+              "population": "pairs",
+              "entered": 23495,
+              "passed": 23495,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.main_quality",
+              "population": "pairs",
+              "entered": 23495,
+              "passed": 12960,
+              "rejected": 10535,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.calibration",
+              "population": "pairs",
+              "entered": 12960,
+              "passed": 12960,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.prompt_range",
+              "population": "pairs",
+              "entered": 12960,
+              "passed": 10342,
+              "rejected": 2618,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.delayed_range",
+              "population": "pairs",
+              "entered": 10342,
+              "passed": 6254,
+              "rejected": 4088,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.dt_window",
+              "population": "pairs",
+              "entered": 6254,
+              "passed": 6254,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.same_record_tag",
+              "population": "pairs",
+              "entered": 6254,
+              "passed": 4935,
+              "rejected": 1319,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.observed_veto_window",
+              "population": "pairs",
+              "entered": 4935,
+              "passed": 4148,
+              "rejected": 787,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.veto_unknown",
+              "population": "pairs",
+              "entered": 4148,
+              "passed": 4148,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.context_truncated",
+              "population": "pairs",
+              "entered": 4148,
+              "passed": 4148,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.multiplicity",
+              "population": "pairs",
+              "entered": 4148,
+              "passed": 4148,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.shared_event",
+              "population": "pairs",
+              "entered": 4148,
+              "passed": 4148,
+              "rejected": 0,
+              "unknown": 0
+            }
+          ],
+          "failed_bit_counts": {
+            "INPUT_TIME": 0,
+            "MAIN_QUALITY": 10535,
+            "CALIBRATION": 0,
+            "PROMPT_RANGE": 10075,
+            "DELAYED_RANGE": 12541,
+            "DT_WINDOW": 0,
+            "SAME_RECORD_TAG": 8768,
+            "OBSERVED_VETO_WINDOW": 11046,
+            "VETO_UNKNOWN": 0,
+            "CONTEXT_TRUNCATED": 0,
+            "MULTIPLICITY": 0,
+            "SHARED_EVENT": 0
+          },
+          "history_scope": "observed_muon_tags",
+          "complete_muon_history": "unavailable: no independent veto trigger",
+          "daq_live_time_s": null,
+          "observed_veto_interval_count": 127204,
+          "observed_veto_union_ns": 25533713540
+        }
+      ],
+      "final_selector_replayed_pairs": 23495
+    },
+    "legacy_part01_chunk65537": {
+      "command": [
+        "tests/s03/run_day4.py",
+        "--parts",
+        "1",
+        "--chunk",
+        "65537",
+        "--legacy",
+        "--output",
+        "/home/sgwon/MD/results/ibd_gui/S03/legacy_part01_chunk65537"
+      ],
+      "manifest_hash": "3213ff94f3552c5bb05b02cc04a46ca2e7ae2ced1ca978f1dfd23ddf955f8644",
+      "config_hash": "d9f90704436f2fee0bd28d6747aef2d5afc1bf2610df0d7ee0401596820074b0",
+      "elapsed_seconds": 49.13587854499929,
+      "peak_rss_mib": 420.63671875,
+      "parts": [
+        {
+          "part": 1,
+          "seconds": 43.76228863300639,
+          "records": 544524,
+          "generated_pairs": 23495,
+          "accepted_pairs": 4148,
+          "input_sha256": "3cd97ffa9eb841b9d8ced59a65c5b6cf34f7f5b7a052b24314c3d8169ea00fde"
+        }
+      ],
+      "generated_pairs": 23495,
+      "accepted_pairs": 4148,
+      "accepted_id_sha256": "ce6d789ca2d329162e96737a786275198e603992e87b4be862564630fa618ca3",
+      "all_id_sha256": "a89653c9cf111c109cc284910de4e2c1d515b81f061052577c49ec99ef5bc6bf",
+      "legacy_comparison": {
+        "expected_pairs": 4148,
+        "actual_pairs": 4148,
+        "missing_ids": [],
+        "extra_ids": [],
+        "isolated_annotation_match": true
+      },
+      "pair_artifact_sha256": "da8fc51edf9fbd22b084b7240c4ddc4861b473b18019187b6ddbfdbad0a16ac4",
+      "output": "/home/sgwon/MD/results/ibd_gui/S03/legacy_part01_chunk65537",
+      "stages": [
+        {
+          "selector_version": "s03-selection-1",
+          "execution_id": "7b2521240879660234a8eae2ec154918d67ef9049bfc5418710690d3dea8025d",
+          "segment_id": "segment:v1:0aefcfdcd094820d9585978a48459b9bdc85cabf661d6948ef1e4886000004c0",
+          "complete": true,
+          "source_records": {
+            "source": 544524,
+            "tag_true": 128227,
+            "tag_false": 416297,
+            "tag_unknown": 0,
+            "main_pass": 389727,
+            "calibration_pass": 544524,
+            "main_failed_tag_true": 89342,
+            "ch2_only": 59555,
+            "ch3_only": 58471,
+            "stream_unknown": 0
+          },
+          "generated_pairs": 23495,
+          "accepted_pairs": 4148,
+          "halo_ns": 600001,
+          "max_buffer_records": 65539,
+          "cutflow": [
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.tag_state",
+              "population": "records",
+              "entered": 544524,
+              "passed": 416297,
+              "rejected": 128227,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.main_pass",
+              "population": "records",
+              "entered": 544524,
+              "passed": 389727,
+              "rejected": 154797,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "records.calibration_pass",
+              "population": "records",
+              "entered": 544524,
+              "passed": 544524,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.input_time",
+              "population": "pairs",
+              "entered": 23495,
+              "passed": 23495,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.main_quality",
+              "population": "pairs",
+              "entered": 23495,
+              "passed": 12960,
+              "rejected": 10535,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.calibration",
+              "population": "pairs",
+              "entered": 12960,
+              "passed": 12960,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.prompt_range",
+              "population": "pairs",
+              "entered": 12960,
+              "passed": 10342,
+              "rejected": 2618,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.delayed_range",
+              "population": "pairs",
+              "entered": 10342,
+              "passed": 6254,
+              "rejected": 4088,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.dt_window",
+              "population": "pairs",
+              "entered": 6254,
+              "passed": 6254,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.same_record_tag",
+              "population": "pairs",
+              "entered": 6254,
+              "passed": 4935,
+              "rejected": 1319,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.observed_veto_window",
+              "population": "pairs",
+              "entered": 4935,
+              "passed": 4148,
+              "rejected": 787,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.veto_unknown",
+              "population": "pairs",
+              "entered": 4148,
+              "passed": 4148,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.context_truncated",
+              "population": "pairs",
+              "entered": 4148,
+              "passed": 4148,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.multiplicity",
+              "population": "pairs",
+              "entered": 4148,
+              "passed": 4148,
+              "rejected": 0,
+              "unknown": 0
+            },
+            {
+              "schema_version": "1.0.0",
+              "stage": "pairs.shared_event",
+              "population": "pairs",
+              "entered": 4148,
+              "passed": 4148,
+              "rejected": 0,
+              "unknown": 0
+            }
+          ],
+          "failed_bit_counts": {
+            "INPUT_TIME": 0,
+            "MAIN_QUALITY": 10535,
+            "CALIBRATION": 0,
+            "PROMPT_RANGE": 10075,
+            "DELAYED_RANGE": 12541,
+            "DT_WINDOW": 0,
+            "SAME_RECORD_TAG": 8768,
+            "OBSERVED_VETO_WINDOW": 11046,
+            "VETO_UNKNOWN": 0,
+            "CONTEXT_TRUNCATED": 0,
+            "MULTIPLICITY": 0,
+            "SHARED_EVENT": 0
+          },
+          "history_scope": "observed_muon_tags",
+          "complete_muon_history": "unavailable: no independent veto trigger",
+          "daq_live_time_s": null,
+          "observed_veto_interval_count": 127204,
+          "observed_veto_union_ns": 25533713540
+        }
+      ],
+      "final_selector_replayed_pairs": 23495
+    }
+  },
+  "chunk_parity": [
+    {
+      "first": "parts01_02_chunk65537",
+      "second": "parts01_02_chunk100000",
+      "all_candidate_columns": true,
+      "all_record_columns": true,
+      "cutflow": true,
+      "failed_bits": true,
+      "veto_union": true,
+      "provenance": true
+    },
+    {
+      "first": "legacy_part01_chunk100000",
+      "second": "legacy_part01_chunk65537",
+      "all_candidate_columns": true,
+      "all_record_columns": true,
+      "cutflow": true,
+      "failed_bits": true,
+      "veto_union": true,
+      "provenance": true
+    }
+  ],
+  "standalone_part01_equals_multipart_subset": true,
+  "legacy_full_day4_recomputed": false,
+  "s04_implemented": false,
+  "distinct_source_records": 1615237
+}

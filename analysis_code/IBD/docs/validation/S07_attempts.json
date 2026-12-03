@@ -1,0 +1,92 @@
+{
+  "all58_cli": {
+    "state": "complete",
+    "stage": "complete",
+    "completed": 58,
+    "total": 58,
+    "worker_pid": 2246246,
+    "execution_id": "38e242db077b7f222851cc4287e938098b70aa46908ac2350638ee31c4462582",
+    "message": "all stages complete; atomic result publication"
+  },
+  "all58_gui_chunk65537": {
+    "state": "complete",
+    "stage": "complete",
+    "completed": 58,
+    "total": 58,
+    "worker_pid": 2246658,
+    "execution_id": "38e242db077b7f222851cc4287e938098b70aa46908ac2350638ee31c4462582",
+    "message": "all stages complete; atomic result publication"
+  },
+  "all58_cli_release.work": {
+    "state": "failed",
+    "stage": "background",
+    "completed": 3,
+    "total": 58,
+    "worker_pid": 2252873,
+    "execution_id": "f2a524d8a1a114217e72f1e26a2ffbdab7aad3ae2445acf3ace28c26ba111139",
+    "message": ""
+  },
+  "all58_gui_release.work": {
+    "state": "failed",
+    "stage": "selection",
+    "completed": 3,
+    "total": 58,
+    "worker_pid": 2253011,
+    "execution_id": "f2a524d8a1a114217e72f1e26a2ffbdab7aad3ae2445acf3ace28c26ba111139",
+    "message": ""
+  },
+  "all58_cli_final": {
+    "state": "complete",
+    "stage": "complete",
+    "completed": 58,
+    "total": 58,
+    "worker_pid": 2254397,
+    "execution_id": "5f68f6aaa80748c40ae4021bfe12e4e50067b8dd65bf1656d6579012816f075e",
+    "message": "all stages complete; atomic result publication"
+  },
+  "all58_gui_final": {
+    "state": "complete",
+    "stage": "complete",
+    "completed": 58,
+    "total": 58,
+    "worker_pid": 2254532,
+    "execution_id": "5f68f6aaa80748c40ae4021bfe12e4e50067b8dd65bf1656d6579012816f075e",
+    "message": "all stages complete; atomic result publication"
+  },
+  "part01_gui_verified_resumed": {
+    "state": "complete",
+    "stage": "complete",
+    "completed": 1,
+    "total": 1,
+    "worker_pid": 2271754,
+    "execution_id": "f79e6efe52cb636bc29a8a10628ead866b7ab7ac7ab71d378f33d8545c567c1f",
+    "message": "all stages complete; atomic result publication"
+  },
+  "part01_cli_verified": {
+    "state": "complete",
+    "stage": "complete",
+    "completed": 1,
+    "total": 1,
+    "worker_pid": 2272423,
+    "execution_id": "f79e6efe52cb636bc29a8a10628ead866b7ab7ac7ab71d378f33d8545c567c1f",
+    "message": "all stages complete; atomic result publication"
+  },
+  "all58_cli_verified": {
+    "state": "complete",
+    "stage": "complete",
+    "completed": 58,
+    "total": 58,
+    "worker_pid": 2271249,
+    "execution_id": "6df59f81e10a4d25c931c1a04a3f4f5fee6264d668e5d5975b9274d176ef64d6",
+    "message": "all stages complete; atomic result publication"
+  },
+  "all58_gui_verified": {
+    "state": "complete",
+    "stage": "complete",
+    "completed": 58,
+    "total": 58,
+    "worker_pid": 2271358,
+    "execution_id": "6df59f81e10a4d25c931c1a04a3f4f5fee6264d668e5d5975b9274d176ef64d6",
+    "message": "all stages complete; atomic result publication"
+  }
+}

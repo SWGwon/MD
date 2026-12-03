@@ -1,0 +1,16 @@
+# Generated fixed-position mono-electron macro; do not edit.
+# Zero momentum components select an isotropic direction over 4 pi.
+# simulation/run.sh appends the worker /run/beamOn command.
+
+/control/getEnv MD_RATPAC_PROJECT_ROOT
+/control/execute {MD_RATPAC_PROJECT_ROOT}/simulation/studies/mono_e_resolution/generated/conditional_l2_r056_gm1_high_energy_center_schema4_v2/electron_x_0_e_3800kev/initialize.mac
+
+/rat/proc splitevdaq
+/rat/proc count
+/rat/procset update 100
+/rat/proclast outntuple
+
+/generator/clear
+/generator/add combo gun2:point:poisson
+/generator/pos/set 0 0.0 -5.88235294118
+/generator/vtx/set e- 0.0 0.0 0.0 0.0 3.8 3.8 0.0 0.0 0.0 1

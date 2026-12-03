@@ -14,7 +14,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 
 ROOT = Path(__file__).resolve().parent
-RESULTS = ROOT / "results" / "optical_gel_comparison"
+RESULTS = ROOT.parents[1] / "results" / "compton_edge" / "optical_gel_comparison"
 OUT_STEM = RESULTS / "optical_gel_Co60_Cs137_summary_slide"
 
 WIDTH, HEIGHT = 1920, 1080

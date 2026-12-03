@@ -249,11 +249,11 @@ void write_metrics(std::ostream &out,
 }  // namespace optical_gel_compare
 
 void compare_optical_gel_histograms(
-        const char *withoutFileName = "results/optical_gel_comparison/Co60_without_gel_wide_histograms.root",
-        const char *withFileName = "results/optical_gel_comparison/Co60_with_gel_wide_histograms.root",
+        const char *withoutFileName = "../../results/compton_edge/optical_gel_comparison/Co60_without_gel_wide_histograms.root",
+        const char *withFileName = "../../results/compton_edge/optical_gel_comparison/Co60_with_gel_wide_histograms.root",
         const char *labelWithout = "without gel",
         const char *labelWith = "with gel",
-        const char *outPrefix = "results/optical_gel_comparison/Co60_gel_comparison",
+        const char *outPrefix = "../../results/compton_edge/optical_gel_comparison/Co60_gel_comparison",
         double withoutElapsedSeconds = 3599.960126,
         double withElapsedSeconds = 3599.947047,
         double totalRoiMin = 50.0,

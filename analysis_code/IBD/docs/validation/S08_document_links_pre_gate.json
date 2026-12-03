@@ -1,0 +1,312 @@
+{
+  "links": [
+    {
+      "doc": "README.md",
+      "link": "docs/INSTALL_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "link": "docs/USER_GUIDE_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "link": "docs/EXPORT_FORMAT_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "link": "/home/sgwon/MD/results/ibd_gui/S08/day4_export/report.html",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "link": "/home/sgwon/MD/results/ibd_gui/S08/day4_export/report.md",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "link": "configs/day4_recorded_peak_or_exploratory.json",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "link": "configs/day4_background.json",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "link": "docs/validation/S08_report.md",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "link": "docs/handoff/S08.md",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "link": "IBD_GUI_DEVELOPMENT_PLAN_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "link": "CODEX_SESSION_TASKS_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "link": "docs/contracts.md",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "link": "docs/decisions.md",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "link": "docs/handoff/",
+      "exists": true
+    },
+    {
+      "doc": "README.md",
+      "link": "docs/validation/",
+      "exists": true
+    },
+    {
+      "doc": "docs/INSTALL_KO.md",
+      "link": "validation/S08_report.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/INSTALL_KO.md",
+      "link": "handoff/S06.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/INSTALL_KO.md",
+      "link": "USER_GUIDE_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/USER_GUIDE_KO.md",
+      "link": "INSTALL_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/USER_GUIDE_KO.md",
+      "link": "../configs/day4_recorded_peak_or_exploratory.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/USER_GUIDE_KO.md",
+      "link": "../configs/day4_background.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/USER_GUIDE_KO.md",
+      "link": "contracts.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/USER_GUIDE_KO.md",
+      "link": "validation/S07_report_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/USER_GUIDE_KO.md",
+      "link": "contracts.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/USER_GUIDE_KO.md",
+      "link": "EXPORT_FORMAT_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "../decisions.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_initial_snapshot.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_package_verified.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_day4_verified.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_media_install_verified.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_entrypoint.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_initial_snapshot.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_gui_xcb/evidence.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_day4_verified.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_full_export_final.log",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_day4_verified.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_full_export_final.log",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_day4_verified.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_day4_verified.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_gui_xcb/evidence.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_cli_reopen.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_gui_xcb_full/evidence.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_gui_offscreen/evidence.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_final_regression.xml",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_media_install_verified.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_pdf_charge.png",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_firefox_report.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_firefox_report.png",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_final_regression.xml",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_final_lint.log",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_entrypoint.json",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_tests_initial.log",
+      "exists": true
+    },
+    {
+      "doc": "docs/validation/S08_report.md",
+      "link": "S08_regression.xml",
+      "exists": true
+    },
+    {
+      "doc": "docs/handoff/S08.md",
+      "link": "../validation/S08_report.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/handoff/S08.md",
+      "link": "../validation/S08_gate.json",
+      "exists": false
+    },
+    {
+      "doc": "docs/handoff/S08.md",
+      "link": "../decisions.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/handoff/S08.md",
+      "link": "../../README.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/handoff/S08.md",
+      "link": "../INSTALL_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/handoff/S08.md",
+      "link": "../USER_GUIDE_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/handoff/S08.md",
+      "link": "../EXPORT_FORMAT_KO.md",
+      "exists": true
+    },
+    {
+      "doc": "docs/handoff/S08.md",
+      "link": "../validation/S08_report.md",
+      "exists": true
+    }
+  ],
+  "missing": [
+    "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_gate.json"
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "contract_id": "cs137_l1_r057_gm1_xpm200_spatial_validation_20260824",
+  "status": "pre_rat_frozen_hold",
+  "hash_algorithm": "sha256",
+  "purpose": "One-shot fixed-optics spatial validation at +200 mm, followed only afterward by a lower-trust -200 mm diagnostic.",
+  "scope": {
+    "r_eff": 0.57,
+    "r_eff_policy": "fixed_direct_node_no_refit_no_profile_no_interpolation",
+    "gdls_policy": "trust the complete project-nominal GdLS_RENE record; do not override or tune any GdLS property",
+    "co60_in_scope": false,
+    "optical_variant_selection_in_scope": false,
+    "new_mc_sources": [
+      "Cs137"
+    ]
+  },
+  "data_processing": {
+    "tree": "phys_tree",
+    "tree_cycle_policy": "use the hash-locked latest cycle recorded for each file",
+    "required_branch_types": {
+      "SyncTime_TTT": "ULong64_t",
+      "Charge_CH0": "Double_t",
+      "Charge_CH1": "Double_t"
+    },
+    "npe_definition": "(Charge_CH0 + Charge_CH1) * npe_per_charge",
+    "npe_per_charge": 0.003047797883,
+    "background_alpha_scale": 0.988,
+    "background_scale_definition": "(source TTT span / background TTT span) * background_alpha_scale",
+    "fit_window_interval_convention": "half_open_npe_[low,high)",
+    "mechanical_window_policy": "The +/-200 mm windows were frozen before charge-spectrum inspection by midpoint interpolation of the already frozen neighboring position markers.",
+    "windows_npe": {
+      "-400": [
+        71,
+        118
+      ],
+      "-200_diagnostic": [
+        53,
+        88
+      ],
+      "0": [
+        35,
+        58
+      ],
+      "+200_primary": [
+        63,
+        105
+      ],
+      "+400": [
+        91,
+        151
+      ]
+    }
+  },
+  "role_protocol": {
+    "calibration_reuse_positions_mm": [
+      -400,
+      0,
+      400
+    ],
+    "one_shot_primary_validation_position_mm": 200,
+    "diagnostic_only_position_mm": -200,
+    "ordered_unblinding": [
+      "validate every hash, cycle, MC event count, seed, and provenance lock",
+      "evaluate and seal the +200 mm primary spatial-validation result under the frozen fixed-R contract",
+      "only then evaluate the -200 mm diagnostic"
+    ],
+    "plus200_policy": "The +200 mm result is formal primary spatial-validation evidence. It must not trigger a same-data optical retune, window change, or alternative-model selection.",
+    "minus200_policy": "The -200 mm sample is lower-trust and diagnostic-only. It is excluded from all tuning, fitting or selection of shared physics parameters, primary gates, rankings, and window choices. After primary sealing it may profile only a position-local source-area nuisance under otherwise frozen inputs.",
+    "shared_nuisance_note": "This file freezes data roles, direct MC nodes, R_eff, and windows. Any shared resolution/background nuisance implementation must be separately frozen and QA-reviewed before spectra are evaluated.",
+    "r_refit_forbidden": true
+  },
+  "data_inputs": {
+    "minus400_calibration_reuse": {
+      "path": "data/final_module/optical_gel/Cs137_-40cm_1hr_prod.root",
+      "sha256": "d1cfdcce95c4e28966c252b15d8ed8250e5bd0426b4787cb8efcca26a76a549b",
+      "size_bytes": 210412035,
+      "latest_phys_tree_cycle": 8,
+      "entries": 7989424,
+      "ttt_min": 4011789,
+      "ttt_max": 449996618423,
+      "ttt_span_seconds": 3599.940853072,
+      "role": "calibration_reuse"
+    },
+    "minus200_diagnostic": {
+      "path": "data/final_module/optical_gel/Cs137_-20cm_1hr_prod.root",
+      "sha256": "7b588bb83d96b76903b27e3472038df2e84ad1f8c31455a6c1edd3c3c7521018",
+      "size_bytes": 188665721,
+      "latest_phys_tree_cycle": 7,
+      "entries": 7174598,
+      "ttt_min": 3104013,
+      "ttt_max": 449996382879,
+      "ttt_span_seconds": 3599.946230928,
+      "source_over_background_ttt_span": 1.000000235848,
+      "role": "diagnostic_only_lower_trust"
+    },
+    "center_calibration_reuse": {
+      "path": "data/final_module/optical_gel/Cs137_1hr_prod.root",
+      "sha256": "cb7eab1a6baa2008dbe4b06d51377598180f28a7b047a45dca9ef5c73e0f5fe3",
+      "size_bytes": 142767327,
+      "latest_phys_tree_cycle": 5,
+      "entries": 5395088,
+      "ttt_min": 658563,
+      "ttt_max": 449996479883,
+      "ttt_span_seconds": 3599.96657056,
+      "role": "calibration_reuse"
+    },
+    "plus200_primary": {
+      "path": "data/final_module/optical_gel/Cs137_+20cm_1hr_prod.root",
+      "sha256": "911e9fce78e591aad98b6f3ea6158fcae0883203f494ec57f4bea5f7bb71206b",
+      "size_bytes": 183924697,
+      "latest_phys_tree_cycle": 7,
+      "entries": 6986356,
+      "ttt_min": 3144951,
+      "ttt_max": 449996840395,
+      "ttt_span_seconds": 3599.949563552,
+      "source_over_background_ttt_span": 1.000001161591,
+      "role": "one_shot_primary_spatial_validation"
+    },
+    "plus400_calibration_reuse": {
+      "path": "data/final_module/optical_gel/Cs137_+40cm_1hr_prod.root",
+      "sha256": "dce83d10125a1322e661c10a788103871e0ffeabca5bde95b2383b3d6f9f31af",
+      "size_bytes": 216816085,
+      "latest_phys_tree_cycle": 8,
+      "entries": 8220601,
+      "ttt_min": 3312343,
+      "ttt_max": 449996649705,
+      "ttt_span_seconds": 3599.946698896,
+      "role": "calibration_reuse"
+    },
+    "shared_background": {
+      "path": "data/final_module/optical_gel/background_1hr_prod.root",
+      "sha256": "c505fde5e1284c24e17472b6577b9068fe64a2b41a5a699aa638e49a16b4205d",
+      "size_bytes": 44776503,
+      "latest_phys_tree_cycle": 2,
+      "entries": 1626342,
+      "ttt_min": 3225977,
+      "ttt_max": 449996398713,
+      "ttt_span_seconds": 3599.945381888,
+      "role": "shared_off_sample"
+    }
+  },
+  "read_only_data_audit": {
+    "all_files_open_non_zombie": true,
+    "all_files_not_recovered": true,
+    "all_required_branch_schemas_identical": true,
+    "channel_mask_constant": 3,
+    "record_length_constant": 520,
+    "event_id_contiguous_from_zero": true,
+    "ttt_strictly_increasing": true,
+    "nonfinite_charge_ch0_or_ch1_count": 0,
+    "read_failure_count": 0,
+    "limitation": "The ROOT files do not encode source position, HV, run-specific SPE calibration, fill state, trigger setting, capsule, or a useful nonzero RunNumber. The lower trust assigned to -200 mm is external experimental metadata. The Aug-18 shared background is not contemporaneous with the Aug-24 +/-200 mm runs."
+  },
+  "new_mc_design": {
+    "grid_path": "simulation/studies/data_mc_optical_scan/grid_cs137_l1_r057_gm1_xpm200.json",
+    "grid_sha256": "cb488741e9114a42f23c3c58f7a4f8564c822f6519cb033eada6b93b15805bae",
+    "design_path": "simulation/studies/data_mc_optical_scan/generated/cs137_l1_r057_gm1_xpm200_20260824/design.json",
+    "design_sha256": "f4871100f283eecd64b78495b739eb50db88f1fee51670cf54aff5b0e91f38c0",
+    "dry_run_manifest_path": "results/simulation/data_mc_optical_scan/20260824_cs137_l1_r057_gm1_xpm200_300000evt/run_manifest.json",
+    "dry_run_manifest_sha256": "07d5b690f6178b68dee89b658b66ea3a0d296afa488c493243a22e0ce53b7775",
+    "output_directory": "results/simulation/data_mc_optical_scan/20260824_cs137_l1_r057_gm1_xpm200_300000evt",
+    "events_per_point": 300000,
+    "jobs_per_run": 24,
+    "base_seed": 1629000001,
+    "source": "Cs137",
+    "points": [
+      {
+        "index": 0,
+        "id": "source_x_p200_primary",
+        "source_x_mm": 200.0,
+        "seed_first_worker": 1629000001,
+        "seed_last_worker": 1629000024,
+        "role": "one_shot_primary_spatial_validation"
+      },
+      {
+        "index": 1,
+        "id": "source_x_m200_diagnostic",
+        "source_x_mm": -200.0,
+        "seed_first_worker": 1629100001,
+        "seed_last_worker": 1629100024,
+        "role": "diagnostic_only_lower_trust"
+      }
+    ],
+    "fixed_parameters": {
+      "geometry": "exact_2L_underfill",
+      "ptfe_wet_flat_reflectivity": 0.57,
+      "ptfe_dry_flat_reflectivity": 0.57,
+      "ptfe_wet_coverage": 1.0,
+      "ptfe_dry_coverage": 1.0,
+      "gdls_attenuation_scale": 1.0,
+      "gdls_abs_length_mm": null,
+      "gdls_force_full_record_override": false,
+      "light_yield_ph_per_mev": 8000.0,
+      "pmt_pde_scale": 1.0,
+      "pmt0_efficiency_corr": 1.1545479515879176,
+      "pmt1_efficiency_corr": 0.8661398590025138,
+      "rtv_abs_length_mm": null,
+      "gdls_override": null
+    },
+    "rat_release": "HOLD_pending_independent_QA",
+    "root_outputs_must_not_exist_before_release": true
+  },
+  "existing_mc_reuse": {
+    "policy": "Reuse only the following hash-locked 300000-event L1/R_eff=0.57/GM1 direct nodes; do not relabel or substitute another node.",
+    "design_path": "simulation/studies/data_mc_optical_scan/runs/cs137_template_r_eff_gm1_fine/design.json",
+    "design_sha256": "9a7f116b87f31d8df49fe3dc1c9fdc7d08531a8f1ac1917e721592c983611cbd",
+    "run_manifest_path": "results/simulation/data_mc_optical_scan/20260820_cs137_template_r_eff_gm1_fine_300000evt/run_manifest.json",
+    "run_manifest_sha256": "8985c920b5dd6bc9d4302cddac98046864f3b02c65d196c501471bf48f34b468",
+    "nodes": {
+      "-400": {
+        "root_path": "results/simulation/data_mc_optical_scan/20260820_cs137_template_r_eff_gm1_fine_300000evt/ptfe_common_flat_reflectivity_0p57__source_x_mm_m400/Cs137.root",
+        "root_sha256": "d4aec3b2c6ea7e05713f2768a113ed33c9f89a2b8d8528e2ff18aea126442044",
+        "rat_manifest_sha256": "0443a03c93cfc54882c7ab36c07a8247cef379c5e977c4b5ce6cde027c32a578",
+        "validation_sha256": "010f120f591e374dcd49573b2a133e6db255f61df2ee999ac99b2e997137f393",
+        "events": 300000,
+        "seed_first_worker": 1110300001,
+        "seed_last_worker": 1110300024
+      },
+      "0": {
+        "root_path": "results/simulation/data_mc_optical_scan/20260820_cs137_template_r_eff_gm1_fine_300000evt/ptfe_common_flat_reflectivity_0p57__source_x_mm_0/Cs137.root",
+        "root_sha256": "d111acbcf0a568b650d33d7fd3243c987c7d81a85affdce012721eaa21d719a7",
+        "rat_manifest_sha256": "d9a0f54f68cfbe844ea31f0297c5ced4bb23abcc400b1401bf5cc8b6664a6894",
+        "validation_sha256": "010f120f591e374dcd49573b2a133e6db255f61df2ee999ac99b2e997137f393",
+        "events": 300000,
+        "seed_first_worker": 1110400001,
+        "seed_last_worker": 1110400024
+      },
+      "+400": {
+        "root_path": "results/simulation/data_mc_optical_scan/20260820_cs137_template_r_eff_gm1_fine_300000evt/ptfe_common_flat_reflectivity_0p57__source_x_mm_400/Cs137.root",
+        "root_sha256": "439eae0350c2a2832503531e51742a5594e2dacfe86a52a6c79a7fd3801bf85c",
+        "rat_manifest_sha256": "dc0bd4985b5fc4834e00bdbff822a2e3e7e5629838bc38997bf9a3786fab4aa9",
+        "validation_sha256": "010f120f591e374dcd49573b2a133e6db255f61df2ee999ac99b2e997137f393",
+        "events": 300000,
+        "seed_first_worker": 1110500001,
+        "seed_last_worker": 1110500024
+      }
+    }
+  },
+  "software_inputs": {
+    "optical_scan_driver_path": "simulation/studies/data_mc_optical_scan/optical_scan.py",
+    "optical_scan_driver_sha256": "3fb5be6feca8c582af28d0cac221f7cccdba2d3b9e34e061c8b3df21c5cf7db3",
+    "project_optics_path": "simulation/ratdb/MD/OPTICS.ratdb",
+    "project_optics_sha256": "a9a488330f07532f18bf3f1506b3e755cb03e68610e7b77aef758a125c456f39"
+  },
+  "release_conditions": [
+    "independent QA reproduces every data and contract hash",
+    "schema-v2 design input/artifact locks pass",
+    "both dry-run specifications are exactly 300000 Cs137 events with 24 workers and the declared seeds",
+    "all planned worker seeds and output paths remain globally collision-free",
+    "no generated GdLS_RENE override exists or is declared",
+    "RAT execution receives an explicit release after this freeze"
+  ]
+}

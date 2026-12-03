@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "platform": "xcb",
+  "display": ":1",
+  "human_manual_input": false,
+  "pair_id": "pair:v1:4a0f9d455f7bc5921d3fb3768bbff93624d5b088d08ebd0091dda8c3c9fd95e8",
+  "entries": [
+    126430,
+    126431
+  ],
+  "waveform_shapes": [
+    [
+      4,
+      1030
+    ],
+    [
+      4,
+      1030
+    ]
+  ],
+  "all_samples_exact": true,
+  "all_eight_plot_curves_exact": true,
+  "errors": []
+}

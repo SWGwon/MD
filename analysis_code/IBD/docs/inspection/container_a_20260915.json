@@ -1,0 +1,406 @@
+{
+  "scope": "Read-only: all recorded RAW headers; 4096 deterministic waveform samples per present run; full SHA256; no capture fit or IBD selection. ROOTs: latest-cycle metadata validation, full selected scalar branches, first 128 waveform lengths. AmBe ROOT is present with main waveforms; missing finalized DAT does not mean the measurement is absent.",
+  "files": [
+    {
+      "file": "AmBe_10min_run003.dat",
+      "raw_present": false,
+      "metadata_events": 694575
+    },
+    {
+      "file": "Cf_1hour_run004.dat",
+      "raw_present": true,
+      "metadata_events": 1678098,
+      "record_count": 1678098,
+      "size_bytes": 6954038112,
+      "first_ttt": 672853,
+      "last_ttt": 449997070409,
+      "elapsed_s": 3599.9711804480003,
+      "time_decreases": 0,
+      "time_equal": 0,
+      "event_id_nonconsecutive": 0,
+      "counter_nonconsecutive": 0,
+      "masks": [
+        3
+      ],
+      "lengths": [
+        1030
+      ],
+      "adjacent_min_us": 2.08,
+      "adjacent_dt_lt_us": {
+        "2": 0,
+        "5": 29882,
+        "10": 84679,
+        "200": 399664
+      },
+      "waveform_sample_count": 4096,
+      "sampled_waveforms": {
+        "scope": "regular index sample, not a source-labelled neutron population",
+        "baseline_median_adc": [
+          14684.143552311436,
+          14690.610705596107
+        ],
+        "baseline_rms_median_adc": [
+          3.063751170336408,
+          2.922967561840009
+        ],
+        "height_quantiles_adc": [
+          [
+            188.66180048661863,
+            255.51946472019426
+          ],
+          [
+            819.0888077858881,
+            1300.0912408759123
+          ],
+          [
+            5670.756690997568,
+            8800.742092457422
+          ],
+          [
+            14689.115328467153,
+            14691.175669099755
+          ]
+        ],
+        "peak_median_ns": [
+          1016.0,
+          1014.0
+        ],
+        "min_adc": [
+          0.0,
+          0.0
+        ],
+        "adc_rail_events_per_channel": [
+          187,
+          287
+        ],
+        "charge_gate_clipped_events_per_channel": [
+          2,
+          0
+        ]
+      },
+      "raw_sha256_verified": true,
+      "seconds_to_inspect": 4.36875558597967
+    },
+    {
+      "file": "Co60_10min_run002.dat",
+      "raw_present": true,
+      "metadata_events": 614650,
+      "record_count": 614650,
+      "size_bytes": 2547109600,
+      "first_ttt": 68073,
+      "last_ttt": 74999433051,
+      "elapsed_s": 599.994919824,
+      "time_decreases": 0,
+      "time_equal": 0,
+      "event_id_nonconsecutive": 0,
+      "counter_nonconsecutive": 0,
+      "masks": [
+        3
+      ],
+      "lengths": [
+        1030
+      ],
+      "adjacent_min_us": 2.08,
+      "adjacent_dt_lt_us": {
+        "2": 0,
+        "5": 2359,
+        "10": 5967,
+        "200": 114962
+      },
+      "waveform_sample_count": 4096,
+      "sampled_waveforms": {
+        "scope": "regular index sample, not a source-labelled neutron population",
+        "baseline_median_adc": [
+          14691.019464720195,
+          14689.440389294405
+        ],
+        "baseline_rms_median_adc": [
+          2.722721231938432,
+          2.9279375099941536
+        ],
+        "height_quantiles_adc": [
+          [
+            218.03284671532856,
+            299.6788321167878
+          ],
+          [
+            701.603406326034,
+            1144.890510948905
+          ],
+          [
+            1957.350364963504,
+            2996.6338199513384
+          ],
+          [
+            14691.45097323601,
+            14689.750608272505
+          ]
+        ],
+        "peak_median_ns": [
+          1016.0,
+          1014.0
+        ],
+        "min_adc": [
+          0.0,
+          0.0
+        ],
+        "adc_rail_events_per_channel": [
+          94,
+          148
+        ],
+        "charge_gate_clipped_events_per_channel": [
+          6,
+          3
+        ]
+      },
+      "raw_sha256_verified": true,
+      "seconds_to_inspect": 1.2516783610335551
+    },
+    {
+      "file": "Cs_10min_run005.dat",
+      "raw_present": true,
+      "metadata_events": 1145031,
+      "record_count": 1145031,
+      "size_bytes": 4745008464,
+      "first_ttt": 155541,
+      "last_ttt": 74999607153,
+      "elapsed_s": 599.995612896,
+      "time_decreases": 0,
+      "time_equal": 0,
+      "event_id_nonconsecutive": 0,
+      "counter_nonconsecutive": 0,
+      "masks": [
+        3
+      ],
+      "lengths": [
+        1030
+      ],
+      "adjacent_min_us": 2.08,
+      "adjacent_dt_lt_us": {
+        "2": 0,
+        "5": 6951,
+        "10": 18318,
+        "200": 363432
+      },
+      "waveform_sample_count": 4096,
+      "sampled_waveforms": {
+        "scope": "regular index sample, not a source-labelled neutron population",
+        "baseline_median_adc": [
+          14691.486618004867,
+          14690.697080291971
+        ],
+        "baseline_rms_median_adc": [
+          2.7338546408417432,
+          2.932921236223909
+        ],
+        "height_quantiles_adc": [
+          [
+            163.97688564476903,
+            241.99513381995166
+          ],
+          [
+            338.2737226277377,
+            595.991484184915
+          ],
+          [
+            748.3357664233572,
+            1241.9817518248174
+          ],
+          [
+            13394.558394160633,
+            14690.550243309002
+          ]
+        ],
+        "peak_median_ns": [
+          1014.0,
+          1012.0
+        ],
+        "min_adc": [
+          0.0,
+          0.0
+        ],
+        "adc_rail_events_per_channel": [
+          38,
+          67
+        ],
+        "charge_gate_clipped_events_per_channel": [
+          3,
+          2
+        ]
+      },
+      "raw_sha256_verified": true,
+      "seconds_to_inspect": 2.218314974976238
+    }
+  ],
+  "roots": [
+    {
+      "file": "AmBe_10min_run003_prod.root",
+      "selected_cycle": 36,
+      "entries": 694575,
+      "metadata_schema_validation": "pass",
+      "metadata_hash": "verified",
+      "config_hash": "verified",
+      "masks": [
+        3
+      ],
+      "elapsed_s": 599.997150368,
+      "time_decreases": 0,
+      "waveform_lengths_first128": {
+        "0": [
+          1030
+        ],
+        "1": [
+          1030
+        ],
+        "2": [
+          0
+        ],
+        "3": [
+          0
+        ]
+      },
+      "short_charge_equals_charge": [
+        true,
+        true
+      ],
+      "rail_proxy_fraction": [
+        0.019062016340927905,
+        0.027327502429543245
+      ],
+      "qsum_quantiles": [
+        930.0540145985462,
+        1564.0437956204114,
+        19655.28759124088,
+        375698.0472992701
+      ]
+    },
+    {
+      "file": "Cf_1hour_run004_prod.root",
+      "selected_cycle": 94,
+      "entries": 1678098,
+      "metadata_schema_validation": "pass",
+      "metadata_hash": "verified",
+      "config_hash": "verified",
+      "masks": [
+        3
+      ],
+      "elapsed_s": 3599.9711804480003,
+      "time_decreases": 0,
+      "waveform_lengths_first128": {
+        "0": [
+          1030
+        ],
+        "1": [
+          1030
+        ],
+        "2": [
+          0
+        ],
+        "3": [
+          0
+        ]
+      },
+      "short_charge_equals_charge": [
+        true,
+        true
+      ],
+      "rail_proxy_fraction": [
+        0.04743584701251059,
+        0.06997267144111965
+      ],
+      "qsum_quantiles": [
+        3079.1343065693213,
+        17218.284671532856,
+        98559.22043795625,
+        415976.5713868613
+      ]
+    },
+    {
+      "file": "Co60_10min_run002_prod.root",
+      "selected_cycle": 34,
+      "entries": 614650,
+      "metadata_schema_validation": "pass",
+      "metadata_hash": "verified",
+      "config_hash": "verified",
+      "masks": [
+        3
+      ],
+      "elapsed_s": 599.994919824,
+      "time_decreases": 0,
+      "waveform_lengths_first128": {
+        "0": [
+          1030
+        ],
+        "1": [
+          1030
+        ],
+        "2": [
+          0
+        ],
+        "3": [
+          0
+        ]
+      },
+      "short_charge_equals_charge": [
+        true,
+        true
+      ],
+      "rail_proxy_fraction": [
+        0.02095826893353941,
+        0.02982510371756284
+      ],
+      "qsum_quantiles": [
+        3739.012408759137,
+        13971.430656934306,
+        33159.617518248124,
+        381176.93218978104
+      ]
+    },
+    {
+      "file": "Cs_10min_run005_prod.root",
+      "selected_cycle": 61,
+      "entries": 1145031,
+      "metadata_schema_validation": "pass",
+      "metadata_hash": "verified",
+      "config_hash": "verified",
+      "masks": [
+        3
+      ],
+      "elapsed_s": 599.995612896,
+      "time_decreases": 0,
+      "waveform_lengths_first128": {
+        "0": [
+          1030
+        ],
+        "1": [
+          1030
+        ],
+        "2": [
+          0
+        ],
+        "3": [
+          0
+        ]
+      },
+      "short_charge_equals_charge": [
+        true,
+        true
+      ],
+      "rail_proxy_fraction": [
+        0.010088809822616156,
+        0.016073800621991895
+      ],
+      "qsum_quantiles": [
+        2585.328467153249,
+        6085.109489051119,
+        11224.905109489042,
+        325595.46642335673
+      ]
+    }
+  ],
+  "user_conditions": {
+    "same_detector_as_DAY4": true,
+    "source_location": "center (user description; exact coordinates and inside/outside not specified)",
+    "background_role": "User correction: background not yet copied; copying now. The four listed runs are source measurements."
+  }
+}

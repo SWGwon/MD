@@ -1,0 +1,74 @@
+{
+  "derived_optics": {
+    "base_ptfe_reflectivity_at_420nm": 0.8979689934797294,
+    "dry_reflectivity_at_420nm": 0.56,
+    "dry_surface_mode": "effective_PTFE_surface",
+    "gdls_abs_length_at_420nm": 4680.26,
+    "gdls_attenuation_mode": "scaled_current_spectral",
+    "gdls_full_record_override_loaded": true,
+    "pmt0_efficiency_corr": 1.1545479515879176,
+    "pmt1_efficiency_corr": 0.8661398590025138,
+    "pmt_pde_at_420nm": 0.205,
+    "rtv_transmission_at_normal_2mm": 1.0,
+    "stainless_reflectivity_at_420nm": 0.56,
+    "wet_reflectivity_at_420nm": 0.56,
+    "wet_surface_mode": "effective_PTFE_surface"
+  },
+  "direction": "isotropic_4pi_gun2_zero_momentum_vector",
+  "gdls_attenuation_scale": 2.0,
+  "gdls_force_full_record_override": false,
+  "gdls_full_record_override_loaded": true,
+  "gdls_override": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/conditional_l2_r056_gm1_exactcs_schema3/electron_x_m400_e_502p334kev/GdLS_RENE_override.ratdb",
+  "id": "electron_x_m400_e_502p334kev",
+  "index": 2,
+  "initializer": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/conditional_l2_r056_gm1_exactcs_schema3/electron_x_m400_e_502p334kev/initialize.mac",
+  "kinetic_energy_kev": 502.334,
+  "macro": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/conditional_l2_r056_gm1_exactcs_schema3/electron_x_m400_e_502p334kev/mono_e.mac",
+  "optical_parameters": {
+    "gdls_abs_length_mm": null,
+    "gdls_attenuation_scale": 2.0,
+    "gdls_force_full_record_override": false,
+    "light_yield_ph_per_mev": 8000.0,
+    "pmt0_efficiency_corr": 1.1545479515879176,
+    "pmt1_efficiency_corr": 0.8661398590025138,
+    "pmt_pde_scale": 1.0,
+    "ptfe_dry_coverage": 1.0,
+    "ptfe_dry_flat_reflectivity": 0.56,
+    "ptfe_dry_scale": 1.0,
+    "ptfe_wet_coverage": 1.0,
+    "ptfe_wet_flat_reflectivity": 0.56,
+    "ptfe_wet_scale": 1.0,
+    "rtv_abs_length_mm": null,
+    "source_x_mm": -400.0
+  },
+  "parameters_file": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/conditional_l2_r056_gm1_exactcs_schema3/electron_x_m400_e_502p334kev/parameters.json",
+  "particle": "e-",
+  "pmt_efficiency_corr_contract": {
+    "convention": "frozen_exact_cs_grid_pair_geometric_mean_one",
+    "exact_transfer_note": "normalized pair copied byte-for-number from the selected Cs-137 Lscale=2 grid; never recomputed from the rounded raw pair",
+    "normalization_constraint": "corr_id0 * corr_id1 = 1",
+    "normalization_target_geometric_mean": 1.0,
+    "normalized_geometric_mean": 1.0,
+    "normalized_id0_id1": [
+      1.1545479515879176,
+      0.8661398590025138
+    ],
+    "raw_geometric_mean": 1.09220236220217,
+    "raw_id0_id1": [
+      1.261,
+      0.946
+    ],
+    "relative_ratio_id0_over_id1": 1.3329809725158561
+  },
+  "pmt_efficiency_corr_id0_id1": [
+    1.1545479515879176,
+    0.8661398590025138
+  ],
+  "r_eff_flat_wet_dry": 0.56,
+  "schema_version": 3,
+  "vertex_global_mm": [
+    -400.0,
+    0.0,
+    -5.882352941176499
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "status": "descriptive_only_not_efficiency",
+  "controls": {
+    "forward": {
+      "before_multiplicity_shared": 254762,
+      "selected": 207213,
+      "descriptive_fraction": 0.8133591351928466
+    },
+    "shift_1000000": {
+      "before_multiplicity_shared": 173038,
+      "selected": 158149,
+      "descriptive_fraction": 0.913955316173326
+    },
+    "shift_2000000": {
+      "before_multiplicity_shared": 172393,
+      "selected": 157372,
+      "descriptive_fraction": 0.9128676918436364
+    },
+    "shift_5000000": {
+      "before_multiplicity_shared": 172540,
+      "selected": 157547,
+      "descriptive_fraction": 0.913104207719949
+    },
+    "shift_10000000": {
+      "before_multiplicity_shared": 172741,
+      "selected": 157764,
+      "descriptive_fraction": 0.9132979431634644
+    }
+  },
+  "source": "/home/sgwon/MD/results/ibd_gui/S07/all58_cli_verified/background.json"
+}

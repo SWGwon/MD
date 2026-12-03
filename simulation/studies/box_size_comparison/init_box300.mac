@@ -1,0 +1,18 @@
+# MD box enlarged to a 300 (y) x 300 (z) x 1000 (x) mm Gd-LS target (90 L).
+# Everything else follows ratdb/MD (tuned optics, 2 mm stainless wall,
+# diameter-143 mm apertures, 5 mm acrylic, gel, H6527 PMTs at global z=0).
+# The 304 mm vessel does not fit the 200 mm shield cavity, so the cavity keeps
+# the baseline clearances (13 mm per side, vessel on the floor, 26 mm above)
+# and the HDPE (100 mm) and lead (50 mm) shells keep their thicknesses.  The
+# stack stays centred at global z=+13 mm, so the vessel floor is at z=-152 mm.
+/control/getEnv MD_RATPAC_PROJECT_ROOT
+/rat/db/load {MD_RATPAC_PROJECT_ROOT}/simulation/ratdb/MD
+/rat/db/set DETECTOR geo_file "{MD_RATPAC_PROJECT_ROOT}/simulation/ratdb/MD/MD.geo"
+/rat/db/set GEO[lead_shield] size [1150.0,315.0,315.0]
+/rat/db/set GEO[hdpe_shield] size [1100.0,265.0,265.0]
+/rat/db/set GEO[shield_cavity] size [1000.0,165.0,165.0]
+/rat/db/set GEO[target_GdLS] size [500.0,150.0,150.0]
+/rat/db/set GEO[stainless_vessel] size [152.0,152.0,502.0]
+/rat/db/set GEO[acrylic_window_plus] size [152.0,152.0,2.5]
+/rat/db/set GEO[acrylic_window_minus] size [152.0,152.0,2.5]
+/run/initialize

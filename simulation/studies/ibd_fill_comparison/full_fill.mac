@@ -1,0 +1,6 @@
+# Full Gd-LS fill, generic reactor-IBD positron prompt response.
+# simulation/run.sh appends /run/beamOn; do not add it here.
+
+/control/getEnv MD_RATPAC_PROJECT_ROOT
+/control/execute {MD_RATPAC_PROJECT_ROOT}/simulation/studies/ibd_fill_comparison/initialize_full.mac
+/control/execute {MD_RATPAC_PROJECT_ROOT}/simulation/studies/ibd_fill_comparison/ibd_prompt.mac

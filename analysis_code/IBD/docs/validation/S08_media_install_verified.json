@@ -1,0 +1,56 @@
+{
+  "status": "pass",
+  "figures": {
+    "charge": {
+      "png": "decoded",
+      "pdf": "1 page; pdfinfo exit 0",
+      "png_sha": "f5c5a799013f9b5df1040e4f7a7e76985f3decd2b1cc3b5e5c9999f45f6b4574",
+      "pdf_sha": "51e30050f5f062d1bbfa2968606a86994b0dc9d9237ce2f71a066e234534e733"
+    },
+    "charge_2d": {
+      "png": "decoded",
+      "pdf": "1 page; pdfinfo exit 0",
+      "png_sha": "5070420c383cedea4f7994b025febfd2cd1e06426e6b42caf4134f56d0c5a915",
+      "pdf_sha": "ee5989dfe996c4a05dfd56e8951fe5a7a71f50c8b597fd585b024b43d5a2e0db"
+    },
+    "controls": {
+      "png": "decoded",
+      "pdf": "1 page; pdfinfo exit 0",
+      "png_sha": "6a3d85994b7333e16f9c9a1e076a110d3e3210f7432ef8808187699e9ff78345",
+      "pdf_sha": "eb0f5c55871c29daf074cdae35a01cf93cc0ced12af7d86d8d847a36c85d6d1b"
+    },
+    "cutflow": {
+      "png": "decoded",
+      "pdf": "1 page; pdfinfo exit 0",
+      "png_sha": "ebfc09739daac811e00ac5d929aef52a81ac27d48b220bc7ebbe2e3ea5d9ac07",
+      "pdf_sha": "e5ed0547bfa7bc17abac3c3badd0f0a34484baa0860e7a35da5fabac086bc6bd"
+    },
+    "dt": {
+      "png": "decoded",
+      "pdf": "1 page; pdfinfo exit 0",
+      "png_sha": "30de8337891098c723be396c844e37f4d5e136f2cd3fe88eb5819a1aca309d89",
+      "pdf_sha": "85e788aab0f0bb7bcdddb1449f9c93075d1a9fc479d296a902f90d828d0ae333"
+    },
+    "dt_charge_2d": {
+      "png": "decoded",
+      "pdf": "1 page; pdfinfo exit 0",
+      "png_sha": "c65ff514e33f5a539e4f071b40e8689a10fefec6b2ef8fe7187e613087341ef0",
+      "pdf_sha": "6d0c5bde00acf8191c49a379b163fceb90c5b229136845ed6c13021a57734453"
+    },
+    "stability": {
+      "png": "decoded",
+      "pdf": "1 page; pdfinfo exit 0",
+      "png_sha": "6c8664efff15d9b4ac5e431bfa6fdf05ad4f8732d0d7dd3ddad2460a1e6817f5",
+      "pdf_sha": "9d59c1e001e9df7d4cad7f5d34b5e8a54db667c2c5bd7efddc63e58dbd8a00ab"
+    },
+    "veto": {
+      "png": "decoded",
+      "pdf": "1 page; pdfinfo exit 0",
+      "png_sha": "3f7a55c913dd97632d27d50174149589fa908f3465b14e22803573a45a1a76e4",
+      "pdf_sha": "9f2d5abfa4d176c4fe6d199fbd36ad89e329ad40dafb5309852f94388a914cac"
+    }
+  },
+  "locked_distributions_verified": 38,
+  "wheel_sha": "96efc4d8390ab2339fded43e6d98fd564174d6dde0ab60884fd91358ca5cf021",
+  "lock_sha": "847c530e18773d4b028305eb8ab8bf498ee9c94fe166a9484534fbf447e90cf5"
+}

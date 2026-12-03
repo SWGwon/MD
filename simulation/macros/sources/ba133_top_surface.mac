@@ -1,0 +1,33 @@
+# Ba-133 calibration source on the detector's upper surface.
+#
+# Geometry coordinates are global: x is the detector long axis and z is
+# physical vertical. The stainless vessel's outer top face is z = +87.0 mm.
+# The point source is centered at x = y = 0 and offset 0.1 mm into the air to
+# avoid placing a Geant4 primary exactly on a volume boundary.
+#
+# One event is one Ba-133 decay sampled by Geant4 RadioactiveDecay, including
+# its branching, nuclear de-excitation, and atomic relaxation. The parent mean
+# lifetime is deliberately replaced by 1 ps so the calibration emission starts
+# at event time zero and remains inside the detector DAQ time window; decay
+# energies and branching data are unchanged. No source capsule or capsule
+# self-attenuation is modeled.
+#
+# Do not add /run/beamOn; simulation/run.sh appends the worker event count.
+
+/control/getEnv MD_RATPAC_PROJECT_ROOT
+/control/execute {MD_RATPAC_PROJECT_ROOT}/simulation/macros/md_detector.mac
+
+/rat/proc splitevdaq
+/rat/proc count
+/rat/procset update 100
+/rat/proclast outntuple
+
+/generator/clear
+/generator/add combo gun:point:poisson
+/generator/vtx/set Ba133 0.0 0.0 0.0 0.0
+/generator/pos/set 0.0 0.0 87.1
+
+# vtx/set above must create the dynamic ion before it can be selected here.
+/particle/select Ba133
+/particle/property/lifetime 0.001 ns
+/particle/property/stable false

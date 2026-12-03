@@ -1,0 +1,8 @@
+{
+  "protected_files_checked": 108,
+  "changed_protected_files": [],
+  "day4_files_checked": 58,
+  "changed_day4_size_mtime": [],
+  "authorized_shared_document_change": "docs/decisions.md: S03 selection semantics only",
+  "scope": "Existing implementation/tests/contracts/plan/handoffs content SHA; DAY4 size/mtime. Not a new full simulation/legacy-tree audit."
+}

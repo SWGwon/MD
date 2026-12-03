@@ -1,0 +1,26 @@
+# Eu-152 calibration source on the detector's upper surface.
+#
+# Geometry coordinates are global: x is the detector long axis and z is
+# physical vertical. The stainless vessel's outer top face is z = +87.0 mm.
+# The point source is centered at x = y = 0 and offset 0.1 mm into the air to
+# avoid placing a Geant4 primary exactly on a volume boundary.
+#
+# One event samples one Eu-152 decay with RAT's Decay0 generator. Its EC and
+# beta-minus branches and prompt de-excitation products are generated as a
+# correlated decay event. The physical waiting time before the parent decay is
+# omitted. No source capsule or capsule self-attenuation is modeled.
+#
+# Do not add /run/beamOn; simulation/run.sh appends the worker event count.
+
+/control/getEnv MD_RATPAC_PROJECT_ROOT
+/control/execute {MD_RATPAC_PROJECT_ROOT}/simulation/macros/md_detector.mac
+
+/rat/proc splitevdaq
+/rat/proc count
+/rat/procset update 100
+/rat/proclast outntuple
+
+/generator/clear
+/generator/add combo decay0:point:poisson
+/generator/pos/set 0.0 0.0 87.1
+/generator/vtx/set backg Eu152

@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "result": "/home/sgwon/MD/results/ibd_gui/S07/all58_cli_verified",
+  "replicates": 2000,
+  "seed": 404,
+  "blocks": 3480,
+  "strata": 58,
+  "variance_expected": 248694.63012133224,
+  "variance_actual": 248694.6301213321,
+  "alpha_uncertainty_expected": 8.064180451313594e-07,
+  "alpha_uncertainty_actual": 8.06418045131313e-07,
+  "covariance_max_relative_difference": 1.3924528197151176e-11,
+  "relative_tolerances": {
+    "count_moments": 2e-12,
+    "excess_variance": 2e-12,
+    "alpha_moments": 1e-08
+  },
+  "independent_distribution_check": "Separate 27-state exhaustive synthetic distribution",
+  "physical_acceptance_validated": false
+}

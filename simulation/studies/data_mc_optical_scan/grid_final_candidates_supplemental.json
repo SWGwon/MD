@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "description": "Supplemental high-statistics confirmation of the two best raw absolute-response points from phase 2 that were not present in the original four-point candidate set.",
+  "include_baseline": false,
+  "base": {
+    "ptfe_wet_scale": 1.0,
+    "ptfe_dry_scale": 1.0,
+    "ptfe_wet_coverage": 1.0,
+    "ptfe_dry_coverage": 1.0,
+    "gdls_abs_length_mm": null,
+    "light_yield_ph_per_mev": 8000.0,
+    "pmt_pde_scale": 1.0,
+    "rtv_abs_length_mm": null,
+    "source_x_mm": 0.0
+  },
+  "explicit_points": [
+    {
+      "id": "phase2_absolute_top_r060_l2",
+      "parameters": {
+        "ptfe_wet_flat_reflectivity": 0.60,
+        "ptfe_dry_flat_reflectivity": 0.60,
+        "gdls_attenuation_scale": 2.0
+      }
+    },
+    {
+      "id": "phase2_absolute_second_r062_l1",
+      "parameters": {
+        "ptfe_wet_flat_reflectivity": 0.62,
+        "ptfe_dry_flat_reflectivity": 0.62,
+        "gdls_attenuation_scale": 1.0
+      }
+    }
+  ]
+}

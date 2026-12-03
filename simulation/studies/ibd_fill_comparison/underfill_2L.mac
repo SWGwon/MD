@@ -1,0 +1,7 @@
+# Exactly 2 L underfilled, generic reactor-IBD positron prompt response.
+# The resulting top air headspace is 11.764705882353 mm.
+# simulation/run.sh appends /run/beamOn; do not add it here.
+
+/control/getEnv MD_RATPAC_PROJECT_ROOT
+/control/execute {MD_RATPAC_PROJECT_ROOT}/simulation/studies/ibd_fill_comparison/initialize_underfill_2L.mac
+/control/execute {MD_RATPAC_PROJECT_ROOT}/simulation/studies/ibd_fill_comparison/ibd_prompt.mac

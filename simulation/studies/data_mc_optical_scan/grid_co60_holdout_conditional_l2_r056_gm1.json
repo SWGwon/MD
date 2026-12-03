@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "description": "Blind center Co-60 MC design at the conditional common-H0 Cs optical point: R_eff=0.56, gdls_attenuation_scale=2, GM-normalized PMT relative corrections. No Co-60 data or observable selected this point.",
+  "include_baseline": false,
+  "base": {
+    "ptfe_wet_scale": 1.0,
+    "ptfe_dry_scale": 1.0,
+    "ptfe_wet_flat_reflectivity": 0.56,
+    "ptfe_dry_flat_reflectivity": 0.56,
+    "ptfe_wet_coverage": 1.0,
+    "ptfe_dry_coverage": 1.0,
+    "gdls_attenuation_scale": 2.0,
+    "gdls_abs_length_mm": null,
+    "gdls_force_full_record_override": false,
+    "light_yield_ph_per_mev": 8000.0,
+    "pmt_pde_scale": 1.0,
+    "pmt0_efficiency_corr": 1.1545479515879176,
+    "pmt1_efficiency_corr": 0.8661398590025138,
+    "rtv_abs_length_mm": null,
+    "source_x_mm": 0.0
+  },
+  "explicit_points": [
+    {
+      "id": "co60_holdout_conditional_l2_r056_gm1",
+      "parameters": {}
+    }
+  ]
+}

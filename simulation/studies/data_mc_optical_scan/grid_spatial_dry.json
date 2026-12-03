@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "description": "Source-x and dry-headspace-reflector sensitivity around Rwet=Rdry=0.60 and the current GdLS attenuation curve; the x=0 baseline appears exactly once.",
+  "include_baseline": false,
+  "base": {
+    "ptfe_wet_scale": 1.0,
+    "ptfe_dry_scale": 1.0,
+    "ptfe_wet_flat_reflectivity": 0.60,
+    "ptfe_dry_flat_reflectivity": 0.60,
+    "ptfe_wet_coverage": 1.0,
+    "ptfe_dry_coverage": 1.0,
+    "gdls_attenuation_scale": 1.0,
+    "gdls_abs_length_mm": null,
+    "light_yield_ph_per_mev": 8000.0,
+    "pmt_pde_scale": 1.0,
+    "rtv_abs_length_mm": null
+  },
+  "explicit_points": [
+    {
+      "id": "source_x_m400_rwet060_rdry060_l1",
+      "parameters": {"source_x_mm": -400.0}
+    },
+    {
+      "id": "source_x_m200_rwet060_rdry060_l1",
+      "parameters": {"source_x_mm": -200.0}
+    },
+    {
+      "id": "source_x_0_rwet060_rdry060_l1",
+      "parameters": {"source_x_mm": 0.0}
+    },
+    {
+      "id": "source_x_p200_rwet060_rdry060_l1",
+      "parameters": {"source_x_mm": 200.0}
+    },
+    {
+      "id": "source_x_p400_rwet060_rdry060_l1",
+      "parameters": {"source_x_mm": 400.0}
+    },
+    {
+      "id": "dry_r030_x0_rwet060_l1",
+      "parameters": {
+        "source_x_mm": 0.0,
+        "ptfe_dry_flat_reflectivity": 0.30
+      }
+    },
+    {
+      "id": "dry_r090_x0_rwet060_l1",
+      "parameters": {
+        "source_x_mm": 0.0,
+        "ptfe_dry_flat_reflectivity": 0.90
+      }
+    }
+  ]
+}

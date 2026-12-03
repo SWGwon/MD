@@ -1,0 +1,13 @@
+{
+  "existing_files_checked": 160,
+  "intentional_existing_changes": [
+    "src/ibd_analysis/selection/pairs.py",
+    "docs/decisions.md"
+  ],
+  "unexpected_changes": [],
+  "day4_size_mtime_checked": 58,
+  "changed_day4": [],
+  "simulation_reference_files_checked": 4,
+  "changed_simulation_references": [],
+  "scope": "existing source/tests/docs SHA, DAY4 size/mtime, four simulation refs; not a new exhaustive legacy/simulation audit"
+}

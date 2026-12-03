@@ -1,0 +1,12 @@
+{
+  "r_in_mm": 95.91222920311857,
+  "r_out_mm": 97.91222920311857,
+  "half_length_mm": 500.0,
+  "axis_global_z_mm": 10.91222920311857,
+  "box_axis_global_z_mm": 0.0,
+  "target_volume_L": 28.900000000000002,
+  "box_target_volume_L": 28.9,
+  "top_outer_surface_global_z_mm": 108.82445840623714,
+  "box_top_outer_surface_global_z_mm": 87.0,
+  "inner_reflector_surface": "ptfe_md_tuned_r050"
+}

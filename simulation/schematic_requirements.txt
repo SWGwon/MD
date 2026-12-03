@@ -1,0 +1,5 @@
+# Used only when neither PyCairo nor cairocffi is available from the system.
+# The renderer's SVG path itself is Python-standard-library only.
+cairocffi==1.7.1
+cffi==1.17.1
+pycparser==2.22

@@ -1,0 +1,37 @@
+{
+  "version": "0.2.0",
+  "installed": "/home/sgwon/MD/analysis_code/IBD/.venv-s08/lib/python3.12/site-packages/ibd_analysis",
+  "source_files_match": 71,
+  "wheel": "/home/sgwon/MD/results/ibd_gui/campaign_v0_2_0/wheels/ibd_analysis-0.2.0-py3-none-any.whl",
+  "wheel_sha256": "a8fe6334e5bbe6ed4a5314b0e48f2eecab99f64cfeb7c3473c87fa71da5e5004",
+  "source_inventory": [
+    {
+      "run": "Cf_centre",
+      "path": "/home/sgwon/MD/data/container_a/Cf_1hour_run004_prod.root",
+      "sha256": "e5ecae284b7ef214fa7e37844c1243f672ba73324eddfd152ad59816b6f0691a",
+      "entries": 1678098,
+      "tree_cycle": 94
+    },
+    {
+      "run": "AmBe_centre",
+      "path": "/home/sgwon/MD/data/container_a/AmBe_10min_run003_prod.root",
+      "sha256": "4ab1b2c934e6a186c8ae9f8d27cb916a5bb494e9e669c8f17c5123a83089ef5a",
+      "entries": 694575,
+      "tree_cycle": 36
+    },
+    {
+      "run": "Co60_centre",
+      "path": "/home/sgwon/MD/data/container_a/Co60_10min_run002_prod.root",
+      "sha256": "e671eb04a1bc69b20ced2bb556b52d845b770ee8c589b780cd2a6451685fc273",
+      "entries": 614650,
+      "tree_cycle": 34
+    },
+    {
+      "run": "Cs_centre",
+      "path": "/home/sgwon/MD/data/container_a/Cs_10min_run005_prod.root",
+      "sha256": "3b002cccf8c6f08eafb78f1aad215a528b9176a3117a288391f15dfc95d81d2c",
+      "entries": 1145031,
+      "tree_cycle": 61
+    }
+  ]
+}

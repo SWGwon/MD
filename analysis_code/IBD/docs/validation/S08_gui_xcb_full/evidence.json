@@ -1,0 +1,533 @@
+{
+  "platform": "xcb",
+  "display": ":1",
+  "input": "QTest actual widgets; deterministic file/part dialogs",
+  "manual_human_input": false,
+  "package": "/home/sgwon/MD/analysis_code/IBD/.venv-s08/lib/python3.12/site-packages/ibd_analysis/__init__.py",
+  "details": [
+    {
+      "prompt": "event:v1:2908a6b648cb061150a15f38255be76b212c6aad92b1f5531c2ed31459563743",
+      "delayed": "event:v1:9a348446158c7b9770b2e0c65a6668f0485699faaf2fa5b6c0ccfcde490edce2",
+      "waveforms": [
+        "missing",
+        "missing"
+      ]
+    }
+  ],
+  "candidate_count": 207215,
+  "result": {
+    "schema_version": "1.0.0",
+    "result_kind": "exploratory_candidates",
+    "result_label": "prompt–delayed 후보",
+    "status": "complete",
+    "manifest_hash": "3213ff94f3552c5bb05b02cc04a46ca2e7ae2ced1ca978f1dfd23ddf955f8644",
+    "config_hash": "c5e3e322c1011ee7490552dbae41251b40cfd91b94def982c3a4380db9f44d33",
+    "config": {
+      "schema_version": "1.0.0",
+      "profile_name": "recorded_peak_or_isolated_exploratory",
+      "purpose": "exploratory",
+      "main_channels": [
+        0,
+        1
+      ],
+      "veto_channels": [
+        2,
+        3
+      ],
+      "dsp": {
+        "schema_version": "1.0.0",
+        "waveform_dsp_schema": 3,
+        "charge_unit": "ADC_sample",
+        "charge_semantics": "signed_peak_gate",
+        "gate_start_ns": -20,
+        "gate_stop_ns": 40,
+        "sample_period_ns": 2,
+        "short_charge_semantics": "alias_of_charge",
+        "pulse_start_semantics": "polarity_corrected_peak_time"
+      },
+      "ttt_tick_ns": 8,
+      "observable_resolution_ns": 16,
+      "pair_time_reference": "trigger_ttt",
+      "dt_min_ns": 5000,
+      "dt_max_ns": 200000,
+      "prompt": {
+        "schema_version": "1.0.0",
+        "unit": "ADC_sample",
+        "low": 2000.0,
+        "high": 60000.0
+      },
+      "delayed": {
+        "schema_version": "1.0.0",
+        "unit": "ADC_sample",
+        "low": 10000.0,
+        "high": 100000.0
+      },
+      "veto": {
+        "schema_version": "1.0.0",
+        "mode": "recorded_peak_or",
+        "logic": "OR",
+        "ch2_threshold_adc": 30.0,
+        "ch3_threshold_adc": 30.0,
+        "threshold_unit": "ADC",
+        "threshold_comparison": ">=",
+        "threshold_basis": "S03 fixed exploratory benchmark, not validated noise threshold",
+        "pre_ns": 20000,
+        "post_ns": 200000,
+        "time_reference": "record_ttt",
+        "reject_same_record": true,
+        "unknown_policy": "exclude",
+        "history_population": "all_source_records_before_main_cuts",
+        "inband_half_width_ns": null,
+        "inband_reference": null,
+        "legacy_algorithm": null
+      },
+      "quality": {
+        "schema_version": "1.0.0",
+        "reject_main_rail_proxy": true,
+        "rail_margin_adc": 1.0,
+        "reject_gate_clipping": true,
+        "require_positive_main_charge": true,
+        "main_min_height_adc": null,
+        "max_main_peak_difference_ns": null,
+        "max_abs_asymmetry": null
+      },
+      "multiplicity": {
+        "schema_version": "1.0.0",
+        "population": "main_like",
+        "main_like_window": {
+          "schema_version": "1.0.0",
+          "unit": "ADC_sample",
+          "low": 2000.0,
+          "high": 100000.0
+        },
+        "before_prompt_ns": 200000,
+        "after_delayed_ns": 200000,
+        "max_extra_events": 0,
+        "shared_event_policy": "reject"
+      },
+      "pair_generation": "all_ordered_pairs",
+      "final_selection": "isolated",
+      "boundary_policy": "exclude_truncated",
+      "psd_enabled": false,
+      "calibrations": [],
+      "notes": [
+        "Exploratory values; no measured detection efficiency or complete muon history."
+      ]
+    },
+    "code_revision": "7d9bfd9528cf7c280daec1e7ee0b5f35821244b90cf898294886abf157765a63",
+    "algorithm_versions": {
+      "background": "s04-background-1",
+      "features": "s02-schema3-1",
+      "jobs": "s06-jobs-1",
+      "selection": "s03-selection-1"
+    },
+    "calibration_artifacts": [],
+    "cutflow": [
+      {
+        "schema_version": "1.0.0",
+        "stage": "records.tag_state",
+        "population": "records",
+        "entered": 31336798,
+        "passed": 23384368,
+        "rejected": 7952430,
+        "unknown": 0
+      },
+      {
+        "schema_version": "1.0.0",
+        "stage": "records.main_pass",
+        "population": "records",
+        "entered": 31336798,
+        "passed": 23542940,
+        "rejected": 7793858,
+        "unknown": 0
+      },
+      {
+        "schema_version": "1.0.0",
+        "stage": "records.calibration_pass",
+        "population": "records",
+        "entered": 31336798,
+        "passed": 31336798,
+        "rejected": 0,
+        "unknown": 0
+      },
+      {
+        "schema_version": "1.0.0",
+        "stage": "pairs.input_time",
+        "population": "pairs",
+        "entered": 1427318,
+        "passed": 1427317,
+        "rejected": 1,
+        "unknown": 0
+      },
+      {
+        "schema_version": "1.0.0",
+        "stage": "pairs.main_quality",
+        "population": "pairs",
+        "entered": 1427317,
+        "passed": 855856,
+        "rejected": 571461,
+        "unknown": 0
+      },
+      {
+        "schema_version": "1.0.0",
+        "stage": "pairs.calibration",
+        "population": "pairs",
+        "entered": 855856,
+        "passed": 855856,
+        "rejected": 0,
+        "unknown": 0
+      },
+      {
+        "schema_version": "1.0.0",
+        "stage": "pairs.prompt_range",
+        "population": "pairs",
+        "entered": 855856,
+        "passed": 685245,
+        "rejected": 170611,
+        "unknown": 0
+      },
+      {
+        "schema_version": "1.0.0",
+        "stage": "pairs.delayed_range",
+        "population": "pairs",
+        "entered": 685245,
+        "passed": 417999,
+        "rejected": 267246,
+        "unknown": 0
+      },
+      {
+        "schema_version": "1.0.0",
+        "stage": "pairs.dt_window",
+        "population": "pairs",
+        "entered": 417999,
+        "passed": 417999,
+        "rejected": 0,
+        "unknown": 0
+      },
+      {
+        "schema_version": "1.0.0",
+        "stage": "pairs.same_record_tag",
+        "population": "pairs",
+        "entered": 417999,
+        "passed": 312652,
+        "rejected": 105347,
+        "unknown": 0
+      },
+      {
+        "schema_version": "1.0.0",
+        "stage": "pairs.observed_veto_window",
+        "population": "pairs",
+        "entered": 312652,
+        "passed": 254765,
+        "rejected": 57887,
+        "unknown": 0
+      },
+      {
+        "schema_version": "1.0.0",
+        "stage": "pairs.veto_unknown",
+        "population": "pairs",
+        "entered": 254765,
+        "passed": 254765,
+        "rejected": 0,
+        "unknown": 0
+      },
+      {
+        "schema_version": "1.0.0",
+        "stage": "pairs.context_truncated",
+        "population": "pairs",
+        "entered": 254765,
+        "passed": 254764,
+        "rejected": 0,
+        "unknown": 1
+      },
+      {
+        "schema_version": "1.0.0",
+        "stage": "pairs.multiplicity",
+        "population": "pairs",
+        "entered": 254764,
+        "passed": 207215,
+        "rejected": 47549,
+        "unknown": 0
+      },
+      {
+        "schema_version": "1.0.0",
+        "stage": "pairs.shared_event",
+        "population": "pairs",
+        "entered": 207215,
+        "passed": 207215,
+        "rejected": 0,
+        "unknown": 0
+      }
+    ],
+    "candidate_count": 207215,
+    "candidates": [],
+    "candidate_table": {
+      "schema_version": "1.0.0",
+      "path": "candidates.parquet",
+      "sha256": "bc76a6fbf42238f4a48a7dde141bb36b4f74e089d9c9cd07f2ec460a255f8adb",
+      "format": "parquet",
+      "rows": 207215
+    },
+    "exposure": {
+      "schema_version": "1.0.0",
+      "segment_ids": [
+        "segment:v1:0aefcfdcd094820d9585978a48459b9bdc85cabf661d6948ef1e4886000004c0",
+        "segment:v1:ada273be64064f9e757ea3a6f833ab6ccc3caf903edeac2e4d6c8aaf3fcf4f94",
+        "segment:v1:97a05f92ee7ecd716537c41334fa1cfd5f8673ab3d80556268e1bc16dad43bbc",
+        "segment:v1:be8efadc2a1ed311e9737af86fe4bf06c36a7f3af8c5da5ec0575d5f231db0ef",
+        "segment:v1:c8559b9c4481fa91881991d756400df1985d42876e47052feadffedf3e9fb865",
+        "segment:v1:5dbb71e48fce26569e5bd70baf39057bb6ab030cbedbfa01e578251a43ab98bc",
+        "segment:v1:d50b727392d3a80ae9ac5a1868db6c4bac6c0532c9ba4b0dac927ac58790ccaa",
+        "segment:v1:62a0a542459420d8c6c02f981c69486f63857a5a4f55d8844bc3f168f506fa4e",
+        "segment:v1:b8282bfcc7ed39fa86f23cda69dab28cf5b4ee22419998d6ac686f9eb7df85a9",
+        "segment:v1:50404226f8496a21e4d8c5a1e78382ff0283f6987bcb2976297c7774d17966fb",
+        "segment:v1:d7dd030a8e87dc20fdf35371917b88cd72f5a8cc757108622133dbea824e9277",
+        "segment:v1:6f47f8f4e225b36c311f4858c44c0e3997252ec5c1f018e06641c4e2cc6f7d9b",
+        "segment:v1:0c7713fd0ff8615e3788508e44725aca83961a467ec21866fcc076e5bf49e3e3",
+        "segment:v1:77eba0c513b9ec59f267fe70e7d7518a914b1c70e35cea78c26759b97b5f153b",
+        "segment:v1:caa09bdbb95c644bca0e38e594b327c60aa7ca073ffdc41691028cbe215b0e3d",
+        "segment:v1:ac756206753c2b40745031035778cd180b27301f9ff0406adf9abda6061cd7c4",
+        "segment:v1:0a7e26b6adcf9dc11026baf6f72d2506b6a1a533f8fd9e222900ed083888aad4",
+        "segment:v1:7fa7771fc68e3ecdcda57af8400de7e5223e5e389c920bbcb77ce27aa34cd659",
+        "segment:v1:8e9fc6bf661263b772d4b450855224ecde0fa750c165f63eca23bf4789f57368",
+        "segment:v1:907e9cb9550462a98221585e014af44d78ad23dfe096692ea5d2b1e5e01b7427",
+        "segment:v1:7ad7ebc23033f4a18e7820475f9bb554ff04f0d7ae9bcdb66cfc3d59dbdce5fb",
+        "segment:v1:fadc7b977ee603d8ea403fde425de6ad2e940f17f2ca5d61a60474885dd44782",
+        "segment:v1:2bf571f34efda194059c19e0014e6caf85f8a601b6cb6d6c3ba97a760e4a60b3",
+        "segment:v1:5fcbdabe1f82b494f3d2aa48d6f6d5111f60bf8045bfb1cdab0199b8887f8a46",
+        "segment:v1:ba9a5ba3ca274a08005b984281d40a2c122757264552fceb9e91049d4255ea0e",
+        "segment:v1:7f50e798407be10b0cbdca8a6dbe87739521f205b6e2bf40d34db2f3f9d7f696",
+        "segment:v1:37a6fabc554972cea884c8276f64d32258cb6008080aa68c06dee5926c0e224c",
+        "segment:v1:ec13e6187f80dcf17afe5c47bf7e4054a3bf69a9c3344f56a8a5a0db6d39d575",
+        "segment:v1:699a3a70321e8c1a5311bbc434a87dfd270ac8753955dbcc71b5ecc700f593d3",
+        "segment:v1:89bdb970867774279034f20048e9f369a88d17c6f4ce4711464e3782621dbb04",
+        "segment:v1:d1b87b1c4771b258b7ae00b5175317d77f5c402f7b2dee0ad2f4fcc808d39699",
+        "segment:v1:63d3b5aec2b269ccc3cdc359debcd99060167abd612d54118066dd02366ed021",
+        "segment:v1:a050b0de4d57c2aaaa328c4497dbe0615fa8c0390ceda0ba6fe0d722260e05de",
+        "segment:v1:7a240d746328378f07a799a81d28e2d38add79cf2054e54fce72c705163d6de2",
+        "segment:v1:e18824f5e95f8305f48fc2d94c3891e416eedcc1359dce180bb09a86da68969b",
+        "segment:v1:f285399942eba34cc483417eafe04ed8019b1fedd326c182ea30469b709f1be8",
+        "segment:v1:a8089c8bcf4066579b8b1eefca1c8d2cb38da65cd97ec362b3b392b4207538f1",
+        "segment:v1:15fff1d4fdc4b95619610ac0ab222895e716965f3ef6bde65e92414b46ebb939",
+        "segment:v1:9961f1d2bcf0a813a3229b4f1faa62b4a891092703f88d351ff43a99c48ad846",
+        "segment:v1:effd81f9cd743c928712de02e8357147d7ee9a53f8d9c01204937bc80629ea88",
+        "segment:v1:34e033a1d0b58cb4da3af5e96b3c0b8dbf1faacb6515eda968672cbf308fc5de",
+        "segment:v1:6825ea56132cc623c07c66820175c890a67c818a54693e1812e31055235d62cc",
+        "segment:v1:aebdd91e001d3fa95da137fb6693b3f7f056fd49c56421707f055dafce1c64f5",
+        "segment:v1:6e42ae5e9aeb339d41a362b68c3e14f9eafdaaf00710813ba7c443c970b2d10c",
+        "segment:v1:c9a4cc1003ba874337a314aefb635e1d7f516c282eb85dfd9323e4eead750996",
+        "segment:v1:d0f6df250837797ad8cf35ef1c6b66888565dc65158f030fd74f4520891ef3ba",
+        "segment:v1:65d5749d35b1a6f5129b74c4f189f6770bc52c9795c18840c8d9cb5684bb4e0b",
+        "segment:v1:5c0d8fe70b68a15233528bcc4fea54c2f6fd0f8382b7559772dff3002a337695",
+        "segment:v1:ad935c43b08d9db47d07650b2914872f75899c864b5d6512d48264f95010f8ea",
+        "segment:v1:995228f3ec5a2ed12a7058792e549c2ac5dafe3478aec5eba30a342da2070b6a",
+        "segment:v1:57a4f5b74d49e69396d865b88f9c64bf5c847bee084a39abcc1b744d1a82ae1c",
+        "segment:v1:9e03a35d115176999a30be4efc1566f5f6f742895ae7dc99d61548a8edbe9ac3",
+        "segment:v1:06db6d1165abf28eb6d54cac576e98cd99065fb0f64c13b7391ee23e4419904c",
+        "segment:v1:9c0c35e2cc704b621685558e94926a2b9ef3db4ca76bb68a4b53ae57f6a0c2eb",
+        "segment:v1:eb9971b334c947ccb1c59f936ac3c8aa963d973ea072ff1881dacdbaeaa1c4d5",
+        "segment:v1:a08ec29d2cd0979a72cfa005ac3a2b5d20457b0efa541b0147173fcbabe2bbf5",
+        "segment:v1:1efda65157ecca01504e6de163808bbc9f93fa9937fa61e7e013aaf1f334db0f",
+        "segment:v1:c22171936ad0dc9b6073f12d96b7d9ff03c2c94509af4058986a66f6cbc2ec44"
+      ],
+      "elapsed_observed_s": 208743.099596752,
+      "good_time_s": 208743.099596752,
+      "observed_veto_excluded_s": 1736.081919312,
+      "analysis_exposure_s": 207007.01767744,
+      "analysis_exposure_definition": "GTI minus union of observed veto and unknown-tag influence and explicit stream-unknown intervals; no waveform-duration, DAQ-busy, efficiency, same-record, context-edge or multiplicity correction",
+      "daq_live_time_s": null,
+      "daq_live_time": {
+        "schema_version": "1.0.0",
+        "status": "unknown",
+        "reason": "no live-time measurement",
+        "evidence": []
+      },
+      "edge_policy": "exclude_truncated",
+      "pair_acceptance": {
+        "schema_version": "1.0.0",
+        "status": "unvalidated",
+        "definition": "Full pair acceptance includes time geometry, event selection, recording and multiplicity. Only continuous geometric opportunity in s² is computed; see S04 block sidecar. This is not single-event exposure.",
+        "value": null,
+        "uncertainty": null,
+        "evidence": [
+          "Exact overlap integration of both endpoints and source/shift geometry"
+        ]
+      }
+    },
+    "backgrounds": [
+      {
+        "schema_version": "1.0.0",
+        "control": "off_time",
+        "status": "unvalidated",
+        "on_count": 207213,
+        "off_count": 630832,
+        "alpha": 0.2521082264461511,
+        "alpha_definition": "sum_b r_prompt,b*r_delayed,b*Q_forward,b / sum_b r_prompt,b*r_delayed,b*sum_shift Q_shift,b; Q integrates source/target GTI, block, context, observed veto geometry",
+        "excess": 48175.06329452159,
+        "variance": 248694.6301213321,
+        "uncertainty_method": "joint within-segment block bootstrap; alpha refitted",
+        "shared_event_covariance": 48802.69737443721,
+        "acceptance_evidence": [
+          "within-block singles stationarity and source/target recording acceptance unverified",
+          "source-veto conditioning and correlated singles may bias accidental model",
+          "continuous opportunity omits unmeasured trigger/busy and short-dt acceptance",
+          "isolated on/off multiplicity and shared-event acceptance ratio unvalidated"
+        ],
+        "artifact": {
+          "schema_version": "1.0.0",
+          "path": "background.json",
+          "sha256": "ffa15cf8255db7f65bb56e2b37da1d725ca53d68926407e5767a1b7ff9df5e64",
+          "format": "json",
+          "rows": null
+        }
+      },
+      {
+        "schema_version": "1.0.0",
+        "control": "reverse",
+        "status": "unvalidated",
+        "on_count": 207213,
+        "off_count": 202105,
+        "alpha": null,
+        "alpha_definition": "diagnostic correlated control; no justified subtraction alpha",
+        "excess": null,
+        "variance": null,
+        "uncertainty_method": "no subtraction variance; joint per-block off-time uncertainty only",
+        "shared_event_covariance": null,
+        "acceptance_evidence": [
+          "Same S03 evaluator; explicit role/veto relaxation in S04 sidecar"
+        ],
+        "artifact": {
+          "schema_version": "1.0.0",
+          "path": "background.json",
+          "sha256": "ffa15cf8255db7f65bb56e2b37da1d725ca53d68926407e5767a1b7ff9df5e64",
+          "format": "json",
+          "rows": null
+        }
+      },
+      {
+        "schema_version": "1.0.0",
+        "control": "muon_tagged",
+        "status": "unvalidated",
+        "on_count": 207213,
+        "off_count": 71284,
+        "alpha": null,
+        "alpha_definition": "diagnostic correlated control; no justified subtraction alpha",
+        "excess": null,
+        "variance": null,
+        "uncertainty_method": "no subtraction variance; joint per-block off-time uncertainty only",
+        "shared_event_covariance": null,
+        "acceptance_evidence": [
+          "Same S03 evaluator; explicit role/veto relaxation in S04 sidecar"
+        ],
+        "artifact": {
+          "schema_version": "1.0.0",
+          "path": "background.json",
+          "sha256": "ffa15cf8255db7f65bb56e2b37da1d725ca53d68926407e5767a1b7ff9df5e64",
+          "format": "json",
+          "rows": null
+        }
+      },
+      {
+        "schema_version": "1.0.0",
+        "control": "post_muon",
+        "status": "unvalidated",
+        "on_count": 207213,
+        "off_count": 14657,
+        "alpha": null,
+        "alpha_definition": "diagnostic correlated control; no justified subtraction alpha",
+        "excess": null,
+        "variance": null,
+        "uncertainty_method": "no subtraction variance; joint per-block off-time uncertainty only",
+        "shared_event_covariance": null,
+        "acceptance_evidence": [
+          "Same S03 evaluator; explicit role/veto relaxation in S04 sidecar"
+        ],
+        "artifact": {
+          "schema_version": "1.0.0",
+          "path": "background.json",
+          "sha256": "ffa15cf8255db7f65bb56e2b37da1d725ca53d68926407e5767a1b7ff9df5e64",
+          "format": "json",
+          "rows": null
+        }
+      }
+    ],
+    "capabilities": {
+      "schema_version": "1.0.0",
+      "scalar_analysis": {
+        "schema_version": "1.0.0",
+        "status": "available",
+        "reason": "schema3 scalar records",
+        "evidence": []
+      },
+      "waveforms": {
+        "schema_version": "1.0.0",
+        "status": "partial",
+        "reason": "bounded cache bindings verified; per-event availability required",
+        "evidence": [
+          "waveform_verification.json"
+        ]
+      },
+      "psd": {
+        "schema_version": "1.0.0",
+        "status": "unavailable",
+        "reason": "schema3 ShortCharge aliases Charge",
+        "evidence": []
+      },
+      "mev_calibration": {
+        "schema_version": "1.0.0",
+        "status": "uncalibrated",
+        "reason": "no validated calibration",
+        "evidence": []
+      },
+      "daq_live_time": {
+        "schema_version": "1.0.0",
+        "status": "unknown",
+        "reason": "no DAQ busy/live scaler",
+        "evidence": []
+      },
+      "complete_muon_history": {
+        "schema_version": "1.0.0",
+        "status": "unavailable",
+        "reason": "ch2/3 are record-only; history is observed_muon_tags",
+        "evidence": []
+      },
+      "legacy_inband_tags": {
+        "schema_version": "1.0.0",
+        "status": "unavailable",
+        "reason": "no provenance-matched legacy tag cache",
+        "evidence": []
+      }
+    },
+    "completed_stages": [
+      "source",
+      "features",
+      "selection",
+      "background",
+      "summary"
+    ],
+    "warnings": [
+      "within-block singles stationarity and source/target recording acceptance unverified",
+      "source-veto conditioning and correlated singles may bias accidental model",
+      "continuous opportunity omits unmeasured trigger/busy and short-dt acceptance",
+      "isolated on/off multiplicity and shared-event acceptance ratio unvalidated",
+      "PSD unavailable; DAQ live time unknown; complete muon history unavailable",
+      "Thresholds are explicit exploratory settings; physics efficiency is unvalidated",
+      "Candidate table contains accepted S03 forward pairs; S04 matched forward may differ at block boundaries"
+    ]
+  },
+  "status": "pass",
+  "states": [
+    {
+      "state": "running",
+      "stage": "reopen",
+      "message": "manifest / config / stages / artifact checksum 검사 중"
+    },
+    {
+      "state": "complete",
+      "stage": "complete",
+      "message": "검증된 저장 결과 · full"
+    }
+  ],
+  "errors": [],
+  "active_children": []
+}

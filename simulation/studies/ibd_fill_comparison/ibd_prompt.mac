@@ -1,0 +1,24 @@
+# Common truth-level prompt-IBD generator and slim NPE output.
+# RAT-PAC IBD[default] supplies a generic reactor antineutrino spectrum and
+# applies the differential IBD cross section. Only the positron is generated;
+# its annihilation gamma rays are transported, while delayed neutron capture is
+# intentionally excluded. Vertices uniformly fill every Gd-LS physical volume,
+# including the two small liquid plugs inside the end-cap apertures. regexfill
+# weights multiple matched volumes by their Geant4 volume.
+
+/rat/proc count
+/rat/procset update 1000
+/rat/proclast outntuple
+/rat/procset include_pmthits 0
+/rat/procset include_mchits 0
+/rat/procset include_mcparticles 0
+/rat/procset include_tracking 0
+/rat/procset include_untriggered_events 1
+
+/generator/clear
+/generator/add combo ibd:regexfill:poisson
+/generator/ibd/spectrum default
+/generator/ibd/neutron false
+/generator/ibd/positron true
+/generator/pos/set ^target_GdLS(_port_(plus|minus))?$
+/generator/vtx/set 0.0 0.0 0.0

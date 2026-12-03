@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1500" viewBox="0 0 2400 1500" font-family="Noto Sans CJK KR">
+  <defs>
+    <marker id="redArrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#d52b1e"/>
+    </marker>
+    <marker id="grayArrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#586574"/>
+    </marker>
+    <marker id="blueArrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2171b5"/>
+    </marker>
+    <pattern id="metal" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#778592" stroke-width="3"/>
+    </pattern>
+    <style>
+      text { font-family: Noto Sans CJK KR; fill: #18232d; }
+      .title { font-size: 44px; font-weight: 800; }
+      .sub { font-size: 22px; font-weight: 600; fill: #44596c; }
+      .pt { font-size: 28px; font-weight: 800; fill: #17365d; }
+      .h { font-size: 22px; font-weight: 800; }
+      .body { font-size: 19px; }
+      .small { font-size: 16px; }
+      .tiny { font-size: 14px; }
+      .panel { fill: #fcfdff; stroke: #93a7ba; stroke-width: 2.5; rx: 14; }
+      .call { fill: #fff; stroke: #617587; stroke-width: 2.5; rx: 9; }
+      .lead { fill: none; stroke: #506170; stroke-width: 2.5; }
+      .ctr { stroke: #778899; stroke-width: 2; stroke-dasharray: 15 8 3 8; }
+      .rod { stroke: #b17d17; stroke-width: 12; }
+      .thread { stroke: #6d4c10; stroke-width: 3; stroke-dasharray: 5 4; }
+      .force { stroke: #d52b1e; stroke-width: 9; marker-end: url(#redArrow); }
+      .react { stroke: #555; stroke-width: 7; marker-end: url(#grayArrow); }
+      .dimension { stroke: #586574; stroke-width: 2.2; marker-start: url(#grayArrow); marker-end: url(#grayArrow); }
+    </style>
+  </defs>
+
+  <rect width="2400" height="1500" fill="#f2f5f8"/>
+  <text x="48" y="60" class="title">5-inch PMT optical-pad preload housing — system schematic</text>
+  <text x="50" y="94" class="sub">외부 3점 tie-rod가 반력을 받고, 뒤쪽의 동일한 스프링 3개가 PMT를 optical interface 방향으로 민다</text>
+  <rect x="1825" y="26" width="520" height="62" rx="10" fill="#fff3ca" stroke="#d39a00" stroke-width="2.5"/>
+  <text x="1848" y="52" class="h">CONCEPT / NOT TO SCALE</text>
+  <text x="1848" y="77" class="small">PMT 모델·pad 사양 확인 전 제작 치수/하중 확정 금지</text>
+
+  <!-- Main longitudinal section -->
+  <rect x="40" y="120" width="1530" height="1335" class="panel"/>
+  <text x="70" y="164" class="pt">A. 전개 종단 schematic — 3개 rod 중 2개 표시</text>
+  <line x1="85" y1="690" x2="1518" y2="690" class="ctr"/>
+
+  <!-- Front / acrylic -->
+  <rect x="86" y="495" width="244" height="390" rx="9" fill="#b6e1ef" stroke="#287f9e" stroke-width="5"/>
+  <path d="M105 530 H312 M105 585 H312 M105 640 H312 M105 695 H312 M105 750 H312 M105 805 H312 M105 860 H312" stroke="#7cc2d7" stroke-width="3" opacity="0.75"/>
+  <text x="208" y="675" class="h" text-anchor="middle">ACRYLIC</text>
+  <text x="208" y="704" class="body" text-anchor="middle">고정 기준면</text>
+
+  <!-- Front flange -->
+  <path d="M290 345 H360 V495 H330 V885 H360 V1035 H290 Z" fill="url(#metal)" stroke="#334454" stroke-width="5"/>
+  <rect x="260" y="475" width="70" height="25" fill="#334454" stroke="#1f2e3a" stroke-width="3"/>
+  <rect x="260" y="880" width="70" height="25" fill="#334454" stroke="#1f2e3a" stroke-width="3"/>
+  <circle cx="324" cy="405" r="20" fill="#b17d17" stroke="#5f430e" stroke-width="4"/>
+  <circle cx="324" cy="975" r="20" fill="#b17d17" stroke="#5f430e" stroke-width="4"/>
+
+  <!-- Pad -->
+  <rect x="330" y="500" width="25" height="380" rx="7" fill="#67c57b" stroke="#25743c" stroke-width="4"/>
+
+  <!-- PMT -->
+  <path d="M355 500 C405 500 456 530 500 575 C530 608 546 646 546 690 C546 734 530 772 500 805 C456 850 405 880 355 880 Z"
+        fill="#dbe8f4" stroke="#34495e" stroke-width="6"/>
+  <path d="M485 575 H984 Q1055 575 1055 646 V734 Q1055 805 984 805 H485 Q535 756 535 690 Q535 624 485 575 Z"
+        fill="#556a7d" stroke="#293b4b" stroke-width="6"/>
+  <rect x="935" y="590" width="125" height="200" rx="24" fill="#2f3f4c" stroke="#1b2832" stroke-width="5"/>
+  <rect x="1038" y="615" width="82" height="150" rx="14" fill="#202b35" stroke="#111920" stroke-width="4"/>
+  <path d="M387 540 Q430 690 387 840" fill="none" stroke="#91b1c8" stroke-width="11"/>
+  <text x="710" y="683" font-size="31" font-weight="800" fill="#fff" text-anchor="middle">5-inch PMT</text>
+  <text x="710" y="718" class="body" fill="#ecf3f8" text-anchor="middle">window → body → rigid rear support</text>
+
+  <!-- radial guides -->
+  <path d="M535 552 V575 H595 V552" fill="#f1b85d" stroke="#8a5b12" stroke-width="4"/>
+  <path d="M535 828 V805 H595 V828" fill="#f1b85d" stroke="#8a5b12" stroke-width="4"/>
+
+  <!-- Floating pusher cup + liner -->
+  <path d="M1015 545 H1113 Q1158 545 1172 590 V790 Q1158 835 1113 835 H1015 V800 H1093 V580 H1015 Z"
+        fill="#dac5ec" stroke="#704991" stroke-width="5"/>
+  <path d="M1008 580 H1031 V800 H1008" fill="none" stroke="#f598aa" stroke-width="14"/>
+  <circle cx="1168" cy="690" r="22" fill="#b193c8" stroke="#704991" stroke-width="4"/>
+
+  <!-- Rear sliding plate -->
+  <rect x="1178" y="390" width="48" height="600" rx="8" fill="url(#metal)" stroke="#32475b" stroke-width="5"/>
+  <rect x="1164" y="371" width="76" height="64" rx="8" fill="#d5dde4" stroke="#485866" stroke-width="4"/>
+  <rect x="1164" y="945" width="76" height="64" rx="8" fill="#d5dde4" stroke="#485866" stroke-width="4"/>
+
+  <!-- Rods -->
+  <line x1="324" y1="405" x2="1480" y2="405" class="rod"/>
+  <line x1="324" y1="975" x2="1480" y2="975" class="rod"/>
+  <line x1="1238" y1="395" x2="1488" y2="395" class="thread"/>
+  <line x1="1238" y1="415" x2="1488" y2="415" class="thread"/>
+  <line x1="1238" y1="965" x2="1488" y2="965" class="thread"/>
+  <line x1="1238" y1="985" x2="1488" y2="985" class="thread"/>
+
+  <!-- Travel stop collars -->
+  <rect x="1138" y="372" width="20" height="66" rx="3" fill="#d39b35" stroke="#68480e" stroke-width="3"/>
+  <rect x="1138" y="942" width="20" height="66" rx="3" fill="#d39b35" stroke="#68480e" stroke-width="3"/>
+
+  <!-- Springs and nuts -->
+  <polyline points="1252,405 1264,380 1282,430 1300,380 1318,430 1336,380 1354,430 1372,380 1390,405"
+            fill="none" stroke="#e47c12" stroke-width="8" stroke-linejoin="round"/>
+  <polyline points="1252,975 1264,950 1282,1000 1300,950 1318,1000 1336,950 1354,1000 1372,950 1390,975"
+            fill="none" stroke="#e47c12" stroke-width="8" stroke-linejoin="round"/>
+  <line x1="1250" y1="395" x2="1388" y2="395" stroke="#68747f" stroke-width="6"/>
+  <line x1="1250" y1="965" x2="1388" y2="965" stroke="#68747f" stroke-width="6"/>
+  <rect x="1390" y="375" width="17" height="60" fill="#d3d7db" stroke="#555" stroke-width="2"/>
+  <rect x="1390" y="945" width="17" height="60" fill="#d3d7db" stroke="#555" stroke-width="2"/>
+  <polygon points="1408,370 1450,370 1467,405 1450,440 1408,440" fill="#c28c2d" stroke="#5b400f" stroke-width="4"/>
+  <polygon points="1408,940 1450,940 1467,975 1450,1010 1408,1010" fill="#c28c2d" stroke="#5b400f" stroke-width="4"/>
+  <rect x="1467" y="374" width="24" height="62" rx="5" fill="#8d6724" stroke="#4c3610" stroke-width="3"/>
+  <rect x="1467" y="944" width="24" height="62" rx="5" fill="#8d6724" stroke="#4c3610" stroke-width="3"/>
+
+  <!-- Cable -->
+  <path d="M1092 690 H1250 Q1300 690 1300 740 V825 Q1300 860 1350 860 H1505" fill="none" stroke="#151d24" stroke-width="20"/>
+  <path d="M1092 690 H1250 Q1300 690 1300 740 V825 Q1300 860 1350 860 H1505" fill="none" stroke="#6c7882" stroke-width="5"/>
+
+  <!-- Flexible shroud -->
+  <path d="M375 325 C650 290 1180 300 1520 330 V1048 C1180 1080 650 1080 375 1048" fill="none" stroke="#7b3fa0" stroke-width="5" stroke-dasharray="14 9"/>
+
+  <!-- Force and reaction -->
+  <line x1="1390" y1="648" x2="1228" y2="648" class="force"/>
+  <polygon points="1216,648 1240,635 1240,661" fill="#d52b1e"/>
+  <line x1="1160" y1="648" x2="1045" y2="648" class="force"/>
+  <polygon points="1033,648 1057,635 1057,661" fill="#d52b1e"/>
+  <line x1="975" y1="648" x2="815" y2="648" class="force"/>
+  <polygon points="803,648 827,635 827,661" fill="#d52b1e"/>
+  <text x="1235" y="624" class="h" fill="#d52b1e">F_preload</text>
+  <line x1="175" y1="755" x2="338" y2="755" stroke="#555" stroke-width="7"/>
+  <polygon points="350,755 326,742 326,768" fill="#555"/>
+  <text x="120" y="793" class="body" fill="#555">R_front</text>
+  <line x1="120" y1="835" x2="320" y2="835" stroke="#2171b5" stroke-width="7" marker-end="url(#blueArrow)"/>
+  <polygon points="332,835 308,822 308,848" fill="#2171b5"/>
+  <text x="118" y="870" class="small" fill="#2171b5">광 전달 방향</text>
+
+  <!-- Clean callouts -->
+  <rect x="72" y="195" width="300" height="93" class="call"/>
+  <text x="90" y="229" class="h">① Front reaction flange</text>
+  <text x="90" y="258" class="body">Acrylic retaining shoulder 포함</text>
+  <path d="M285 288 L320 345" class="lead"/>
+
+  <rect x="390" y="195" width="285" height="93" class="call"/>
+  <text x="408" y="229" class="h">② Optical pad</text>
+  <text x="408" y="258" class="body">두께 t_pad · 압축 δ</text>
+  <path d="M420 288 L347 500" class="lead"/>
+
+  <rect x="705" y="195" width="365" height="93" class="call"/>
+  <text x="723" y="229" class="h">③ 3× tie rod @ 120°</text>
+  <text x="723" y="258" class="body">본 단면에는 2개만 표시</text>
+  <path d="M850 288 L850 405" class="lead"/>
+
+  <rect x="1095" y="195" width="420" height="105" class="call"/>
+  <text x="1113" y="229" class="h">⑧ Spring / stop / nut</text>
+  <text x="1113" y="258" class="body">동일 spring 3개 · 길이로 preload 관리</text>
+  <text x="1113" y="283" class="small">spring 내부 sleeve가 최대 압축량 제한</text>
+  <path d="M1320 300 L1320 380" class="lead"/>
+
+  <rect x="760" y="870" width="385" height="96" class="call"/>
+  <text x="778" y="904" class="h">⑤ Floating pusher cup</text>
+  <text x="778" y="933" class="body">TPU liner로 rigid collar를 넓게 지지</text>
+  <path d="M1030 870 L1070 820" class="lead"/>
+
+  <rect x="375" y="1110" width="390" height="103" class="call"/>
+  <text x="393" y="1144" class="h">④ Radial centering ring</text>
+  <text x="393" y="1173" class="body">PMT 중심만 잡고 축방향은 자유롭게</text>
+  <text x="393" y="1198" class="small">마찰이 크면 preload가 pad까지 전달되지 않음</text>
+  <path d="M590 1110 L565 828" class="lead"/>
+
+  <rect x="795" y="1110" width="365" height="103" class="call"/>
+  <text x="813" y="1144" class="h">⑥ Sliding rear plate</text>
+  <text x="813" y="1173" class="body">rod의 bushing 위를 축방향 이동</text>
+  <text x="813" y="1198" class="small">나사 회전 토크가 PMT로 전달되지 않음</text>
+  <path d="M1075 1110 L1200 990" class="lead"/>
+
+  <rect x="1190" y="1110" width="325" height="103" class="call"/>
+  <text x="1208" y="1144" class="h">⑦ Travel hard stop</text>
+  <text x="1208" y="1173" class="body">비상 한계: PMT 전진거리 s_max 제한</text>
+  <text x="1208" y="1198" class="small">정상 체결은 plate와 g_safe &gt; 0 유지</text>
+  <path d="M1225 1110 L1148 1008" class="lead"/>
+
+  <text x="1100" y="1037" class="small" fill="#b21f16">g_safe &gt; 0</text>
+  <path d="M1158 1020 H1178" stroke="#b21f16" stroke-width="3"/>
+
+  <text x="72" y="930" class="small" font-weight="700">Acrylic shoulder = 반력면</text>
+  <path d="M245 918 L290 885" class="lead"/>
+
+  <rect x="72" y="1260" width="1443" height="155" rx="12" fill="#f9fbfd" stroke="#73889a" stroke-width="2.5"/>
+  <text x="92" y="1298" class="h">단면에 표시되지 않은 부품</text>
+  <text x="92" y="1332" class="body">⑨ HV/signal cable clearance + 독립 strain relief</text>
+  <text x="92" y="1364" class="body">⑩ 탈착식 light-tight flexible shroud — 차광만 담당하며 구조 하중을 받지 않음</text>
+  <text x="92" y="1396" class="body">⑪ 모든 지속 하중은 front flange ↔ tie rod ↔ nut의 닫힌 경로가 담당</text>
+
+  <!-- Rear view panel -->
+  <rect x="1600" y="120" width="760" height="700" class="panel"/>
+  <text x="1630" y="164" class="pt">B. 뒤에서 본 3점 배치</text>
+  <text x="1630" y="196" class="body">Rear plate / PMT / rod bolt circle</text>
+
+  <g transform="translate(1980,480)">
+    <circle cx="0" cy="0" r="260" fill="#e7edf2" stroke="#34495e" stroke-width="6"/>
+    <circle cx="0" cy="0" r="225" fill="none" stroke="#7e8b98" stroke-width="4" stroke-dasharray="12 8"/>
+    <circle cx="0" cy="0" r="165" fill="#556a7d" stroke="#293b4b" stroke-width="6"/>
+    <circle cx="0" cy="0" r="121" fill="#dac5ec" stroke="#704991" stroke-width="5"/>
+    <circle cx="0" cy="0" r="75" fill="#f8fafc" stroke="#394956" stroke-width="4"/>
+    <circle cx="0" cy="-225" r="26" fill="#e47c12" stroke="#69470e" stroke-width="5"/>
+    <circle cx="194.9" cy="112.5" r="26" fill="#e47c12" stroke="#69470e" stroke-width="5"/>
+    <circle cx="-194.9" cy="112.5" r="26" fill="#e47c12" stroke="#69470e" stroke-width="5"/>
+    <circle cx="0" cy="-225" r="8" fill="#65450d"/>
+    <circle cx="194.9" cy="112.5" r="8" fill="#65450d"/>
+    <circle cx="-194.9" cy="112.5" r="8" fill="#65450d"/>
+    <text x="0" y="-268" class="h" text-anchor="middle">Rod 1</text>
+    <text x="252" y="124" class="h" text-anchor="middle">Rod 2</text>
+    <text x="-252" y="124" class="h" text-anchor="middle">Rod 3</text>
+    <text x="0" y="-6" class="body" text-anchor="middle">Cable</text>
+    <text x="0" y="20" class="body" text-anchor="middle">opening</text>
+    <path d="M0 -172 A172 172 0 0 1 149 86" fill="none" stroke="#d52b1e" stroke-width="4"/>
+    <text x="103" y="-65" class="h" fill="#d52b1e">120°</text>
+    <text x="0" y="152" class="body" fill="#fff" text-anchor="middle">PMT rear body</text>
+  </g>
+
+  <line x1="1755" y1="765" x2="2205" y2="765" class="dimension"/>
+  <text x="1980" y="798" class="h" text-anchor="middle">D_BC (rod bolt-circle diameter)</text>
+
+  <!-- Load path / safety panel -->
+  <rect x="1600" y="850" width="760" height="605" class="panel"/>
+  <text x="1630" y="894" class="pt">C. 하중 경로와 설계 조건</text>
+
+  <rect x="1630" y="925" width="700" height="150" rx="10" fill="#fff2ef" stroke="#d52b1e" stroke-width="3"/>
+  <text x="1653" y="962" class="h" fill="#b21f16">닫힌 축력 경로</text>
+  <text x="1653" y="998" class="body">Nut → Spring → Rear plate → Pusher cup</text>
+  <text x="1653" y="1030" class="body">→ PMT → Pad → Acrylic → Front flange</text>
+  <text x="1653" y="1062" class="body">→ Tie rod → Nut</text>
+
+  <text x="1635" y="1122" class="h">Rod 배치 조건</text>
+  <text x="1635" y="1158" class="body">D_BC/2 &gt; D_env,max/2 + c_rad + d_rod/2</text>
+  <text x="1635" y="1191" class="small">D_env,max = max(PMT, pusher, centering ring 외경)</text>
+  <text x="1635" y="1213" class="tiny">c_rad = 외곽 부품과 rod 사이 조립·절연 clearance</text>
+
+  <rect x="1630" y="1225" width="700" height="185" rx="10" fill="#fdeaea" stroke="#bd2727" stroke-width="3"/>
+  <text x="1653" y="1263" class="h" fill="#a41616">안전상 절대 금지</text>
+  <text x="1653" y="1299" class="body">• 유리 neck, bulb 국부, base pin, connector에 점하중</text>
+  <text x="1653" y="1333" class="body">• nut torque만으로 preload를 추정</text>
+  <text x="1653" y="1367" class="body">• 3D-print bayonet/나사산에 지속 하중을 맡김</text>
+  <text x="1653" y="1399" class="small">Pusher 접촉 위치와 PMT 허용 축하중은 제조사 확인 필수</text>
+</svg>

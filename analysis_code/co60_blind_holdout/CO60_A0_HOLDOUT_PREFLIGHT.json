@@ -1,0 +1,302 @@
+{
+  "completed_mc_validation": {
+    "all_manifest_declared_asset_hashes": {
+      "co:chain:0:versions.env": "ceb1af8209a799da9ee33703a44df47a4feaeda67273377516e28fb2d77d63ac",
+      "co:chain:1:env.sh": "017026a045cbe465d99ad42a2f6463590ab1daf5239809cc058ae3e0b0ea443a",
+      "co:chain:2:run.sh": "1be229ad5ed2b482150b0d734bf4db40dd4ce0337330e8f0ce0ff54b4cadccd8",
+      "co:chain:3:validate_output.C": "bcfb66378ff179b4a98ba988b27a38ab28aa29cc3bd23c83ff6a94531a6fa609",
+      "co:chain:4:write_manifest.py": "6dbd5de14016f45c70489bb237ee6bcb03754e37381303f4a8cf94d49f3822b2",
+      "co:compatibility_patch:0:ratpac-2.1.3-modern-stack.patch": "a40df67337356b1ff4ebb99be767e0a9bee49b533c93e847c298dd33892c90da",
+      "co:declared:0:initialize.mac": "d52caf4814b074c12ab54e6b7dcc4dfe2d75bfbaa6aaa029fb9c228af6effabe",
+      "co:declared:10:SHAPES.ratdb": "d0e20832869b6368667dda9905573a0378cb0657b74b3ea40ab04ad76141ea63",
+      "co:declared:11:design.json": "90f5e1e3cb7a4c7f8c5f90b3ec3562e814d1b0227f2903563c5b261673b4edf0",
+      "co:declared:12:GdLS_RENE_override.ratdb": "67eca2c613949937ee75f0ec3a48ef73edf22b1b483dee2421ac60d16e0469c7",
+      "co:declared:1:parameters.json": "79a69d6e7ac42983a0848ebc2a9accfa7d8cab4fda3c40001247dda4940fbaa8",
+      "co:declared:2:scan_surfaces.ratdb": "e10a3a87b10300ccc44f44db34710e9b522c19c046c670e713841ba2ef436f03",
+      "co:declared:3:ELEMENTS.ratdb": "dfb7b57e08f1de75ae5b81e9c87b3ed2329a8bb2f071818035e3e0e41cbd6244",
+      "co:declared:4:MATERIALS.ratdb": "027509003801d9377746c70353d0151323550dac08a0c58891b2ee6f18914faa",
+      "co:declared:5:MD.geo": "5143ddf855af150120fbbc12d6ea0b14108b1ba16eb90dc6e49c4d4a4768f3dc",
+      "co:declared:6:OPTICS.ratdb": "a9a488330f07532f18bf3f1506b3e755cb03e68610e7b77aef758a125c456f39",
+      "co:declared:7:PMT.ratdb": "799953b39d65c37eb15e173fb10a9710bb32454861a94f352255b1d4e38f5984",
+      "co:declared:8:PMTINFO.ratdb": "a865280ac4db162e9197d37463d8565f1d6aa74748c0001833fd6fd0f74c6e9f",
+      "co:declared:9:PROVENANCE.md": "a0c22e02463ab0342365290e830647f1dcb6e1dd6b85427355462c695e732ff8",
+      "co:macro_snapshot:0:input.mac": "4d8be3abc24790ce2ae8a0a1c08f036d6c4e67a1cdb86df7d16f949ba32c6e7c",
+      "co:user_macro:0:Co60.mac": "4d8be3abc24790ce2ae8a0a1c08f036d6c4e67a1cdb86df7d16f949ba32c6e7c",
+      "cs_seed1:chain:0:versions.env": "ceb1af8209a799da9ee33703a44df47a4feaeda67273377516e28fb2d77d63ac",
+      "cs_seed1:chain:1:env.sh": "017026a045cbe465d99ad42a2f6463590ab1daf5239809cc058ae3e0b0ea443a",
+      "cs_seed1:chain:2:run.sh": "1be229ad5ed2b482150b0d734bf4db40dd4ce0337330e8f0ce0ff54b4cadccd8",
+      "cs_seed1:chain:3:validate_output.C": "bcfb66378ff179b4a98ba988b27a38ab28aa29cc3bd23c83ff6a94531a6fa609",
+      "cs_seed1:chain:4:write_manifest.py": "6dbd5de14016f45c70489bb237ee6bcb03754e37381303f4a8cf94d49f3822b2",
+      "cs_seed1:compatibility_patch:0:ratpac-2.1.3-modern-stack.patch": "a40df67337356b1ff4ebb99be767e0a9bee49b533c93e847c298dd33892c90da",
+      "cs_seed1:declared:0:initialize.mac": "7c2c545c85aaaf5df019deb05c4c9630b4be1f7bc05df8518e064cdf89dd4a5a",
+      "cs_seed1:declared:10:SHAPES.ratdb": "d0e20832869b6368667dda9905573a0378cb0657b74b3ea40ab04ad76141ea63",
+      "cs_seed1:declared:11:design.json": "391fb4a2cc08272f2cd46b068bbcde99bfba2aeb6e17aa27cb18d908bb3bfe2a",
+      "cs_seed1:declared:12:GdLS_RENE_override.ratdb": "67eca2c613949937ee75f0ec3a48ef73edf22b1b483dee2421ac60d16e0469c7",
+      "cs_seed1:declared:1:parameters.json": "ad103ab0964181d0e4de486c2830c8bc639d520e5c2ca505b313912038c8826a",
+      "cs_seed1:declared:2:scan_surfaces.ratdb": "e10a3a87b10300ccc44f44db34710e9b522c19c046c670e713841ba2ef436f03",
+      "cs_seed1:declared:3:ELEMENTS.ratdb": "dfb7b57e08f1de75ae5b81e9c87b3ed2329a8bb2f071818035e3e0e41cbd6244",
+      "cs_seed1:declared:4:MATERIALS.ratdb": "027509003801d9377746c70353d0151323550dac08a0c58891b2ee6f18914faa",
+      "cs_seed1:declared:5:MD.geo": "5143ddf855af150120fbbc12d6ea0b14108b1ba16eb90dc6e49c4d4a4768f3dc",
+      "cs_seed1:declared:6:OPTICS.ratdb": "a9a488330f07532f18bf3f1506b3e755cb03e68610e7b77aef758a125c456f39",
+      "cs_seed1:declared:7:PMT.ratdb": "799953b39d65c37eb15e173fb10a9710bb32454861a94f352255b1d4e38f5984",
+      "cs_seed1:declared:8:PMTINFO.ratdb": "a865280ac4db162e9197d37463d8565f1d6aa74748c0001833fd6fd0f74c6e9f",
+      "cs_seed1:declared:9:PROVENANCE.md": "a0c22e02463ab0342365290e830647f1dcb6e1dd6b85427355462c695e732ff8",
+      "cs_seed1:macro_snapshot:0:input.mac": "cc80fde45873d26196014fac9ea40fc3b303792950b7501344cea9718a098b78",
+      "cs_seed1:user_macro:0:Cs137.mac": "cc80fde45873d26196014fac9ea40fc3b303792950b7501344cea9718a098b78",
+      "cs_seed2:chain:0:versions.env": "ceb1af8209a799da9ee33703a44df47a4feaeda67273377516e28fb2d77d63ac",
+      "cs_seed2:chain:1:env.sh": "017026a045cbe465d99ad42a2f6463590ab1daf5239809cc058ae3e0b0ea443a",
+      "cs_seed2:chain:2:run.sh": "1be229ad5ed2b482150b0d734bf4db40dd4ce0337330e8f0ce0ff54b4cadccd8",
+      "cs_seed2:chain:3:validate_output.C": "bcfb66378ff179b4a98ba988b27a38ab28aa29cc3bd23c83ff6a94531a6fa609",
+      "cs_seed2:chain:4:write_manifest.py": "6dbd5de14016f45c70489bb237ee6bcb03754e37381303f4a8cf94d49f3822b2",
+      "cs_seed2:compatibility_patch:0:ratpac-2.1.3-modern-stack.patch": "a40df67337356b1ff4ebb99be767e0a9bee49b533c93e847c298dd33892c90da",
+      "cs_seed2:declared:0:initialize.mac": "8608e63b31d234d7ba0a451c315542dab1b1892d2778d4319705646680813ad4",
+      "cs_seed2:declared:10:SHAPES.ratdb": "d0e20832869b6368667dda9905573a0378cb0657b74b3ea40ab04ad76141ea63",
+      "cs_seed2:declared:11:design.json": "0acaa9d5ea93ef7cf1ad5a334b20ccc97c1d70a6ea3b68e7c901b380ef810100",
+      "cs_seed2:declared:12:GdLS_RENE_override.ratdb": "67eca2c613949937ee75f0ec3a48ef73edf22b1b483dee2421ac60d16e0469c7",
+      "cs_seed2:declared:1:parameters.json": "b907e71d7db6f9cf281153291ec15d65b4c3064767b389afae1f0dae81c7c79c",
+      "cs_seed2:declared:2:scan_surfaces.ratdb": "e10a3a87b10300ccc44f44db34710e9b522c19c046c670e713841ba2ef436f03",
+      "cs_seed2:declared:3:ELEMENTS.ratdb": "dfb7b57e08f1de75ae5b81e9c87b3ed2329a8bb2f071818035e3e0e41cbd6244",
+      "cs_seed2:declared:4:MATERIALS.ratdb": "027509003801d9377746c70353d0151323550dac08a0c58891b2ee6f18914faa",
+      "cs_seed2:declared:5:MD.geo": "5143ddf855af150120fbbc12d6ea0b14108b1ba16eb90dc6e49c4d4a4768f3dc",
+      "cs_seed2:declared:6:OPTICS.ratdb": "a9a488330f07532f18bf3f1506b3e755cb03e68610e7b77aef758a125c456f39",
+      "cs_seed2:declared:7:PMT.ratdb": "799953b39d65c37eb15e173fb10a9710bb32454861a94f352255b1d4e38f5984",
+      "cs_seed2:declared:8:PMTINFO.ratdb": "a865280ac4db162e9197d37463d8565f1d6aa74748c0001833fd6fd0f74c6e9f",
+      "cs_seed2:declared:9:PROVENANCE.md": "a0c22e02463ab0342365290e830647f1dcb6e1dd6b85427355462c695e732ff8",
+      "cs_seed2:macro_snapshot:0:input.mac": "dd072b3a8525dc6567f79632096c8cd7e8fbd69e13b775e36705673e2d5e8e05",
+      "cs_seed2:user_macro:0:Cs137.mac": "dd072b3a8525dc6567f79632096c8cd7e8fbd69e13b775e36705673e2d5e8e05"
+    },
+    "co_and_seed2": {
+      "entries": 300000,
+      "expected_optical_point": {
+        "R_eff_flat_wet_dry": 0.56,
+        "full_record_override_required": true,
+        "gdls_attenuation_scale": 2.0,
+        "gdls_force_full_record_override": false,
+        "pmt_efficiency_corr_geometric_mean": 1.0,
+        "pmt_efficiency_corr_id0_id1": [
+          1.1545479515879176,
+          0.8661398590025138
+        ]
+      },
+      "final_center_cs_reference": {
+        "manifest_path": "/home/sgwon/MD/results/simulation/data_mc_optical_scan/20260820_cs137_template_r_eff_gm1_attenuation_2_seed2_closure_100000evt/ptfe_common_flat_reflectivity_0p56__source_x_mm_0/Cs137.manifest.json",
+        "manifest_sha256": "b8805657d6c21db3272a62857a65e7bc78205bbfcf046d3e7e747e63b3f50e98",
+        "parameters_path": "/home/sgwon/MD/simulation/studies/data_mc_optical_scan/runs/cs137_template_r_eff_gm1_attenuation_2_seed2_closure/ptfe_common_flat_reflectivity_0p56__source_x_mm_0/parameters.json",
+        "ratdb_asset_hashes": {
+          "generated_full_record/GdLS_RENE_override.ratdb": "67eca2c613949937ee75f0ec3a48ef73edf22b1b483dee2421ac60d16e0469c7",
+          "simulation/ratdb/MD/ELEMENTS.ratdb": "dfb7b57e08f1de75ae5b81e9c87b3ed2329a8bb2f071818035e3e0e41cbd6244",
+          "simulation/ratdb/MD/MATERIALS.ratdb": "027509003801d9377746c70353d0151323550dac08a0c58891b2ee6f18914faa",
+          "simulation/ratdb/MD/OPTICS.ratdb": "a9a488330f07532f18bf3f1506b3e755cb03e68610e7b77aef758a125c456f39",
+          "simulation/ratdb/MD/PMT.ratdb": "799953b39d65c37eb15e173fb10a9710bb32454861a94f352255b1d4e38f5984",
+          "simulation/ratdb/MD/PMTINFO.ratdb": "a865280ac4db162e9197d37463d8565f1d6aa74748c0001833fd6fd0f74c6e9f",
+          "simulation/ratdb/MD/SHAPES.ratdb": "d0e20832869b6368667dda9905573a0378cb0657b74b3ea40ab04ad76141ea63",
+          "simulation/studies/data_mc_optical_scan/scan_surfaces.ratdb": "e10a3a87b10300ccc44f44db34710e9b522c19c046c670e713841ba2ef436f03"
+        },
+        "root_path": "/home/sgwon/MD/results/simulation/data_mc_optical_scan/20260820_cs137_template_r_eff_gm1_attenuation_2_seed2_closure_100000evt/ptfe_common_flat_reflectivity_0p56__source_x_mm_0/Cs137.root",
+        "root_sha256": "2ac68d27df9915a0c8fa7ce4bc2246873c15501597f1ba45a0778485a10de285",
+        "worker_seed_count": 24,
+        "worker_seed_min_max": [
+          1180400001,
+          1180400024
+        ],
+        "worker_seeds_disjoint_from_co": true
+      },
+      "manifest_path": "/home/sgwon/MD/results/simulation/data_mc_optical_scan/20260820_co60_holdout_conditional_l2_r056_gm1_300000evt/co60_holdout_conditional_l2_r056_gm1/Co60.manifest.json",
+      "manifest_sha256": "2ce86c992da254a7618b9032ebcbf9a1d6068eec80927cbdf1dcca5430cc2e92",
+      "parameters": {
+        "gdls_abs_length_mm": null,
+        "gdls_attenuation_scale": 2.0,
+        "gdls_force_full_record_override": false,
+        "light_yield_ph_per_mev": 8000.0,
+        "pmt0_efficiency_corr": 1.1545479515879176,
+        "pmt1_efficiency_corr": 0.8661398590025138,
+        "pmt_pde_scale": 1.0,
+        "ptfe_dry_coverage": 1.0,
+        "ptfe_dry_flat_reflectivity": 0.56,
+        "ptfe_dry_scale": 1.0,
+        "ptfe_wet_coverage": 1.0,
+        "ptfe_wet_flat_reflectivity": 0.56,
+        "ptfe_wet_scale": 1.0,
+        "rtv_abs_length_mm": null,
+        "source_x_mm": 0.0
+      },
+      "parameters_path": "/home/sgwon/MD/simulation/studies/data_mc_optical_scan/runs/co60_holdout_conditional_l2_r056_gm1_schema2/co60_holdout_conditional_l2_r056_gm1/parameters.json",
+      "parameters_sha256": "79a69d6e7ac42983a0848ebc2a9accfa7d8cab4fda3c40001247dda4940fbaa8",
+      "root_sha256": "0a5a1dc09ff886e9ede192f12e505334819eb5310899356427365aa4bc5a899d",
+      "validation_path": "/home/sgwon/MD/results/simulation/data_mc_optical_scan/20260820_co60_holdout_conditional_l2_r056_gm1_300000evt/co60_holdout_conditional_l2_r056_gm1/Co60.validation.json",
+      "validation_sha256": "010f120f591e374dcd49573b2a133e6db255f61df2ee999ac99b2e997137f393",
+      "worker_count": 24,
+      "worker_seed_min_max": [
+        1190000001,
+        1190000024
+      ]
+    },
+    "independent_seed1_reference": {
+      "manifest_path": "/home/sgwon/MD/results/simulation/data_mc_optical_scan/20260820_cs137_template_r_eff_gm1_attenuation_2_coarse_100000evt/ptfe_common_flat_reflectivity_0p56__source_x_mm_0/Cs137.manifest.json",
+      "manifest_sha256": "7172b827f8d8f8566d4a2bede59600b6b8fc95e405cba56e8c490f73325bb4dc",
+      "parameters_path": "/home/sgwon/MD/simulation/studies/data_mc_optical_scan/runs/cs137_template_r_eff_gm1_attenuation_2_coarse/ptfe_common_flat_reflectivity_0p56__source_x_mm_0/parameters.json",
+      "ratdb_asset_hashes": {
+        "generated_full_record/GdLS_RENE_override.ratdb": "67eca2c613949937ee75f0ec3a48ef73edf22b1b483dee2421ac60d16e0469c7",
+        "simulation/ratdb/MD/ELEMENTS.ratdb": "dfb7b57e08f1de75ae5b81e9c87b3ed2329a8bb2f071818035e3e0e41cbd6244",
+        "simulation/ratdb/MD/MATERIALS.ratdb": "027509003801d9377746c70353d0151323550dac08a0c58891b2ee6f18914faa",
+        "simulation/ratdb/MD/OPTICS.ratdb": "a9a488330f07532f18bf3f1506b3e755cb03e68610e7b77aef758a125c456f39",
+        "simulation/ratdb/MD/PMT.ratdb": "799953b39d65c37eb15e173fb10a9710bb32454861a94f352255b1d4e38f5984",
+        "simulation/ratdb/MD/PMTINFO.ratdb": "a865280ac4db162e9197d37463d8565f1d6aa74748c0001833fd6fd0f74c6e9f",
+        "simulation/ratdb/MD/SHAPES.ratdb": "d0e20832869b6368667dda9905573a0378cb0657b74b3ea40ab04ad76141ea63",
+        "simulation/studies/data_mc_optical_scan/scan_surfaces.ratdb": "e10a3a87b10300ccc44f44db34710e9b522c19c046c670e713841ba2ef436f03"
+      },
+      "root_path": "/home/sgwon/MD/results/simulation/data_mc_optical_scan/20260820_cs137_template_r_eff_gm1_attenuation_2_coarse_100000evt/ptfe_common_flat_reflectivity_0p56__source_x_mm_0/Cs137.root",
+      "root_sha256": "07afd83ff79625117a19465d05a825cbdf1860ee61530851656a52656e4be2eb",
+      "worker_seed_count": 24,
+      "worker_seed_min_max": [
+        1136400001,
+        1136400024
+      ],
+      "worker_seeds_disjoint_from_co": true
+    }
+  },
+  "data_blindness": {
+    "background_path_recorded_only": "/home/sgwon/MD/data/final_module/optical_gel/background_1hr_prod.root",
+    "co_data_path_recorded_only": "/home/sgwon/MD/data/final_module/optical_gel/Co60_1hr_prod.root",
+    "real_data_hashes": null,
+    "real_data_or_background_statted_hashed_or_opened": false
+  },
+  "frozen_static_hashes": {
+    "cs1_manifest": "7172b827f8d8f8566d4a2bede59600b6b8fc95e405cba56e8c490f73325bb4dc",
+    "cs1_root": "07afd83ff79625117a19465d05a825cbdf1860ee61530851656a52656e4be2eb",
+    "cs2_manifest": "b8805657d6c21db3272a62857a65e7bc78205bbfcf046d3e7e747e63b3f50e98",
+    "cs2_root": "2ac68d27df9915a0c8fa7ce4bc2246873c15501597f1ba45a0778485a10de285",
+    "fitter": "543cb2fe13de61646ae88e3055698a02eefd5235f315763f4f9c7a1e3501dddb",
+    "mc_manifest": "2ce86c992da254a7618b9032ebcbf9a1d6068eec80927cbdf1dcca5430cc2e92",
+    "mc_preparation": "e26de39c11e6ab52a0a8dc81d076c445f48b85594162aaa30e5a738e96a0083e",
+    "mc_root": "0a5a1dc09ff886e9ede192f12e505334819eb5310899356427365aa4bc5a899d",
+    "mc_run_manifest": "3fde0b352f31e8332c6edb7a29caa34f7cf2ecb15d6ba43a5ba3f7981fd741e2",
+    "mc_validation": "010f120f591e374dcd49573b2a133e6db255f61df2ee999ac99b2e997137f393",
+    "runner": "e284a05d1a5638fd890e486b46c78708489293811eaf2ffe51f135dd16bae1b5"
+  },
+  "one_shot_wrapper_sha256": "5e8024b4608ac8c975cba4ac3be9f27ca1aa3cdcddac8f5a848c6a74b2a43e9e",
+  "output_absent": true,
+  "output_directory": "/home/sgwon/MD/analysis_code/co60_blind_holdout/results/20260820_conditional_l2_r056_gm1_a0_one_shot",
+  "production_contract": {
+    "R_eff_fixed": 0.56,
+    "a_extra_fixed_physical_boundary": 0.0,
+    "background_alpha_scale": 1.0,
+    "bin_width_npe": 1.0,
+    "binwise_off_means_profiled_by_exact_on_off_W_stat": true,
+    "bootstrap_replicates": 300,
+    "bootstrap_seed": 2026082101,
+    "diagnostic_gain_profile_never_applied": true,
+    "diagnostic_two_shoulder_gains_never_applied": true,
+    "fit_window_npe": [
+      65.0,
+      150.0
+    ],
+    "gain_fixed_primary": 1.0,
+    "gdls_attenuation_scale_fixed": 2.0,
+    "legacy_a_0p11_forbidden_in_primary": true,
+    "npe_per_charge": 0.003047797883,
+    "only_profiled_source_parameter": "normalization",
+    "parametric_gof_seed": 2026082102,
+    "parametric_gof_toys": 500,
+    "pmt_efficiency_corr_id0_id1_fixed": [
+      1.1545479515879176,
+      0.8661398590025138
+    ],
+    "variant_policy": "only primary_alpha1_window65_150 is primary; alpha/window variants are separate diagnostic outputs and are never selected or applied",
+    "variants": [
+      {
+        "background_alpha_scale": 1.0,
+        "bootstrap_replicates": 300,
+        "fit_window_npe": [
+          65.0,
+          150.0
+        ],
+        "gof_toys": 500,
+        "id": "primary_alpha1_window65_150",
+        "role": "primary",
+        "window_preset": "primary"
+      },
+      {
+        "background_alpha_scale": 0.988,
+        "bootstrap_replicates": 0,
+        "fit_window_npe": [
+          65.0,
+          150.0
+        ],
+        "gof_toys": 0,
+        "id": "diagnostic_alpha0p988_window65_150",
+        "role": "predeclared_alpha_sensitivity_never_selected_or_applied",
+        "window_preset": "primary"
+      },
+      {
+        "background_alpha_scale": 0.976144,
+        "bootstrap_replicates": 0,
+        "fit_window_npe": [
+          65.0,
+          150.0
+        ],
+        "gof_toys": 0,
+        "id": "diagnostic_alpha0p976144_window65_150",
+        "role": "predeclared_alpha_sensitivity_never_selected_or_applied",
+        "window_preset": "primary"
+      },
+      {
+        "background_alpha_scale": 0.999856,
+        "bootstrap_replicates": 0,
+        "fit_window_npe": [
+          65.0,
+          150.0
+        ],
+        "gof_toys": 0,
+        "id": "diagnostic_alpha0p999856_window65_150",
+        "role": "predeclared_alpha_sensitivity_never_selected_or_applied",
+        "window_preset": "primary"
+      },
+      {
+        "background_alpha_scale": 1.0,
+        "bootstrap_replicates": 0,
+        "fit_window_npe": [
+          60.0,
+          145.0
+        ],
+        "gof_toys": 0,
+        "id": "diagnostic_alpha1_window60_145",
+        "role": "predeclared_window_sensitivity_never_selected_or_applied",
+        "window_preset": "low"
+      },
+      {
+        "background_alpha_scale": 1.0,
+        "bootstrap_replicates": 0,
+        "fit_window_npe": [
+          70.0,
+          155.0
+        ],
+        "gof_toys": 0,
+        "id": "diagnostic_alpha1_window70_155",
+        "role": "predeclared_window_sensitivity_never_selected_or_applied",
+        "window_preset": "high"
+      },
+      {
+        "background_alpha_scale": 1.0,
+        "bootstrap_replicates": 0,
+        "fit_window_npe": [
+          45.0,
+          170.0
+        ],
+        "gof_toys": 0,
+        "id": "diagnostic_alpha1_window45_170",
+        "role": "predeclared_window_sensitivity_never_selected_or_applied",
+        "window_preset": "broad"
+      }
+    ],
+    "xmax_npe": 300.0
+  },
+  "schema_version": 1,
+  "seed3_completion_gate": {
+    "adjudication_preflight_sha256": "d3114045f20bc3ae14d97dc3025b00b15ebfc2bc40e3f02e4835b852d67a8ceb",
+    "adjudication_result_hash_not_known_before_seed3": true,
+    "adjudication_wrapper_sha256": "9bbbd473ba55b8fa03428ddd5a8adc89386d4da0d8f53fcb47316792809df132",
+    "required_before_run": true
+  },
+  "status": "frozen_waiting_for_seed3_adjudication_before_unblinding"
+}

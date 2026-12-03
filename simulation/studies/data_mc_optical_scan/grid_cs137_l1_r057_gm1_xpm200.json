@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "description": "Frozen Cs-137 direct-node extension for the fixed L1/R_eff=0.57/GM1 spatial validation. The +200 mm node is the one-shot primary extension; the -200 mm node is diagnostic-only. No point scans or refits R_eff. Exact-2-L geometry and every GdLS_RENE property remain at the project nominal values.",
+  "include_baseline": false,
+  "base": {
+    "ptfe_wet_scale": 1.0,
+    "ptfe_dry_scale": 1.0,
+    "ptfe_wet_flat_reflectivity": 0.57,
+    "ptfe_dry_flat_reflectivity": 0.57,
+    "ptfe_wet_coverage": 1.0,
+    "ptfe_dry_coverage": 1.0,
+    "gdls_attenuation_scale": 1.0,
+    "gdls_abs_length_mm": null,
+    "gdls_force_full_record_override": false,
+    "light_yield_ph_per_mev": 8000.0,
+    "pmt_pde_scale": 1.0,
+    "pmt0_efficiency_corr": 1.1545479515879176,
+    "pmt1_efficiency_corr": 0.8661398590025138,
+    "rtv_abs_length_mm": null,
+    "source_x_mm": 0.0
+  },
+  "sweeps": [],
+  "explicit_points": [
+    {
+      "id": "source_x_p200_primary",
+      "parameters": {
+        "source_x_mm": 200.0
+      }
+    },
+    {
+      "id": "source_x_m200_diagnostic",
+      "parameters": {
+        "source_x_mm": -200.0
+      }
+    }
+  ]
+}

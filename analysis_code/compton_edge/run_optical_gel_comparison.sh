@@ -4,7 +4,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 DATA_ROOT="${1:-/home/sgwon/MD/data/optical_test}"
 RUN_TAG="$(date +%Y%m%d_%H%M%S)"
-OUT_DIR="${2:-$SCRIPT_DIR/results/optical_gel_comparison_repro_$RUN_TAG}"
+OUT_DIR="${2:-$SCRIPT_DIR/../../results/compton_edge/optical_gel_comparison_repro_$RUN_TAG}"
 
 WITHOUT_DIR="$DATA_ROOT/without_optical"
 WITH_DIR="$DATA_ROOT/with_optical_gel"

@@ -1,0 +1,118 @@
+{
+  "commands": {
+    "contract_run": [
+      "/usr/bin/python3",
+      "/home/sgwon/MD/simulation/studies/mono_e_resolution/run_energy_resolution_contract.py",
+      "run"
+    ],
+    "sensitivity_backend": "same frozen C++ analyzer invoked separately on both exactcs run manifests with fixed a=0.11 and no fitted-a draw file",
+    "underlying_primary": [
+      "/usr/bin/python3",
+      "/home/sgwon/MD/simulation/studies/mono_e_resolution/mono_e_study.py",
+      "analyze",
+      "--design",
+      "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/conditional_l2_r056_gm1_exactcs_schema3/design.json",
+      "--output-dir",
+      "/home/sgwon/MD/results/simulation/mono_e_resolution/20260820_conditional_l2_r056_gm1_exactcs_100000evt_seed1",
+      "--fitted-a",
+      "0",
+      "--fitted-a-draws",
+      "/home/sgwon/MD/analysis_code/data_mc_template_fit/results/20260820_cs137_l2_pooled200k_common_w0_alpha0988_fixed_r056_bootstrap500_b26/bootstrap_r_extra_fixed_R_eff.txt",
+      "--bootstrap-replicates",
+      "500",
+      "--bootstrap-seed",
+      "26082002",
+      "--replicate-output-dir",
+      "/home/sgwon/MD/results/simulation/mono_e_resolution/20260820_conditional_l2_r056_gm1_exactcs_100000evt_seed2"
+    ]
+  },
+  "conditional_optical_point": {
+    "R_eff": 0.56,
+    "gdls_attenuation_scale": 2.0,
+    "pmt_efficiency_corr_id0_id1": [
+      1.1545479515879176,
+      0.8661398590025138
+    ]
+  },
+  "event_bootstrap": {
+    "replicates": 500,
+    "seed_primary": 26082002,
+    "seed_replicate": 26082003
+  },
+  "frozen_inputs": {
+    "analyzer": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/analyze_mono_e_response.cpp",
+      "sha256": "4574df41a85b4114ccc67fc69a4b4c3fb49a75beafc124c5bf3f8a372f342474"
+    },
+    "boundary_interpretation": {
+      "path": "/home/sgwon/MD/analysis_code/data_mc_template_fit/results/20260820_cs137_l2_pooled200k_common_w0_alpha0988_fixed_r056_bootstrap500_b26/FIXED_R_BOUNDARY_BOOTSTRAP_INTERPRETATION.json",
+      "sha256": "e8e1e9828287c370c67af490dbd95377de3b6a3d05ac5b6d6a83416cfc4de980"
+    },
+    "design": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/conditional_l2_r056_gm1_exactcs_schema3/design.json",
+      "sha256": "fd5444d3415351826d3d5207f4c92d8fa5401757771187c30acd9217287955a4"
+    },
+    "driver": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/mono_e_study.py",
+      "sha256": "cda4fcd9ac6bf2385ef4d464c8e59e0c3d2581c3f7ab8dd3c4529c66337fb3b7"
+    },
+    "raw_draws": {
+      "path": "/home/sgwon/MD/analysis_code/data_mc_template_fit/results/20260820_cs137_l2_pooled200k_common_w0_alpha0988_fixed_r056_bootstrap500_b26/bootstrap_r_extra_fixed_R_eff.txt",
+      "sha256": "aaee5cd1d04b4420873906c623fbf84c7c0b25ecb1fb7adac55df6a9acac8a57"
+    }
+  },
+  "primary": {
+    "interpretation": "physical a=0 boundary representative plus unmodified raw-draw MC-and-a propagation envelope",
+    "nominal_a": 0.0,
+    "raw_draw_count": 500,
+    "raw_fixed_R_draws": "/home/sgwon/MD/analysis_code/data_mc_template_fit/results/20260820_cs137_l2_pooled200k_common_w0_alpha0988_fixed_r056_bootstrap500_b26/bootstrap_r_extra_fixed_R_eff.txt"
+  },
+  "production_gate": {
+    "both_complete_now": true,
+    "production_targets_absent_now": true,
+    "requires_all_four_production_targets_absent": true,
+    "requires_both_manifests_9_of_9_complete": true,
+    "requires_independent_seed_closure": true,
+    "requires_primary_and_replicate_quality_gates": true,
+    "requires_runtime_inputs_byte_identical_before_and_after": true
+  },
+  "real_detector_data_opened": false,
+  "root_event_files_opened_by_preflight": false,
+  "runs": {
+    "primary": {
+      "manifest_sha256_at_preflight": "833d50f7bb0294c47dd5674a4059bc73d90e7a399c2aa935a8108497adcafa1b",
+      "path": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260820_conditional_l2_r056_gm1_exactcs_100000evt_seed1",
+      "status_counts": {
+        "complete": 9
+      },
+      "worker_seed_count": 216
+    },
+    "replicate": {
+      "manifest_sha256_at_preflight": "6c6404c54b3636be9c604a2cb03d94f1cc01b3795c65ee628de352b8213e836b",
+      "path": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260820_conditional_l2_r056_gm1_exactcs_100000evt_seed2",
+      "status_counts": {
+        "complete": 9
+      },
+      "worker_seed_count": 216
+    },
+    "worker_seed_sets_disjoint": true
+  },
+  "schema_version": 1,
+  "sensitivity": {
+    "fixed_a": 0.11,
+    "interpretation": "fixed-a legacy-point sensitivity evaluated on both independent mono-e runs with seed closure; never a final fit and never allowed to overwrite the primary summary",
+    "output_directory": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260820_conditional_l2_r056_gm1_exactcs_a011_sensitivity",
+    "status": "diagnostic_not_primary"
+  },
+  "status": "ready_for_production_analysis",
+  "supersedes_preflight_sha256": [
+    "5e9ff96ae46d252bd06d1a0f3b6026832deb3bf5e75244f8f791c5a4c1a9627d",
+    "40a8d02a84630835b670088f686266230f0c843637884dc9cdeea4ff67073cfe",
+    "34bba234771ad4b39512d5a1c50fba6ee278c363d4c401319bf0bb8a6ed7afb5",
+    "963e44c234a4e9afb5a7b41c3cbdf11d73fd6644959c7f81ca69efa878720908"
+  ],
+  "wrapper": {
+    "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/run_energy_resolution_contract.py",
+    "sha256": "3c49885ce43161d234eef0dfdd3f5a57d52583bd09396eba03627e3a8a41b75a"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "candidate_pair": "pair:v1:4a0f9d455f7bc5921d3fb3768bbff93624d5b088d08ebd0091dda8c3c9fd95e8",
+  "entries": [
+    126430,
+    126431
+  ],
+  "shape": [
+    2,
+    4,
+    1030
+  ],
+  "all_samples_exact": true,
+  "cli_output_sha256": "32f43950105709fc51ac08d9f7827e3f9b9f6a8d47f82b41732e0cb4fa5c2d15",
+  "sample_sha256": "40835cf458a81545c495b85716e52a3a867b15535a407ace67dde2bef2b52d5c"
+}

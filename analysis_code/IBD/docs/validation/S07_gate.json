@@ -1,0 +1,68 @@
+{
+  "status": "pass",
+  "gate": "S07 exploratory GUI/CLI validation complete; S08 may start",
+  "S08_started": false,
+  "important_unresolved_implementation_failures": 0,
+  "checks": {
+    "S07_day4_inventory.json": {
+      "status": "pass",
+      "sha256": "ca1c183bde30fadd2d6147e9f045ce142aa0891f15055016050fbdbd91aaab45"
+    },
+    "S07_day4_legacy.json": {
+      "status": "pass",
+      "sha256": "ad6faf7538543719e968a2c6ed49493291a212ab491d7a6fd28f1d549b3191a1"
+    },
+    "S07_day4_comparison_verified.json": {
+      "status": "pass",
+      "sha256": "007d28f4c9eaaf863ac8e62fc8feeddc4651ed0d9bb098e4fe2b504e13656a11"
+    },
+    "S07_background_oracle.json": {
+      "status": "pass",
+      "sha256": "ec25786b19a5896101e8b99683b012a354e8c696252b2509d827a54646aba2b5"
+    },
+    "S07_bootstrap_oracle.json": {
+      "status": "pass",
+      "sha256": "7a9a77634ee1522e6d7727ccd282dfbc83aba2caacbf1308d2802899e3f8d602"
+    },
+    "S07_preservation.json": {
+      "status": "pass",
+      "sha256": "f7081c3e6540c201bf044f8b45fcc80d586bfde22c456bb3e4137a6962d8dc2e"
+    },
+    "S07_desktop_waveform.json": {
+      "status": "pass",
+      "sha256": "3a7d282ae37337ce6dec897c7eb5e15e0919b7a738bd0142bb1a55941f77cba4"
+    },
+    "S07_cli_waveform_comparison.json": {
+      "status": "pass",
+      "sha256": "530a91f7a31fa5cdabea650aa1f7745659ee705bc16685928aea510ec13e4145"
+    },
+    "S07_static_checks.json": {
+      "status": "pass",
+      "sha256": "b6b0a76d56042a02e6a8b440df5de048a025de66eb35cd8de1ce2d058e8d9eeb"
+    },
+    "S07_code_invalidation.json": {
+      "status": "pass",
+      "sha256": "25d5c35b16bbead229a109b78e69e6b3724703020d820646fc90c24ba5ba8e05"
+    },
+    "pytest": {
+      "tests": 463,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 54.502
+    },
+    "S07_day4_oracle.json": {
+      "status": "pass",
+      "sha256": "5b279ee06f08502b24bbf84987a2471eaaf197d0a1b998d4c59586f73e372693"
+    }
+  },
+  "not_run_or_not_physically_validated": [
+    "Full RAW replay and historical in-band tag regeneration",
+    "Historical reverse/off-time source pair ID comparison: prior row tables absent; product supports legacy forward only",
+    "Human manual GUI, HiDPI/multimonitor/other OS and full DAY4 human cancel-resume",
+    "Measured MeV/IBD efficiency/complete muon history/DAQ live time/on-off acceptance/model systematic uncertainty/detection significance"
+  ],
+  "documents": {
+    "docs/validation/S07_report_KO.md": "edab97fedf9c77497c77cd82167cfe0779063d060356f09af0a1060878333fe0",
+    "docs/handoff/S07.md": "cb81d6fdfbef67e2073c03c098963f0ce4f8317f59c81c64e0b46be32f514a9d"
+  }
+}

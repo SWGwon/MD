@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "description": "Final high-statistics confirmation of the +50 mm source-position point that simultaneously matches total P90 and the measured channel ratio in the 6000-event adaptive scan.",
+  "include_baseline": false,
+  "base": {
+    "ptfe_wet_scale": 1.0,
+    "ptfe_dry_scale": 1.0,
+    "ptfe_wet_coverage": 1.0,
+    "ptfe_dry_coverage": 1.0,
+    "gdls_attenuation_scale": 1.0,
+    "gdls_abs_length_mm": null,
+    "light_yield_ph_per_mev": 8000.0,
+    "pmt_pde_scale": 1.0,
+    "rtv_abs_length_mm": null
+  },
+  "explicit_points": [
+    {
+      "id": "source_x_p50_rwet060_rdry060_l1",
+      "parameters": {
+        "source_x_mm": 50.0,
+        "ptfe_wet_flat_reflectivity": 0.60,
+        "ptfe_dry_flat_reflectivity": 0.60
+      }
+    }
+  ]
+}

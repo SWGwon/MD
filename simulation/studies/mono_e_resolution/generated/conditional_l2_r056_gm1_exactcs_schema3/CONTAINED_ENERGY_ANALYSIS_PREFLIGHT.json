@@ -1,0 +1,97 @@
+{
+  "all_event_failure_reference": {
+    "analysis_manifest": {
+      "path": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260820_conditional_l2_r056_gm1_exactcs_100000evt_seed1/analysis_manifest.json",
+      "schema_version": 3,
+      "sha256": "110f5c1d6b6bb8e1be859f0b370ac9f393af13d0e84f8439e2acf5a74fa3ab7d"
+    },
+    "contract": {
+      "path": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260820_conditional_l2_r056_gm1_exactcs_a011_sensitivity/ENERGY_RESOLUTION_CONTRACT.json",
+      "sha256": "5ad241b9fa98de59bbfde9fc125d7e3788ba6e9db1a33a164ee5bd2fc8807de0"
+    },
+    "selection_failure": "all-event samples contain a physical non-deposition/escape tail, so the frozen >=0.999 within-1-keV gate failed and was not weakened",
+    "status": "preserved_predeclared_all_event_quality_gate_failure",
+    "summary": {
+      "path": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260820_conditional_l2_r056_gm1_exactcs_100000evt_seed1/mono_e_resolution_summary.json",
+      "sha256": "7f9417167f511f1463ee4b0e044113b749e8893c577ffd64d8d17af066091a14"
+    }
+  },
+  "estimand": "truth-contained mono-electron MC response at each fixed x, conditional on Lscale=2, R_eff=.56, GM1; not all-event/Data/global resolution",
+  "fixed_a_0p11_sensitivity_is_separate": true,
+  "frozen_inputs": {
+    "boundary_interpretation": {
+      "path": "/home/sgwon/MD/analysis_code/data_mc_template_fit/results/20260820_cs137_l2_pooled200k_common_w0_alpha0988_fixed_r056_bootstrap500_b26/FIXED_R_BOUNDARY_BOOTSTRAP_INTERPRETATION.json",
+      "sha256": "e8e1e9828287c370c67af490dbd95377de3b6a3d05ac5b6d6a83416cfc4de980"
+    },
+    "contained_analyzer": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/analyze_truth_contained_energy.cpp",
+      "sha256": "3031a3b4088e1907e75bb6737addfb3594e38a8c10fa450af9544afee40e01c8"
+    },
+    "design": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/conditional_l2_r056_gm1_exactcs_schema3/design.json",
+      "sha256": "fd5444d3415351826d3d5207f4c92d8fa5401757771187c30acd9217287955a4"
+    },
+    "driver": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/mono_e_study.py",
+      "sha256": "cda4fcd9ac6bf2385ef4d464c8e59e0c3d2581c3f7ab8dd3c4529c66337fb3b7"
+    },
+    "frozen_all_event_analyzer": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/analyze_mono_e_response.cpp",
+      "sha256": "4574df41a85b4114ccc67fc69a4b4c3fb49a75beafc124c5bf3f8a372f342474"
+    },
+    "frozen_all_event_wrapper": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/run_energy_resolution_contract.py",
+      "sha256": "3c49885ce43161d234eef0dfdd3f5a57d52583bd09396eba03627e3a8a41b75a"
+    },
+    "raw_draws": {
+      "path": "/home/sgwon/MD/analysis_code/data_mc_template_fit/results/20260820_cs137_l2_pooled200k_common_w0_alpha0988_fixed_r056_bootstrap500_b26/bootstrap_r_extra_fixed_R_eff.txt",
+      "sha256": "aaee5cd1d04b4420873906c623fbf84c7c0b25ecb1fb7adac55df6a9acac8a57"
+    }
+  },
+  "output": {
+    "directory": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260820_conditional_l2_r056_gm1_exactcs_truth_contained_abs1kev_energy",
+    "exists_now": false,
+    "must_not_exist_before_run": true,
+    "primary_file": "CONTAINED_ENERGY_RESOLUTION_SUMMARY.json",
+    "sensitivity_file": "CONTAINED_ENERGY_A011_SENSITIVITY.json"
+  },
+  "ready_for_production": true,
+  "runs": {
+    "seed1_primary": {
+      "base_seed": 46082001,
+      "path": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260820_conditional_l2_r056_gm1_exactcs_100000evt_seed1",
+      "status_counts": {
+        "complete": 9
+      },
+      "worker_seed_count": 216
+    },
+    "seed2_validation": {
+      "base_seed": 56082001,
+      "path": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260820_conditional_l2_r056_gm1_exactcs_100000evt_seed2",
+      "status_counts": {
+        "complete": 9
+      },
+      "worker_seed_count": 216
+    },
+    "worker_seed_sets_disjoint": true
+  },
+  "schema_version": 1,
+  "selection": {
+    "available_in_real_detector_data": false,
+    "predicate": "abs(scintEdep - kinetic_energy_kev/1000.0) <= 0.001 MeV",
+    "threshold_scanned_or_tuned": false
+  },
+  "status": "ready",
+  "uncertainty": {
+    "event_bootstrap_replicates_per_seed": 500,
+    "intervals_are_noncoverage_propagation": true,
+    "nominal_a": 0.0,
+    "raw_draw_count": 500,
+    "raw_draws_sha256": "aaee5cd1d04b4420873906c623fbf84c7c0b25ecb1fb7adac55df6a9acac8a57",
+    "raw_fitted_a_draws": "/home/sgwon/MD/analysis_code/data_mc_template_fit/results/20260820_cs137_l2_pooled200k_common_w0_alpha0988_fixed_r056_bootstrap500_b26/bootstrap_r_extra_fixed_R_eff.txt"
+  },
+  "wrapper": {
+    "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/run_truth_contained_energy_contract.py",
+    "sha256": "105c4523b3089bf4a94f5d96d9943139b6ed9c1ade7d866f5fb65f77b63eddb3"
+  }
+}

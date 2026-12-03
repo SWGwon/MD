@@ -1,0 +1,274 @@
+{
+  "protected_files": {
+    "/home/sgwon/MD/analysis_code/IBD/IBD_GUI_DEVELOPMENT_PLAN_KO.md": "7e1cc2d114e212c13dabc8eb23299ca3d2c2fd5780bad15bd1366aeaca25da97",
+    "/home/sgwon/MD/analysis_code/IBD/CODEX_SESSION_TASKS_KO.md": "f7d9c3a4a30df908a94c88bb6dd65604e964f110640510ad6cd2de191de81465",
+    "/home/sgwon/MD/analysis_code/IBD/docs/contracts.md": "73370d651bd8839b174f07ef50ad5ec81740456b47a3a00ece1dee6cc4dbfbec",
+    "/home/sgwon/MD/analysis_code/IBD/docs/decisions.md": "48d11066d935ed1486e31e7c3c2c3f07888b906ba49ea961a59e4248d71fbaef",
+    "/home/sgwon/MD/analysis_code/IBD/pyproject.toml": "5787524affef8dd70c195449769774534699edf46bb8c93277dbc911f70e0211",
+    "/home/sgwon/MD/analysis_code/IBD/requirements.lock": "847c530e18773d4b028305eb8ab8bf498ee9c94fe166a9484534fbf447e90cf5",
+    "/home/sgwon/MD/analysis_code/IBD/README.md": "ba7ff53c532ba8a913d852294b240f64ee163fe5dc0655f2161bfd302b3eaa7b",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/contracts/manifest.py": "9bc9ea7e86d670b3878d9a8194471a5748595b94120aa56eb36d818232d10418",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/contracts/capabilities.py": "6304faa74076c1a72aa5c874a2f024026508ca37e82485b65f2d8d847dc47541",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/contracts/config.py": "0dbd69bb3090e69768169444e2d26b29359b21938e65dc723cd66dcfa1f73dcd",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/contracts/base.py": "51b6ec7b4b05b40ad1fa1073b0e08793a8f9ac02d9cf14a9ef55b2d1e6201519",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/contracts/__init__.py": "57c7478a28523be3999f0356928d5c1abfba48deb1721a3627646473af3ac2f8",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/contracts/ids.py": "2684e65ebb178580f1268a3145fe3cf93dbfc1301123e030eab6b5bd4a74336f",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/contracts/events.py": "ac422d80decdcf5404b532a76864750435dceea84906ae30c6d99fcc5acfc7bd",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/contracts/results.py": "000e039bde3a067b45c39be8d99c6958a16e2cf59ab5be6bd57d289917df0ad7",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/contracts/api.py": "46fac7500381a8d3be6ac58e5d19c7ab17b9ba699e66b4615cad3dddc43d0aec",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/environment_smoke.py": "81f4334206f5b2128a5cb41dd8f82669f565cd28abf00f1efc0350d9f884e49f",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/test_s00_contracts.py": "d586cfb67aaf96ee206ac2545961bef4ca49bdcefcd18a53b904735abb9c3a40",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/README.md": "ef38faab30ba3d5663531386db36bc7f95504a8268106c3c6b496d709769be1e",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/generate_s00.py": "84544e1e0c0fb45be753024457cab3e6c45bb66126173750c94d2b7cbe94dfd5",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/s00/result.json": "699d9be04c00ad4cbca5adec5da0eceba3515d8c81707a03d806fa3d2aab1686",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/s00/manifest.json": "753330503583f109450cddde8ff60f447e1ae19800c543de9b8ad83b797bcdd3",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/s00/waveform_lookups.json": "e442db69094ec27169c56a8fdd81df11e0acdfdf01175b15c53d2ec72b4bc954",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/s00/events.json": "a2d6bf676a48a6a232ccd34265cb8a09efb92b9776cd87ca6d29dfd57da16e0e",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/s00/part02.source.json": "c1c23a1ab93f7b0fdee31ffb1ea3f17d17198ed0cbbe886790e06901c2119f03",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/s00/config.json": "e093fbebacadc98b2a2dd44827c425eff07336a913321c0ef41b42fea4108e92",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/s00/part01.source.json": "69e086a160cb55a91788d500f25e00729555f04ead724d6df16defe4b4a61848",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/s00/expected.json": "394df29b8a59f9e28c6962552184524e368e917ab1a9d44e50129eaa0569ab10",
+    "/home/sgwon/MD/analysis_code/IBD/tests/fixtures/s00/tags.json": "76c52639d43ff6385868e369c24670ce1b784fb8289eef4f02615199168e3d13",
+    "/home/sgwon/MD/analysis_code/IBD/docs/inspection/day4_summary.json": "aa16baec6b31aee41e83cf3908d9d891fc806dc90e574f8715fa63008a4fd028",
+    "/home/sgwon/MD/analysis_code/IBD/docs/inspection/prior_day4_audit.md": "37e3bb48d9ea1eeba93de9b8d0a7423fa458edbb62556392fe991270550fea53",
+    "/home/sgwon/MD/analysis_code/IBD/docs/inspection/existing_code_audit.md": "15fc8bf560a83d4dba28cb173e642a080a765be581e8be8a96a75228dc0c1d0e",
+    "/home/sgwon/MD/analysis_code/IBD/docs/inspection/day4_inventory.json": "c30acdcb55712b30a04fadea4c5723189a747e2cce5c32f5e6109dda47056213",
+    "/home/sgwon/MD/analysis_code/IBD/docs/inspection/geometry_audit.md": "891ad262380cdc59041e5b66d3565f047c53c67bbe3a2cdb1393b442268561dd",
+    "/home/sgwon/MD/analysis_code/IBD/tools/inspect_day4.py": "b1161face68be99d1f297d5345b858bb9efb98ce9cb1ded016056e4ee461ad1e",
+    "/home/sgwon/MD/analysis_code/IBD/src/ibd_analysis/cli.py": "ef0c8358e16ee891075ac8ccb79be758b29d2a0ac39af78aaa73e23f87d2d9e4"
+  },
+  "day4_stats": {
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part12_prod.root": {
+      "size_bytes": 47373892,
+      "mtime_ns": 1788916877727378391
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part35_prod.root": {
+      "size_bytes": 47137490,
+      "mtime_ns": 1788916902052274213
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part20_prod.root": {
+      "size_bytes": 47027297,
+      "mtime_ns": 1788916886180342025
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part38_prod.root": {
+      "size_bytes": 47048762,
+      "mtime_ns": 1788916905216260768
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part09_prod.root": {
+      "size_bytes": 47315324,
+      "mtime_ns": 1788916874546392124
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part17_prod.root": {
+      "size_bytes": 47284637,
+      "mtime_ns": 1788916883014355624
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part48_prod.root": {
+      "size_bytes": 47189715,
+      "mtime_ns": 1788916915786216022
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part50_prod.root": {
+      "size_bytes": 47178394,
+      "mtime_ns": 1788916917899207108
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part34_prod.root": {
+      "size_bytes": 47122022,
+      "mtime_ns": 1788916900997278702
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part47_prod.root": {
+      "size_bytes": 47340543,
+      "mtime_ns": 1788916914729220484
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part26_prod.root": {
+      "size_bytes": 47258973,
+      "mtime_ns": 1788916892523314851
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part46_prod.root": {
+      "size_bytes": 47164947,
+      "mtime_ns": 1788916913669224962
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part40_prod.root": {
+      "size_bytes": 47137600,
+      "mtime_ns": 1788916907329251800
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part19_prod.root": {
+      "size_bytes": 47150079,
+      "mtime_ns": 1788916885127346545
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part21_prod.root": {
+      "size_bytes": 47254951,
+      "mtime_ns": 1788916887238337487
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part23_prod.root": {
+      "size_bytes": 47110677,
+      "mtime_ns": 1788916889349328438
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part29_prod.root": {
+      "size_bytes": 47358531,
+      "mtime_ns": 1788916895702301271
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part02_prod.root": {
+      "size_bytes": 47488385,
+      "mtime_ns": 1788916867099424365
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part30_prod.root": {
+      "size_bytes": 47287653,
+      "mtime_ns": 1788916896761296752
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part24_prod.root": {
+      "size_bytes": 47308522,
+      "mtime_ns": 1788916890408323901
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part05_prod.root": {
+      "size_bytes": 47371675,
+      "mtime_ns": 1788916870293410519
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part42_prod.root": {
+      "size_bytes": 47322023,
+      "mtime_ns": 1788916909450242811
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part14_prod.root": {
+      "size_bytes": 47219207,
+      "mtime_ns": 1788916879844369267
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part44_prod.root": {
+      "size_bytes": 47043191,
+      "mtime_ns": 1788916911559233883
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part33_prod.root": {
+      "size_bytes": 47407852,
+      "mtime_ns": 1788916899942283193
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part36_prod.root": {
+      "size_bytes": 47151582,
+      "mtime_ns": 1788916903108269723
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part39_prod.root": {
+      "size_bytes": 47205336,
+      "mtime_ns": 1788916906274256277
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part15_prod.root": {
+      "size_bytes": 47246371,
+      "mtime_ns": 1788916880901364714
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part55_prod.root": {
+      "size_bytes": 47268410,
+      "mtime_ns": 1788916923272184492
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part16_prod.root": {
+      "size_bytes": 47060093,
+      "mtime_ns": 1788916881955360179
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part18_prod.root": {
+      "size_bytes": 47205590,
+      "mtime_ns": 1788916884071351082
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part32_prod.root": {
+      "size_bytes": 47242683,
+      "mtime_ns": 1788916898880287718
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part11_prod.root": {
+      "size_bytes": 47367913,
+      "mtime_ns": 1788916876666382968
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part41_prod.root": {
+      "size_bytes": 47391119,
+      "mtime_ns": 1788916908390247301
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part01_prod.root": {
+      "size_bytes": 47576957,
+      "mtime_ns": 1788916866036428980
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part25_prod.root": {
+      "size_bytes": 47144020,
+      "mtime_ns": 1788916891464319381
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part10_prod.root": {
+      "size_bytes": 47358655,
+      "mtime_ns": 1788916875606387545
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part49_prod.root": {
+      "size_bytes": 47140414,
+      "mtime_ns": 1788916916842211565
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part58_prod.root": {
+      "size_bytes": 46311038,
+      "mtime_ns": 1788916926431171225
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part04_prod.root": {
+      "size_bytes": 47623323,
+      "mtime_ns": 1788916869232415117
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part43_prod.root": {
+      "size_bytes": 47164562,
+      "mtime_ns": 1788916910506238339
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part54_prod.root": {
+      "size_bytes": 47257583,
+      "mtime_ns": 1788916922214188940
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part07_prod.root": {
+      "size_bytes": 47721091,
+      "mtime_ns": 1788916872420401314
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part31_prod.root": {
+      "size_bytes": 47366326,
+      "mtime_ns": 1788916897822292228
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part06_prod.root": {
+      "size_bytes": 47262221,
+      "mtime_ns": 1788916871351405941
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part03_prod.root": {
+      "size_bytes": 47613632,
+      "mtime_ns": 1788916868166419737
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part37_prod.root": {
+      "size_bytes": 47072954,
+      "mtime_ns": 1788916904162265244
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part56_prod.root": {
+      "size_bytes": 47243964,
+      "mtime_ns": 1788916924330180045
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part53_prod.root": {
+      "size_bytes": 47252936,
+      "mtime_ns": 1788916921155193395
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part22_prod.root": {
+      "size_bytes": 47147874,
+      "mtime_ns": 1788916888294332959
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part27_prod.root": {
+      "size_bytes": 47288072,
+      "mtime_ns": 1788916893582310325
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part08_prod.root": {
+      "size_bytes": 47635030,
+      "mtime_ns": 1788916873486396705
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part28_prod.root": {
+      "size_bytes": 47303933,
+      "mtime_ns": 1788916894641305800
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part52_prod.root": {
+      "size_bytes": 47136697,
+      "mtime_ns": 1788916920015198193
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part45_prod.root": {
+      "size_bytes": 47058226,
+      "mtime_ns": 1788916912613229426
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part51_prod.root": {
+      "size_bytes": 47332713,
+      "mtime_ns": 1788916918960202637
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part13_prod.root": {
+      "size_bytes": 47308360,
+      "mtime_ns": 1788916878786373826
+    },
+    "/home/sgwon/MD/data/field_test/DAY4/full_run_run001_part57_prod.root": {
+      "size_bytes": 47428122,
+      "mtime_ns": 1788916925393175582
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "status": "pass",
+  "date": "2026-09-22",
+  "dataset": "/home/sgwon/MD/results/ibd_gui/S08/day4_export",
+  "candidate_count": 207215,
+  "matched_forward": 207213,
+  "off_count": 630832,
+  "alpha": 0.2521082264461511,
+  "signed_excess": 48175.06329452159,
+  "verified_energy_segments": 58,
+  "existing_plots_exact": 11,
+  "existing_unavailable_guides_exact": 2,
+  "rebin_checks": [
+    20,
+    40,
+    80
+  ],
+  "new_plots": {
+    "accidental_prompt": {
+      "path": "/home/sgwon/MD/analysis_code/IBD/docs/validation/reference_code_20260922/accidental_prompt",
+      "panel_series_sums": [
+        [
+          207213,
+          159037.9367054784
+        ],
+        [
+          48175.063294521606
+        ]
+      ]
+    },
+    "accidental_delayed": {
+      "path": "/home/sgwon/MD/analysis_code/IBD/docs/validation/reference_code_20260922/accidental_delayed",
+      "panel_series_sums": [
+        [
+          207213,
+          159037.9367054784
+        ],
+        [
+          48175.063294521606
+        ]
+      ]
+    },
+    "shift_prompt_shape": {
+      "path": "/home/sgwon/MD/analysis_code/IBD/docs/validation/reference_code_20260922/shift_prompt_shape",
+      "panel_series_sums": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "raw_totals": {
+        "shift_1000000": 158149,
+        "shift_2000000": 157372,
+        "shift_5000000": 157547,
+        "shift_10000000": 157764
+      }
+    },
+    "multiplicity_dt": {
+      "path": "/home/sgwon/MD/analysis_code/IBD/docs/validation/reference_code_20260922/multiplicity_dt",
+      "panel_series_sums": [
+        [
+          254762,
+          207213,
+          47549
+        ]
+      ],
+      "raw_totals": {
+        "before": 254762,
+        "accepted": 207213,
+        "rejected": 47549
+      }
+    }
+  },
+  "unchanged_non_reporting_python_files": 65,
+  "result_index_sha256": "7a79219acf786622d345a238a19f0d02ff8da14d942436b464f8637a89af4f74",
+  "aggregation_seconds": 1.4225433640001484,
+  "verification_seconds": 5.095290576000025,
+  "pytest": {
+    "passed": 521,
+    "log": "pytest.log"
+  },
+  "installed_gui": {
+    "status": "pass",
+    "evidence": "installed_gui.json",
+    "platform": "offscreen"
+  },
+  "archive_sha256": "5cc8db56df95baf33c698f43d1afc447c2fb7388d74869eb687d61f3a41da8f4"
+}

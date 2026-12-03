@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "format": "ibd-campaign-1",
+  "campaign_id": "next-field",
+  "label": "업그레이드 후 필드 측정 (계획)",
+  "detectors": [
+    {
+      "schema_version": "1.0.0",
+      "configuration_id": "upgrade-001",
+      "label": "새 Gd 농도 + DIN · 실측값 입력 필요",
+      "gd_percent": null,
+      "gd_basis": "unknown",
+      "gd_definition": null,
+      "din_percent": null,
+      "din_basis": "unknown",
+      "ls_batch": null,
+      "fill_litres": null,
+      "fill_mass_kg": null,
+      "hdpe_mm": null,
+      "lead_mm": null,
+      "main_hv_ch0_v": null,
+      "main_hv_ch1_v": null,
+      "veto_placement": null,
+      "geometry_reference": null,
+      "notes": ""
+    }
+  ],
+  "positions": [
+    {
+      "schema_version": "1.0.0",
+      "position_id": "position-A",
+      "label": "위치 A · 실측 거리 입력 필요",
+      "distance_m": null,
+      "distance_uncertainty_m": null,
+      "distance_reference": null,
+      "orientation": null,
+      "shielding_environment": null,
+      "notes": ""
+    }
+  ],
+  "runs": [],
+  "calibration_bindings": []
+}

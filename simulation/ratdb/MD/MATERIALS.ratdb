@@ -1,0 +1,431 @@
+// Project-authored generic high-density polyethylene for the passive shield.
+// The composition is the C2H4 repeat-unit mass fraction. The density is a
+// representative value; replace it when the actual HDPE grade is known.
+{
+  name: "MATERIAL",
+  index: "hdpe",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 0.95,
+  state: "solid",
+  nelements: 2,
+  nmaterials: 0,
+  elements: ["Carbon", "Hydrogen"],
+  elemprop: [0.8563, 0.1437],
+}
+
+// Effective cured Eljen EJ-500 optical-cement alternative for acrylic-to-PMT-
+// glass coupling studies. Eljen specifies a cured specific gravity of 1.17.
+// The elemental fractions use the existing project C21H24O4 epoxy surrogate;
+// composition has negligible impact in this thin, passive optical layer.
+{
+  name: "MATERIAL",
+  index: "optical_cement_ej500",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 1.17,
+  state: "solid",
+  nelements: 3,
+  nmaterials: 0,
+  elements: ["Hydrogen", "Carbon", "Oxygen"],
+  elemprop: [0.070588, 0.741176, 0.188235],
+}
+
+// Effective TECHSiL RTV27905 silicone optical-gel model for the cured coupling
+// layers. The product's detailed formulation is proprietary and the TDS only
+// reports uncured specific gravity, so 0.97 g/cm3 is used as a density proxy.
+// The elemental composition is represented by the
+// polydimethylsiloxane (PDMS) repeat unit C2H6OSi. The composition affects
+// non-optical transport through this thin layer; the independently documented
+// optical approximation is in OPTICS[optical_gel_rtv27905].
+{
+  name: "MATERIAL",
+  index: "optical_gel_rtv27905",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 0.97,
+  state: "solid",
+  nelements: 4,
+  nmaterials: 0,
+  elements: ["Hydrogen", "Carbon", "Oxygen", "Silicon"],
+  elemprop: [0.081555, 0.323940, 0.215759, 0.378746],
+}
+
+// Companion carrier required by RAT-PAC when loading the explicitly named
+// H6527 case optical surface.  Physical case/housing solids use their own
+// documented proxy materials in MD.geo; this record is not itself placed.
+{
+  name: "MATERIAL",
+  index: "h6527_case_absorber_provisional",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 7.87,
+  state: "solid",
+  nelements: 1,
+  nmaterials: 0,
+  elements: ["Iron"],
+  elemprop: [1.0],
+}
+
+{
+name: "MATERIAL",
+index: "ptfe_SEJONG_250122",
+valid_begin : [0, 0],
+valid_end : [0, 0],
+density: 2.20,
+nelements: 2,
+nmaterials: 0,
+elements: ["Carbon", "Fluorine",],
+elemprop: [0.24018, 0.75982],
+}
+
+// Legacy companion material record.  The active reflector implementation is
+// a zero-thickness OPTICS surface; this density does not establish the unknown
+// installed coating's product or physical thickness.
+{
+name: "MATERIAL",
+index: "ptfe_500um",       // Generic PTFE composition from NIST
+valid_begin : [0, 0],
+valid_end : [0, 0],
+density: 2.20,
+nelements: 2,
+nmaterials: 0,
+elements: ["Carbon", "Fluorine",],
+elemprop: [0.24018, 0.75982],
+}
+
+// Companion material for the zero-thickness ptfe_md_tuned_r050 surface
+// (RAT requires a same-named material); never placed as a solid.
+{
+name: "MATERIAL",
+index: "ptfe_md_tuned_r050",
+valid_begin : [0, 0],
+valid_end : [0, 0],
+density: 2.20,
+nelements: 2,
+nmaterials: 0,
+elements: ["Carbon", "Fluorine",],
+elemprop: [0.24018, 0.75982],
+}
+
+{
+name: "MATERIAL",
+index: "ptfe_2mm",       // Teflon  from NIST database
+valid_begin : [0, 0],
+valid_end : [0, 0],
+density: 2.20,
+nelements: 2,
+nmaterials: 0,
+elements: ["Carbon", "Fluorine",],
+elemprop: [0.24018, 0.75982],
+}
+
+
+{
+name: "MATERIAL",
+index: "ptfe_JSNS2",       // Teflon  from NIST database
+valid_begin : [0, 0],
+valid_end : [0, 0],
+density: 2.20,
+nelements: 2,
+nmaterials: 0,
+elements: ["Carbon", "Fluorine",],
+elemprop: [0.24018, 0.75982],
+}
+
+
+{
+  name: "MATERIAL",
+  index: "0_ppo",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 1.06,
+  nelements: 4,
+  elements: ["Carbon","Hydrogen","Nitrogen", "Oxygen",],
+  elemprop: [0.8142, 0.0501, 0.0633, 0.0723],
+  nmaterials: 0,
+  formula: "FLUOR",
+  mol: 1.38092e24
+}
+
+{
+  name: "MATERIAL",
+  index: "0_bisMSB",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 1.1,
+  nelements: 2,
+  elements: ["Carbon", "Hydrogen"],
+  elemprop: [.929d, .071d],
+  nmaterials: 0,
+  formula: "FLUOR",
+  mol: 1.93737e24,
+}
+
+{
+  name: "MATERIAL",
+  index: "0_LAB_C9H19",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 0.86,
+  nelements: 2,
+  elements: ["Carbon","Hydrogen"],
+  elemprop: [0.8495, 0.1505],
+  nmaterials: 0,
+  formula: "AROMATIC",
+  mol: 0.79417e24,
+}
+
+{
+  name: "MATERIAL",
+  index: "0_LAB_C10H21",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 0.86,
+  nelements: 2,
+  elements: ["Carbon","Hydrogen"],
+  elemprop: [0.8501, 0.1498],
+  nmaterials: 0,
+  formula: "AROMATIC",
+  mol: 0.88172e24,
+}
+
+{
+  name: "MATERIAL",
+  index: "0_LAB_C11H23",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 0.86,
+  nelements: 2,
+  elements: ["Carbon","Hydrogen"],
+  elemprop: [0.8507, 0.1493],
+  nmaterials: 0,
+  formula: "AROMATIC",
+  mol: 0.96926e24,
+}
+
+{
+  name: "MATERIAL",
+  index: "0_LAB_C12H25",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 0.86,
+  nelements: 2,
+  elements: ["Carbon","Hydrogen"],
+  elemprop: [0.8512, 0.1488],
+  nmaterials: 0,
+  formula: "AROMATIC",
+  mol: 1.05681e24,
+}
+
+{
+  name: "MATERIAL",
+  index: "0_LAB_C13H27",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 0.86,
+  nelements: 2,
+  elements: ["Carbon","Hydrogen"],
+  elemprop: [0.8516, 0.1484],
+  nmaterials: 0,
+  formula: "AROMATIC",
+  mol: 1.14435e24,
+}
+
+{
+  name: "MATERIAL",
+  index: "0_LAB_C14H29",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 0.86,
+  nelements: 2,
+  elements: ["Carbon","Hydrogen"],
+  elemprop: [0.8519, 0.1481],
+  nmaterials: 0,
+  formula: "AROMATIC",
+  mol: 1.23189e24,
+}
+
+{
+  name: "MATERIAL",
+  index: "1_LAB",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 0.86,
+  nelements: 0,
+  nmaterials: 6,
+  materials: ["0_LAB_C9H19", "0_LAB_C10H21", "0_LAB_C11H23", "0_LAB_C12H25", "0_LAB_C13H27", "0_LAB_C14H29"],
+  matprop: [0.003, 0.102, 0.327, 0.356, 0.209, 0.003],
+}
+{
+  name: "MATERIAL",
+  index: "LS_RENE",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 0.86,
+  nelements: 0,
+  nmaterials: 3,
+  materials: ["0_ppo", "0_bisMSB", "1_LAB",],
+  matprop: [0.00149775, 2.99550e-7, 0.9985019],
+}
+
+{
+  name: "MATERIAL",
+  index: "0_DIN",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 0.958,
+  nelements: 2,
+  elements: ["Carbon","Hydrogen"],
+  elemprop: [0.906,0.094],
+  nmaterials: 0,
+  formula: "FLUOR",
+}
+
+{
+  name: "MATERIAL",
+  index: "GdLS_RENE",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 0.860,
+  nelements: 0,
+  nmaterials: 4,
+  materials: ["G4_Gd", "0_ppo", "0_bisMSB", "1_LAB",],
+  matprop: [0.00499250, 0.00149775, 2.99550e-7, 0.99360925],
+}
+
+// -------------------------------------------------------------------------- //
+
+{
+  name: "MATERIAL",
+  index: "acrylic_RENE",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 1.18,
+  nelements: 3,
+  elements: ["Hydrogen", "Carbon", "Oxygen",],
+  elemprop: [0.0703, 0.558, 0.3717],
+  nmaterials: 0,
+}
+
+{
+  name: "MATERIAL",
+  index: "photocathode_r12860",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 5.0,
+  nelements: 1,
+  elements: ["Potassium"],
+  elemprop: [1.0],
+  nmaterials: 0,
+}
+
+// -------------------------------------------------------------------------- //
+
+
+{
+  name: "MATERIAL",
+  index: "boronPE",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 1.18,
+  nelements: 3,
+  elements: ["Hydrogen", "Carbon", "Oxygen",],
+  elemprop: [0.0703, 0.558, 0.3717],
+  nmaterials: 0,
+}
+
+{
+  name: "MATERIAL",
+  index: "Poly",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 1.18,
+  nelements: 3,
+  elements: ["Hydrogen", "Carbon", "Oxygen",],
+  elemprop: [0.08, 0.6, 0.32],
+  nmaterials: 0,
+}
+
+//Epoxy C21H24O4
+{
+  name: "MATERIAL",
+  index: "Epoxy",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 1.2,
+  nelements: 3,
+  elements: ["Hydrogen", "Carbon", "Oxygen",],
+  elemprop: [0.070588, 0.741176, 0.188235],
+  nmaterials: 0,
+}
+
+
+
+{
+  name: "MATERIAL",
+  index: "137Cs",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 1.886,
+  nelements: 1,
+  elements: ["Caesium-137"],
+  elemprop: [1.],
+  nmaterials: 0,
+}
+
+
+{
+  name: "MATERIAL",
+  index: "60Co",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 8.834,
+  nelements: 1,
+  elements: ["Cobalt-60"],
+  elemprop: [1.],
+  nmaterials: 0,
+}
+
+{
+name: "MATERIAL",
+index: "photocathode_et9821b",
+valid_begin : [0, 0],
+valid_end : [0, 0],
+
+density: 5.0,
+
+nelements: 1,
+nmaterials: 0,
+elements: ["Potassium"],
+elemprop: [1.0],
+}
+
+{
+name: "MATERIAL",
+index: "photocathode_et9954b",
+valid_begin : [0, 0],
+valid_end : [0, 0],
+
+density: 5.0,
+
+nelements: 1,
+nmaterials: 0,
+elements: ["Potassium"],
+elemprop: [1.0],
+}
+
+
+{
+name: "MATERIAL",
+index: "photocathode_h6527",
+valid_begin : [0, 0],
+valid_end : [0, 0],
+
+density: 5.0,
+
+nelements: 1,
+nmaterials: 0,
+elements: ["Potassium"],
+elemprop: [1.0],
+}

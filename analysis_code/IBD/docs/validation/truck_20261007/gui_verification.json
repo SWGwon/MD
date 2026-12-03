@@ -1,0 +1,17 @@
+{
+  "platform": "offscreen",
+  "profile_psd_checked": true,
+  "source_graphs": [
+    "psd",
+    "pd_before_score"
+  ],
+  "root_waveform_shape": [
+    4,
+    1030
+  ],
+  "waveform_gate_ns": [
+    -20,
+    200
+  ],
+  "manual_user_interaction": false
+}

@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "package": "/home/sgwon/MD/analysis_code/IBD/.venv-s08/lib/python3.12/site-packages/ibd_analysis/__init__.py",
+  "qt_platform": "xcb",
+  "day4_candidates": 207215,
+  "tabs": 9,
+  "source_runs": 4,
+  "psd_selected_records": {
+    "Cf_centre": 5000,
+    "Co60_centre": 5000
+  },
+  "standalone_without_day4": true,
+  "gui_psd_worker_matches_cli_rows": true
+}

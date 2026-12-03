@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "description": "Adaptive near-center source-position follow-up at x=+-50 mm around wet=dry R=0.60 and the current GdLS attenuation curve, motivated by the measured CH1/CH0 ratio.",
+  "include_baseline": false,
+  "base": {
+    "ptfe_wet_scale": 1.0,
+    "ptfe_dry_scale": 1.0,
+    "ptfe_wet_flat_reflectivity": 0.60,
+    "ptfe_dry_flat_reflectivity": 0.60,
+    "ptfe_wet_coverage": 1.0,
+    "ptfe_dry_coverage": 1.0,
+    "gdls_attenuation_scale": 1.0,
+    "gdls_abs_length_mm": null,
+    "light_yield_ph_per_mev": 8000.0,
+    "pmt_pde_scale": 1.0,
+    "rtv_abs_length_mm": null
+  },
+  "explicit_points": [
+    {
+      "id": "source_x_m50_rwet060_rdry060_l1",
+      "parameters": {"source_x_mm": -50.0}
+    },
+    {
+      "id": "source_x_p50_rwet060_rdry060_l1",
+      "parameters": {"source_x_mm": 50.0}
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# MD detector geometry and physics initialization only.
+# Global x is the detector long axis; global z is physical vertical.
+
+/control/getEnv MD_RATPAC_PROJECT_ROOT
+/rat/db/load {MD_RATPAC_PROJECT_ROOT}/simulation/ratdb/MD
+/rat/db/set DETECTOR geo_file "{MD_RATPAC_PROJECT_ROOT}/simulation/ratdb/MD/MD.geo"
+/run/initialize

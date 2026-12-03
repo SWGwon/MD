@@ -1,0 +1,614 @@
+{
+  "description": "Fixed-position isotropic mono-electrons for conditional MD energy-response validation; no detector data are used.",
+  "direction": "isotropic_4pi_gun2_zero_momentum_vector",
+  "fixed_geometry": {
+    "fill": "exact_2L_underfill",
+    "headspace_mm": 11.764705882353,
+    "optical_coupling": "RTV27905_from_MD_database",
+    "placement_assertion": {
+      "inherited_global_z_mm": 13.0,
+      "placed_volume_positions_mm": {
+        "hdpe_shield": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lead_shield": [
+          0.0,
+          0.0,
+          13.0
+        ],
+        "shield_cavity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "target_global_center_z_mm": -5.882352941176499,
+      "target_global_z_bounds_mm": [
+        -85.0,
+        73.23529411764699
+      ],
+      "target_override_half_z_mm": 79.1176470588235,
+      "target_override_local_z_mm": -18.8823529411765
+    },
+    "pmt_model": "H6527_from_MD_database",
+    "shield_global_z_mm": 13.0,
+    "target_global_center_z_mm": -5.882352941176499,
+    "target_global_z_bounds_mm": [
+      -85.0,
+      73.23529411764699
+    ],
+    "target_half_z_mm": 79.1176470588235,
+    "target_local_z_mm": -18.8823529411765
+  },
+  "generated_dir": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053",
+  "input_sha256": {
+    "/home/sgwon/MD/simulation/ratdb/MD/ELEMENTS.ratdb": "dfb7b57e08f1de75ae5b81e9c87b3ed2329a8bb2f071818035e3e0e41cbd6244",
+    "/home/sgwon/MD/simulation/ratdb/MD/MATERIALS.ratdb": "027509003801d9377746c70353d0151323550dac08a0c58891b2ee6f18914faa",
+    "/home/sgwon/MD/simulation/ratdb/MD/MD.geo": "5143ddf855af150120fbbc12d6ea0b14108b1ba16eb90dc6e49c4d4a4768f3dc",
+    "/home/sgwon/MD/simulation/ratdb/MD/OPTICS.ratdb": "a9a488330f07532f18bf3f1506b3e755cb03e68610e7b77aef758a125c456f39",
+    "/home/sgwon/MD/simulation/ratdb/MD/PMT.ratdb": "799953b39d65c37eb15e173fb10a9710bb32454861a94f352255b1d4e38f5984",
+    "/home/sgwon/MD/simulation/ratdb/MD/PMTINFO.ratdb": "a865280ac4db162e9197d37463d8565f1d6aa74748c0001833fd6fd0f74c6e9f",
+    "/home/sgwon/MD/simulation/ratdb/MD/PROVENANCE.md": "a0c22e02463ab0342365290e830647f1dcb6e1dd6b85427355462c695e732ff8",
+    "/home/sgwon/MD/simulation/ratdb/MD/SHAPES.ratdb": "d0e20832869b6368667dda9905573a0378cb0657b74b3ea40ab04ad76141ea63",
+    "/home/sgwon/MD/simulation/studies/data_mc_optical_scan/optical_scan.py": "3fb5be6feca8c582af28d0cac221f7cccdba2d3b9e34e061c8b3df21c5cf7db3",
+    "/home/sgwon/MD/simulation/studies/data_mc_optical_scan/scan_surfaces.ratdb": "e10a3a87b10300ccc44f44db34710e9b522c19c046c670e713841ba2ef436f03",
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/analyze_mono_e_response.cpp": "614d1ec3612a9b02d94a75c98f1898e14b7fb4c9b7b9046819582be3985a7374",
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/mono_e_study.py": "a8d34915629c07a3d3df799c43e64811d4b2667a74ae34060ad26198552aa642"
+  },
+  "kinetic_energies_kev": [
+    452.334,
+    477.334,
+    502.334
+  ],
+  "particle": "e-",
+  "pmt_efficiency_corr_id0_id1": [
+    1.261,
+    0.946
+  ],
+  "points": [
+    {
+      "artifact_sha256": {
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_m400_e_452p334kev/initialize.mac": "b71c4a16749a9719f4712cf78920ab0cffb818b11dfe9f1b7a794098ac06c482",
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_m400_e_452p334kev/mono_e.mac": "87a4254c5e83783fff08f90eca3564ee54aeda90f3a88aac71c9c0693e409d1d",
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_m400_e_452p334kev/parameters.json": "35a3186e591de339895fdc716f3bd3c32d695d5ed36bf724c48369cb8cfff75c"
+      },
+      "derived_optics": {
+        "base_ptfe_reflectivity_at_420nm": 0.8979689934797294,
+        "dry_reflectivity_at_420nm": 0.53,
+        "dry_surface_mode": "effective_PTFE_surface",
+        "gdls_abs_length_at_420nm": 2340.13,
+        "gdls_attenuation_mode": "scaled_current_spectral",
+        "gdls_full_record_override_loaded": false,
+        "pmt0_efficiency_corr": 1.261,
+        "pmt1_efficiency_corr": 0.946,
+        "pmt_pde_at_420nm": 0.205,
+        "rtv_transmission_at_normal_2mm": 1.0,
+        "stainless_reflectivity_at_420nm": 0.56,
+        "wet_reflectivity_at_420nm": 0.53,
+        "wet_surface_mode": "effective_PTFE_surface"
+      },
+      "direction": "isotropic_4pi_gun2_zero_momentum_vector",
+      "id": "electron_x_m400_e_452p334kev",
+      "index": 0,
+      "initializer": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_m400_e_452p334kev/initialize.mac",
+      "kinetic_energy_kev": 452.334,
+      "macro": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_m400_e_452p334kev/mono_e.mac",
+      "optical_parameters": {
+        "gdls_abs_length_mm": null,
+        "gdls_attenuation_scale": 1.0,
+        "gdls_force_full_record_override": false,
+        "light_yield_ph_per_mev": 8000.0,
+        "pmt0_efficiency_corr": 1.261,
+        "pmt1_efficiency_corr": 0.946,
+        "pmt_pde_scale": 1.0,
+        "ptfe_dry_coverage": 1.0,
+        "ptfe_dry_flat_reflectivity": 0.53,
+        "ptfe_dry_scale": 1.0,
+        "ptfe_wet_coverage": 1.0,
+        "ptfe_wet_flat_reflectivity": 0.53,
+        "ptfe_wet_scale": 1.0,
+        "rtv_abs_length_mm": null,
+        "source_x_mm": -400.0
+      },
+      "parameters_file": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_m400_e_452p334kev/parameters.json",
+      "particle": "e-",
+      "pmt_efficiency_corr_id0_id1": [
+        1.261,
+        0.946
+      ],
+      "r_eff_flat_wet_dry": 0.53,
+      "schema_version": 2,
+      "vertex_global_mm": [
+        -400.0,
+        0.0,
+        -5.882352941176499
+      ]
+    },
+    {
+      "artifact_sha256": {
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_m400_e_477p334kev/initialize.mac": "b71c4a16749a9719f4712cf78920ab0cffb818b11dfe9f1b7a794098ac06c482",
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_m400_e_477p334kev/mono_e.mac": "1ace84943664a1d155073d473f143df8b25e51f2bc3cd45f8d761a25173f5ba1",
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_m400_e_477p334kev/parameters.json": "6cd5288b042fb475c6f1555639b5063e1a75011070ae5f17983ebf6c5ccfc0b3"
+      },
+      "derived_optics": {
+        "base_ptfe_reflectivity_at_420nm": 0.8979689934797294,
+        "dry_reflectivity_at_420nm": 0.53,
+        "dry_surface_mode": "effective_PTFE_surface",
+        "gdls_abs_length_at_420nm": 2340.13,
+        "gdls_attenuation_mode": "scaled_current_spectral",
+        "gdls_full_record_override_loaded": false,
+        "pmt0_efficiency_corr": 1.261,
+        "pmt1_efficiency_corr": 0.946,
+        "pmt_pde_at_420nm": 0.205,
+        "rtv_transmission_at_normal_2mm": 1.0,
+        "stainless_reflectivity_at_420nm": 0.56,
+        "wet_reflectivity_at_420nm": 0.53,
+        "wet_surface_mode": "effective_PTFE_surface"
+      },
+      "direction": "isotropic_4pi_gun2_zero_momentum_vector",
+      "id": "electron_x_m400_e_477p334kev",
+      "index": 1,
+      "initializer": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_m400_e_477p334kev/initialize.mac",
+      "kinetic_energy_kev": 477.334,
+      "macro": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_m400_e_477p334kev/mono_e.mac",
+      "optical_parameters": {
+        "gdls_abs_length_mm": null,
+        "gdls_attenuation_scale": 1.0,
+        "gdls_force_full_record_override": false,
+        "light_yield_ph_per_mev": 8000.0,
+        "pmt0_efficiency_corr": 1.261,
+        "pmt1_efficiency_corr": 0.946,
+        "pmt_pde_scale": 1.0,
+        "ptfe_dry_coverage": 1.0,
+        "ptfe_dry_flat_reflectivity": 0.53,
+        "ptfe_dry_scale": 1.0,
+        "ptfe_wet_coverage": 1.0,
+        "ptfe_wet_flat_reflectivity": 0.53,
+        "ptfe_wet_scale": 1.0,
+        "rtv_abs_length_mm": null,
+        "source_x_mm": -400.0
+      },
+      "parameters_file": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_m400_e_477p334kev/parameters.json",
+      "particle": "e-",
+      "pmt_efficiency_corr_id0_id1": [
+        1.261,
+        0.946
+      ],
+      "r_eff_flat_wet_dry": 0.53,
+      "schema_version": 2,
+      "vertex_global_mm": [
+        -400.0,
+        0.0,
+        -5.882352941176499
+      ]
+    },
+    {
+      "artifact_sha256": {
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_m400_e_502p334kev/initialize.mac": "b71c4a16749a9719f4712cf78920ab0cffb818b11dfe9f1b7a794098ac06c482",
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_m400_e_502p334kev/mono_e.mac": "6e0f48e0a48782a301c1020093b62d4b46e0d73c09c4eba790d93220e4650ef0",
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_m400_e_502p334kev/parameters.json": "578182359c164a84c042c2f8d08924fdc996e62baa56ec162bd1a7f67dfd3e5d"
+      },
+      "derived_optics": {
+        "base_ptfe_reflectivity_at_420nm": 0.8979689934797294,
+        "dry_reflectivity_at_420nm": 0.53,
+        "dry_surface_mode": "effective_PTFE_surface",
+        "gdls_abs_length_at_420nm": 2340.13,
+        "gdls_attenuation_mode": "scaled_current_spectral",
+        "gdls_full_record_override_loaded": false,
+        "pmt0_efficiency_corr": 1.261,
+        "pmt1_efficiency_corr": 0.946,
+        "pmt_pde_at_420nm": 0.205,
+        "rtv_transmission_at_normal_2mm": 1.0,
+        "stainless_reflectivity_at_420nm": 0.56,
+        "wet_reflectivity_at_420nm": 0.53,
+        "wet_surface_mode": "effective_PTFE_surface"
+      },
+      "direction": "isotropic_4pi_gun2_zero_momentum_vector",
+      "id": "electron_x_m400_e_502p334kev",
+      "index": 2,
+      "initializer": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_m400_e_502p334kev/initialize.mac",
+      "kinetic_energy_kev": 502.334,
+      "macro": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_m400_e_502p334kev/mono_e.mac",
+      "optical_parameters": {
+        "gdls_abs_length_mm": null,
+        "gdls_attenuation_scale": 1.0,
+        "gdls_force_full_record_override": false,
+        "light_yield_ph_per_mev": 8000.0,
+        "pmt0_efficiency_corr": 1.261,
+        "pmt1_efficiency_corr": 0.946,
+        "pmt_pde_scale": 1.0,
+        "ptfe_dry_coverage": 1.0,
+        "ptfe_dry_flat_reflectivity": 0.53,
+        "ptfe_dry_scale": 1.0,
+        "ptfe_wet_coverage": 1.0,
+        "ptfe_wet_flat_reflectivity": 0.53,
+        "ptfe_wet_scale": 1.0,
+        "rtv_abs_length_mm": null,
+        "source_x_mm": -400.0
+      },
+      "parameters_file": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_m400_e_502p334kev/parameters.json",
+      "particle": "e-",
+      "pmt_efficiency_corr_id0_id1": [
+        1.261,
+        0.946
+      ],
+      "r_eff_flat_wet_dry": 0.53,
+      "schema_version": 2,
+      "vertex_global_mm": [
+        -400.0,
+        0.0,
+        -5.882352941176499
+      ]
+    },
+    {
+      "artifact_sha256": {
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_0_e_452p334kev/initialize.mac": "b71c4a16749a9719f4712cf78920ab0cffb818b11dfe9f1b7a794098ac06c482",
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_0_e_452p334kev/mono_e.mac": "f774bc3175d813b5ee53795ba9a7c0c0ca54b28b87e38a598918c669a50bc340",
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_0_e_452p334kev/parameters.json": "8cc0b64b0800e73c20e90c948f13f9bbb23efe912e24e7378c4716eb1f412ba9"
+      },
+      "derived_optics": {
+        "base_ptfe_reflectivity_at_420nm": 0.8979689934797294,
+        "dry_reflectivity_at_420nm": 0.53,
+        "dry_surface_mode": "effective_PTFE_surface",
+        "gdls_abs_length_at_420nm": 2340.13,
+        "gdls_attenuation_mode": "scaled_current_spectral",
+        "gdls_full_record_override_loaded": false,
+        "pmt0_efficiency_corr": 1.261,
+        "pmt1_efficiency_corr": 0.946,
+        "pmt_pde_at_420nm": 0.205,
+        "rtv_transmission_at_normal_2mm": 1.0,
+        "stainless_reflectivity_at_420nm": 0.56,
+        "wet_reflectivity_at_420nm": 0.53,
+        "wet_surface_mode": "effective_PTFE_surface"
+      },
+      "direction": "isotropic_4pi_gun2_zero_momentum_vector",
+      "id": "electron_x_0_e_452p334kev",
+      "index": 3,
+      "initializer": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_0_e_452p334kev/initialize.mac",
+      "kinetic_energy_kev": 452.334,
+      "macro": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_0_e_452p334kev/mono_e.mac",
+      "optical_parameters": {
+        "gdls_abs_length_mm": null,
+        "gdls_attenuation_scale": 1.0,
+        "gdls_force_full_record_override": false,
+        "light_yield_ph_per_mev": 8000.0,
+        "pmt0_efficiency_corr": 1.261,
+        "pmt1_efficiency_corr": 0.946,
+        "pmt_pde_scale": 1.0,
+        "ptfe_dry_coverage": 1.0,
+        "ptfe_dry_flat_reflectivity": 0.53,
+        "ptfe_dry_scale": 1.0,
+        "ptfe_wet_coverage": 1.0,
+        "ptfe_wet_flat_reflectivity": 0.53,
+        "ptfe_wet_scale": 1.0,
+        "rtv_abs_length_mm": null,
+        "source_x_mm": 0.0
+      },
+      "parameters_file": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_0_e_452p334kev/parameters.json",
+      "particle": "e-",
+      "pmt_efficiency_corr_id0_id1": [
+        1.261,
+        0.946
+      ],
+      "r_eff_flat_wet_dry": 0.53,
+      "schema_version": 2,
+      "vertex_global_mm": [
+        0.0,
+        0.0,
+        -5.882352941176499
+      ]
+    },
+    {
+      "artifact_sha256": {
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_0_e_477p334kev/initialize.mac": "b71c4a16749a9719f4712cf78920ab0cffb818b11dfe9f1b7a794098ac06c482",
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_0_e_477p334kev/mono_e.mac": "d01a81020476191ebc259d99af15b8ed8d6980d7055853ddc68298d128da1764",
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_0_e_477p334kev/parameters.json": "be0db61147c6b328e003a7278fd3550b35ea35f6190855a26be4965279f39e34"
+      },
+      "derived_optics": {
+        "base_ptfe_reflectivity_at_420nm": 0.8979689934797294,
+        "dry_reflectivity_at_420nm": 0.53,
+        "dry_surface_mode": "effective_PTFE_surface",
+        "gdls_abs_length_at_420nm": 2340.13,
+        "gdls_attenuation_mode": "scaled_current_spectral",
+        "gdls_full_record_override_loaded": false,
+        "pmt0_efficiency_corr": 1.261,
+        "pmt1_efficiency_corr": 0.946,
+        "pmt_pde_at_420nm": 0.205,
+        "rtv_transmission_at_normal_2mm": 1.0,
+        "stainless_reflectivity_at_420nm": 0.56,
+        "wet_reflectivity_at_420nm": 0.53,
+        "wet_surface_mode": "effective_PTFE_surface"
+      },
+      "direction": "isotropic_4pi_gun2_zero_momentum_vector",
+      "id": "electron_x_0_e_477p334kev",
+      "index": 4,
+      "initializer": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_0_e_477p334kev/initialize.mac",
+      "kinetic_energy_kev": 477.334,
+      "macro": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_0_e_477p334kev/mono_e.mac",
+      "optical_parameters": {
+        "gdls_abs_length_mm": null,
+        "gdls_attenuation_scale": 1.0,
+        "gdls_force_full_record_override": false,
+        "light_yield_ph_per_mev": 8000.0,
+        "pmt0_efficiency_corr": 1.261,
+        "pmt1_efficiency_corr": 0.946,
+        "pmt_pde_scale": 1.0,
+        "ptfe_dry_coverage": 1.0,
+        "ptfe_dry_flat_reflectivity": 0.53,
+        "ptfe_dry_scale": 1.0,
+        "ptfe_wet_coverage": 1.0,
+        "ptfe_wet_flat_reflectivity": 0.53,
+        "ptfe_wet_scale": 1.0,
+        "rtv_abs_length_mm": null,
+        "source_x_mm": 0.0
+      },
+      "parameters_file": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_0_e_477p334kev/parameters.json",
+      "particle": "e-",
+      "pmt_efficiency_corr_id0_id1": [
+        1.261,
+        0.946
+      ],
+      "r_eff_flat_wet_dry": 0.53,
+      "schema_version": 2,
+      "vertex_global_mm": [
+        0.0,
+        0.0,
+        -5.882352941176499
+      ]
+    },
+    {
+      "artifact_sha256": {
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_0_e_502p334kev/initialize.mac": "b71c4a16749a9719f4712cf78920ab0cffb818b11dfe9f1b7a794098ac06c482",
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_0_e_502p334kev/mono_e.mac": "f48d66e1fb5389b1a59cd231e37b30bcc7ca6012aabc3ab8ef05aba09b20e5b7",
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_0_e_502p334kev/parameters.json": "475c2d62a6a91847dec4059bcdb70da9018a170f3942f873a43b1b5d47bf09fe"
+      },
+      "derived_optics": {
+        "base_ptfe_reflectivity_at_420nm": 0.8979689934797294,
+        "dry_reflectivity_at_420nm": 0.53,
+        "dry_surface_mode": "effective_PTFE_surface",
+        "gdls_abs_length_at_420nm": 2340.13,
+        "gdls_attenuation_mode": "scaled_current_spectral",
+        "gdls_full_record_override_loaded": false,
+        "pmt0_efficiency_corr": 1.261,
+        "pmt1_efficiency_corr": 0.946,
+        "pmt_pde_at_420nm": 0.205,
+        "rtv_transmission_at_normal_2mm": 1.0,
+        "stainless_reflectivity_at_420nm": 0.56,
+        "wet_reflectivity_at_420nm": 0.53,
+        "wet_surface_mode": "effective_PTFE_surface"
+      },
+      "direction": "isotropic_4pi_gun2_zero_momentum_vector",
+      "id": "electron_x_0_e_502p334kev",
+      "index": 5,
+      "initializer": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_0_e_502p334kev/initialize.mac",
+      "kinetic_energy_kev": 502.334,
+      "macro": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_0_e_502p334kev/mono_e.mac",
+      "optical_parameters": {
+        "gdls_abs_length_mm": null,
+        "gdls_attenuation_scale": 1.0,
+        "gdls_force_full_record_override": false,
+        "light_yield_ph_per_mev": 8000.0,
+        "pmt0_efficiency_corr": 1.261,
+        "pmt1_efficiency_corr": 0.946,
+        "pmt_pde_scale": 1.0,
+        "ptfe_dry_coverage": 1.0,
+        "ptfe_dry_flat_reflectivity": 0.53,
+        "ptfe_dry_scale": 1.0,
+        "ptfe_wet_coverage": 1.0,
+        "ptfe_wet_flat_reflectivity": 0.53,
+        "ptfe_wet_scale": 1.0,
+        "rtv_abs_length_mm": null,
+        "source_x_mm": 0.0
+      },
+      "parameters_file": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_0_e_502p334kev/parameters.json",
+      "particle": "e-",
+      "pmt_efficiency_corr_id0_id1": [
+        1.261,
+        0.946
+      ],
+      "r_eff_flat_wet_dry": 0.53,
+      "schema_version": 2,
+      "vertex_global_mm": [
+        0.0,
+        0.0,
+        -5.882352941176499
+      ]
+    },
+    {
+      "artifact_sha256": {
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_p400_e_452p334kev/initialize.mac": "b71c4a16749a9719f4712cf78920ab0cffb818b11dfe9f1b7a794098ac06c482",
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_p400_e_452p334kev/mono_e.mac": "72e54e8d700958aa9a0e30ac18b13cbcbe294982b7ba0039a413290da94179b8",
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_p400_e_452p334kev/parameters.json": "07d5cccdf4a4b2cb49020723849dc5c80745b4d16b3cbe46fb250b5034bdfde5"
+      },
+      "derived_optics": {
+        "base_ptfe_reflectivity_at_420nm": 0.8979689934797294,
+        "dry_reflectivity_at_420nm": 0.53,
+        "dry_surface_mode": "effective_PTFE_surface",
+        "gdls_abs_length_at_420nm": 2340.13,
+        "gdls_attenuation_mode": "scaled_current_spectral",
+        "gdls_full_record_override_loaded": false,
+        "pmt0_efficiency_corr": 1.261,
+        "pmt1_efficiency_corr": 0.946,
+        "pmt_pde_at_420nm": 0.205,
+        "rtv_transmission_at_normal_2mm": 1.0,
+        "stainless_reflectivity_at_420nm": 0.56,
+        "wet_reflectivity_at_420nm": 0.53,
+        "wet_surface_mode": "effective_PTFE_surface"
+      },
+      "direction": "isotropic_4pi_gun2_zero_momentum_vector",
+      "id": "electron_x_p400_e_452p334kev",
+      "index": 6,
+      "initializer": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_p400_e_452p334kev/initialize.mac",
+      "kinetic_energy_kev": 452.334,
+      "macro": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_p400_e_452p334kev/mono_e.mac",
+      "optical_parameters": {
+        "gdls_abs_length_mm": null,
+        "gdls_attenuation_scale": 1.0,
+        "gdls_force_full_record_override": false,
+        "light_yield_ph_per_mev": 8000.0,
+        "pmt0_efficiency_corr": 1.261,
+        "pmt1_efficiency_corr": 0.946,
+        "pmt_pde_scale": 1.0,
+        "ptfe_dry_coverage": 1.0,
+        "ptfe_dry_flat_reflectivity": 0.53,
+        "ptfe_dry_scale": 1.0,
+        "ptfe_wet_coverage": 1.0,
+        "ptfe_wet_flat_reflectivity": 0.53,
+        "ptfe_wet_scale": 1.0,
+        "rtv_abs_length_mm": null,
+        "source_x_mm": 400.0
+      },
+      "parameters_file": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_p400_e_452p334kev/parameters.json",
+      "particle": "e-",
+      "pmt_efficiency_corr_id0_id1": [
+        1.261,
+        0.946
+      ],
+      "r_eff_flat_wet_dry": 0.53,
+      "schema_version": 2,
+      "vertex_global_mm": [
+        400.0,
+        0.0,
+        -5.882352941176499
+      ]
+    },
+    {
+      "artifact_sha256": {
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_p400_e_477p334kev/initialize.mac": "b71c4a16749a9719f4712cf78920ab0cffb818b11dfe9f1b7a794098ac06c482",
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_p400_e_477p334kev/mono_e.mac": "60b2887670240446b6882c8add96e9dcdcf4a375324e3108036922d4d1503522",
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_p400_e_477p334kev/parameters.json": "8f146c66e017237c108327a19b870c07d9526db52389674a5d61c29abcdfd9a6"
+      },
+      "derived_optics": {
+        "base_ptfe_reflectivity_at_420nm": 0.8979689934797294,
+        "dry_reflectivity_at_420nm": 0.53,
+        "dry_surface_mode": "effective_PTFE_surface",
+        "gdls_abs_length_at_420nm": 2340.13,
+        "gdls_attenuation_mode": "scaled_current_spectral",
+        "gdls_full_record_override_loaded": false,
+        "pmt0_efficiency_corr": 1.261,
+        "pmt1_efficiency_corr": 0.946,
+        "pmt_pde_at_420nm": 0.205,
+        "rtv_transmission_at_normal_2mm": 1.0,
+        "stainless_reflectivity_at_420nm": 0.56,
+        "wet_reflectivity_at_420nm": 0.53,
+        "wet_surface_mode": "effective_PTFE_surface"
+      },
+      "direction": "isotropic_4pi_gun2_zero_momentum_vector",
+      "id": "electron_x_p400_e_477p334kev",
+      "index": 7,
+      "initializer": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_p400_e_477p334kev/initialize.mac",
+      "kinetic_energy_kev": 477.334,
+      "macro": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_p400_e_477p334kev/mono_e.mac",
+      "optical_parameters": {
+        "gdls_abs_length_mm": null,
+        "gdls_attenuation_scale": 1.0,
+        "gdls_force_full_record_override": false,
+        "light_yield_ph_per_mev": 8000.0,
+        "pmt0_efficiency_corr": 1.261,
+        "pmt1_efficiency_corr": 0.946,
+        "pmt_pde_scale": 1.0,
+        "ptfe_dry_coverage": 1.0,
+        "ptfe_dry_flat_reflectivity": 0.53,
+        "ptfe_dry_scale": 1.0,
+        "ptfe_wet_coverage": 1.0,
+        "ptfe_wet_flat_reflectivity": 0.53,
+        "ptfe_wet_scale": 1.0,
+        "rtv_abs_length_mm": null,
+        "source_x_mm": 400.0
+      },
+      "parameters_file": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_p400_e_477p334kev/parameters.json",
+      "particle": "e-",
+      "pmt_efficiency_corr_id0_id1": [
+        1.261,
+        0.946
+      ],
+      "r_eff_flat_wet_dry": 0.53,
+      "schema_version": 2,
+      "vertex_global_mm": [
+        400.0,
+        0.0,
+        -5.882352941176499
+      ]
+    },
+    {
+      "artifact_sha256": {
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_p400_e_502p334kev/initialize.mac": "b71c4a16749a9719f4712cf78920ab0cffb818b11dfe9f1b7a794098ac06c482",
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_p400_e_502p334kev/mono_e.mac": "c017ab187dd83a9b7f7859dcc691e8f88f632ee7636d38da0ca6105a794d46b9",
+        "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_p400_e_502p334kev/parameters.json": "a7f0d119044db628ee77dbefeed271887b1ba440b4ff7e424d264eb851a0831c"
+      },
+      "derived_optics": {
+        "base_ptfe_reflectivity_at_420nm": 0.8979689934797294,
+        "dry_reflectivity_at_420nm": 0.53,
+        "dry_surface_mode": "effective_PTFE_surface",
+        "gdls_abs_length_at_420nm": 2340.13,
+        "gdls_attenuation_mode": "scaled_current_spectral",
+        "gdls_full_record_override_loaded": false,
+        "pmt0_efficiency_corr": 1.261,
+        "pmt1_efficiency_corr": 0.946,
+        "pmt_pde_at_420nm": 0.205,
+        "rtv_transmission_at_normal_2mm": 1.0,
+        "stainless_reflectivity_at_420nm": 0.56,
+        "wet_reflectivity_at_420nm": 0.53,
+        "wet_surface_mode": "effective_PTFE_surface"
+      },
+      "direction": "isotropic_4pi_gun2_zero_momentum_vector",
+      "id": "electron_x_p400_e_502p334kev",
+      "index": 8,
+      "initializer": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_p400_e_502p334kev/initialize.mac",
+      "kinetic_energy_kev": 502.334,
+      "macro": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_p400_e_502p334kev/mono_e.mac",
+      "optical_parameters": {
+        "gdls_abs_length_mm": null,
+        "gdls_attenuation_scale": 1.0,
+        "gdls_force_full_record_override": false,
+        "light_yield_ph_per_mev": 8000.0,
+        "pmt0_efficiency_corr": 1.261,
+        "pmt1_efficiency_corr": 0.946,
+        "pmt_pde_scale": 1.0,
+        "ptfe_dry_coverage": 1.0,
+        "ptfe_dry_flat_reflectivity": 0.53,
+        "ptfe_dry_scale": 1.0,
+        "ptfe_wet_coverage": 1.0,
+        "ptfe_wet_flat_reflectivity": 0.53,
+        "ptfe_wet_scale": 1.0,
+        "rtv_abs_length_mm": null,
+        "source_x_mm": 400.0
+      },
+      "parameters_file": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/r053/electron_x_p400_e_502p334kev/parameters.json",
+      "particle": "e-",
+      "pmt_efficiency_corr_id0_id1": [
+        1.261,
+        0.946
+      ],
+      "r_eff_flat_wet_dry": 0.53,
+      "schema_version": 2,
+      "vertex_global_mm": [
+        400.0,
+        0.0,
+        -5.882352941176499
+      ]
+    }
+  ],
+  "r_eff_flat_wet_dry": 0.53,
+  "schema_version": 2,
+  "study": "fixed_position_mono_e_energy_resolution",
+  "vertices_global_mm": [
+    [
+      -400.0,
+      0.0,
+      -5.882352941176499
+    ],
+    [
+      0.0,
+      0.0,
+      -5.882352941176499
+    ],
+    [
+      400.0,
+      0.0,
+      -5.882352941176499
+    ]
+  ]
+}

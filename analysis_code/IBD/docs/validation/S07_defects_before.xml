@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="3" skipped="0" tests="3" time="0.779" timestamp="2026-09-12T13:26:53.385491+09:00" hostname="system"><testcase classname="tests.acceptance.test_waveform_integrity" name="test_cache_entry_mapping_must_match_even_when_scalars_identical" time="0.039"><failure message="AssertionError: cache row 1 declares source entry 2, not requested entry 1&#10;assert 'available' == 'mismatch'&#10;  &#10;  - mismatch&#10;  + available">spec = RunSpec(schema_version='1.0.0', version='s06-jobs-1', manifest=DatasetManifest(schema_version='1.0.0', dataset_id='S06...541a0a806d8cf7d3d6daa4bcd78480', 'jobs/worker.py': '4f7247480513f8eb05e92c57cccde3d52f80e60192706338ccc5410e90bc9a93'})
+tmp_path = PosixPath('/tmp/pytest-of-sgwon/pytest-54/test_cache_entry_mapping_must_0')
+
+    def test_cache_entry_mapping_must_match_even_when_scalars_identical(spec,tmp_path):
+        source,ref,artifact=binding(spec,tmp_path)
+        record=RootReader().read_source(spec.manifest,ref)
+        provider=WaveformProvider(lambda sid:record,(source,),make_builder(spec,source).acquisition)
+        provider.register_cache(artifact,(record,),entries=[1],historical_source_sha256=ref.file_sha256)
+        lookup=provider.locate(ref.source_id)
+&gt;       assert lookup.status == "mismatch", "cache row 1 declares source entry 2, not requested entry 1"
+E       AssertionError: cache row 1 declares source entry 2, not requested entry 1
+E       assert 'available' == 'mismatch'
+E         
+E         - mismatch
+E         + available
+
+tests/acceptance/test_waveform_integrity.py:37: AssertionError</failure></testcase><testcase classname="tests.acceptance.test_waveform_integrity" name="test_saved_waveform_binding_checksum_on_cold_detail[changed]" time="0.351"><failure message="Failed: DID NOT RAISE any of (ValueError, OSError)">spec = RunSpec(schema_version='1.0.0', version='s06-jobs-1', manifest=DatasetManifest(schema_version='1.0.0', dataset_id='S06...541a0a806d8cf7d3d6daa4bcd78480', 'jobs/worker.py': '4f7247480513f8eb05e92c57cccde3d52f80e60192706338ccc5410e90bc9a93'})
+tmp_path = PosixPath('/tmp/pytest-of-sgwon/pytest-54/test_saved_waveform_binding_ch0')
+damage = 'changed'
+
+    @pytest.mark.parametrize("damage",("changed","deleted"))
+    def test_saved_waveform_binding_checksum_on_cold_detail(spec,tmp_path,damage):
+        _,ref,artifact=binding(spec,tmp_path)
+        links=WaveformLinks(caches=(WaveformBinding(source=ref,artifact=artifact,row=0),))
+        path=tmp_path/"bindings.json"
+        path.write_text(links.to_json())
+        job=spec.validated_replace(waveform_links=artifact_for(path))
+        out=tmp_path/"result"
+        run_pipeline(job,out)
+        pair=CandidateStore(out/"candidates.sqlite",4).get_rows(0,1)[0]
+        assert pair_details(out,pair.pair_id)[0]["lookup"]["status"] == "available"
+        saved=out/"waveform_links.json"
+        if damage=="changed":
+            saved.write_text(WaveformLinks().to_json())
+        else:
+            saved.unlink()
+&gt;       with pytest.raises((ValueError,OSError)):
+E       Failed: DID NOT RAISE any of (ValueError, OSError)
+
+tests/acceptance/test_waveform_integrity.py:57: Failed</failure></testcase><testcase classname="tests.acceptance.test_waveform_integrity" name="test_saved_waveform_binding_checksum_on_cold_detail[deleted]" time="0.354"><failure message="Failed: DID NOT RAISE any of (ValueError, OSError)">spec = RunSpec(schema_version='1.0.0', version='s06-jobs-1', manifest=DatasetManifest(schema_version='1.0.0', dataset_id='S06...541a0a806d8cf7d3d6daa4bcd78480', 'jobs/worker.py': '4f7247480513f8eb05e92c57cccde3d52f80e60192706338ccc5410e90bc9a93'})
+tmp_path = PosixPath('/tmp/pytest-of-sgwon/pytest-54/test_saved_waveform_binding_ch1')
+damage = 'deleted'
+
+    @pytest.mark.parametrize("damage",("changed","deleted"))
+    def test_saved_waveform_binding_checksum_on_cold_detail(spec,tmp_path,damage):
+        _,ref,artifact=binding(spec,tmp_path)
+        links=WaveformLinks(caches=(WaveformBinding(source=ref,artifact=artifact,row=0),))
+        path=tmp_path/"bindings.json"
+        path.write_text(links.to_json())
+        job=spec.validated_replace(waveform_links=artifact_for(path))
+        out=tmp_path/"result"
+        run_pipeline(job,out)
+        pair=CandidateStore(out/"candidates.sqlite",4).get_rows(0,1)[0]
+        assert pair_details(out,pair.pair_id)[0]["lookup"]["status"] == "available"
+        saved=out/"waveform_links.json"
+        if damage=="changed":
+            saved.write_text(WaveformLinks().to_json())
+        else:
+            saved.unlink()
+&gt;       with pytest.raises((ValueError,OSError)):
+E       Failed: DID NOT RAISE any of (ValueError, OSError)
+
+tests/acceptance/test_waveform_integrity.py:57: Failed</failure></testcase></testsuite></testsuites>

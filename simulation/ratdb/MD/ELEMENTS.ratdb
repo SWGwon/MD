@@ -1,0 +1,22 @@
+{
+name: "ELEMENT",
+index: "Caesium-137",
+valid_begin: [0, 0],
+valid_end: [0, 0],
+
+SYMBOL: "137Cs",
+z: 55,
+a: 137,
+}
+
+{
+name: "ELEMENT",
+index: "Cobalt-60",
+valid_begin: [0, 0],
+valid_end: [0, 0],
+
+SYMBOL: "60Co",
+z: 27,
+a: 60,
+}
+

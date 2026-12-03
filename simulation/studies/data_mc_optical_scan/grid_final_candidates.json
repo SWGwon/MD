@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "description": "High-statistics confirmation of four representative reflectivity/attenuation ridge and control points selected from the 6000-event phase-2 scan.",
+  "include_baseline": false,
+  "base": {
+    "ptfe_wet_scale": 1.0,
+    "ptfe_dry_scale": 1.0,
+    "ptfe_wet_coverage": 1.0,
+    "ptfe_dry_coverage": 1.0,
+    "gdls_abs_length_mm": null,
+    "light_yield_ph_per_mev": 8000.0,
+    "pmt_pde_scale": 1.0,
+    "rtv_abs_length_mm": null,
+    "source_x_mm": 0.0
+  },
+  "explicit_points": [
+    {
+      "id": "ridge_balanced_r056_l2",
+      "parameters": {
+        "ptfe_wet_flat_reflectivity": 0.56,
+        "ptfe_dry_flat_reflectivity": 0.56,
+        "gdls_attenuation_scale": 2.0
+      }
+    },
+    {
+      "id": "nominal_anchor_r060_l1",
+      "parameters": {
+        "ptfe_wet_flat_reflectivity": 0.60,
+        "ptfe_dry_flat_reflectivity": 0.60,
+        "gdls_attenuation_scale": 1.0
+      }
+    },
+    {
+      "id": "shape_ranked_r062_l2",
+      "parameters": {
+        "ptfe_wet_flat_reflectivity": 0.62,
+        "ptfe_dry_flat_reflectivity": 0.62,
+        "gdls_attenuation_scale": 2.0
+      }
+    },
+    {
+      "id": "short_length_high_r_r068_l0p25",
+      "parameters": {
+        "ptfe_wet_flat_reflectivity": 0.68,
+        "ptfe_dry_flat_reflectivity": 0.68,
+        "gdls_attenuation_scale": 0.25
+      }
+    }
+  ]
+}

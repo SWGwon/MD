@@ -1,0 +1,5 @@
+# Baseline rectangular MD geometry (ratdb/MD/MD.geo, full fill), unchanged.
+/control/getEnv MD_RATPAC_PROJECT_ROOT
+/rat/db/load {MD_RATPAC_PROJECT_ROOT}/simulation/ratdb/MD
+/rat/db/set DETECTOR geo_file "{MD_RATPAC_PROJECT_ROOT}/simulation/ratdb/MD/MD.geo"
+/run/initialize

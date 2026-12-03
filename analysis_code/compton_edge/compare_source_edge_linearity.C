@@ -60,11 +60,11 @@ double ratio_error(double numerator, double numeratorError,
 }  // namespace source_edge_compare
 
 void compare_source_edge_linearity(
-        const char *csWithoutSummary = "results/optical_gel_comparison/Cs137_without_gel_total_40_180_compton_edge_fit.txt",
-        const char *csWithSummary = "results/optical_gel_comparison/Cs137_with_gel_total_85_385_compton_edge_fit.txt",
-        const char *coWithoutSummary = "results/optical_gel_comparison/Co60_without_gel_total_100_400_compton_edge_fit.txt",
-        const char *coWithSummary = "results/optical_gel_comparison/Co60_with_gel_total_250_1000_compton_edge_fit.txt",
-        const char *outPrefix = "results/optical_gel_comparison/Cs137_Co60_edge_linearity") {
+        const char *csWithoutSummary = "../../results/compton_edge/optical_gel_comparison/Cs137_without_gel_total_40_180_compton_edge_fit.txt",
+        const char *csWithSummary = "../../results/compton_edge/optical_gel_comparison/Cs137_with_gel_total_85_385_compton_edge_fit.txt",
+        const char *coWithoutSummary = "../../results/compton_edge/optical_gel_comparison/Co60_without_gel_total_100_400_compton_edge_fit.txt",
+        const char *coWithSummary = "../../results/compton_edge/optical_gel_comparison/Co60_with_gel_total_250_1000_compton_edge_fit.txt",
+        const char *outPrefix = "../../results/compton_edge/optical_gel_comparison/Cs137_Co60_edge_linearity") {
     using namespace source_edge_compare;
     gStyle->SetOptStat(0);
 

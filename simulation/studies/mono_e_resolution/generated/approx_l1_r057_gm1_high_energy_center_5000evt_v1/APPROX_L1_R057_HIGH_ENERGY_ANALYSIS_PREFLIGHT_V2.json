@@ -1,0 +1,433 @@
+{
+  "analysis_output": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260825_approx_l1_r057_gm1_high_energy_center_resolution_v1",
+  "analysis_output_absent": true,
+  "approved_run_dir": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260825_approx_l1_r057_gm1_high_energy_center_5000evt_seed1",
+  "design": {
+    "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/design.json",
+    "sha256": "c56657651d640e0343eec8f61c94e79d12d92e7d9ede6931e8b0b7de5cd519cb",
+    "size": 50884
+  },
+  "dry_manifest": {
+    "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/dry_manifests/seed1_run_manifest.json",
+    "sha256": "10f9590cc53e4fb9b0012b231a4b6abef6afabe164f07e7b302fcbcd15313b62",
+    "size": 12453
+  },
+  "immutable_input_snapshot": {
+    "/home/sgwon/MD/results/simulation/mono_e_resolution/20260824_conditional_l2_r056_gm1_high_energy_center_resolution_v1/HIGH_ENERGY_CENTER_RESOLUTION.json": {
+      "path": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260824_conditional_l2_r056_gm1_high_energy_center_resolution_v1/HIGH_ENERGY_CENTER_RESOLUTION.json",
+      "sha256": "3a7c8869cae635315f1862f0f68eff88576cc598af32af1c264e4fe2e16c26fe",
+      "size": 48748
+    },
+    "/home/sgwon/MD/simulation/ratdb/MD/ELEMENTS.ratdb": {
+      "path": "/home/sgwon/MD/simulation/ratdb/MD/ELEMENTS.ratdb",
+      "sha256": "dfb7b57e08f1de75ae5b81e9c87b3ed2329a8bb2f071818035e3e0e41cbd6244",
+      "size": 230
+    },
+    "/home/sgwon/MD/simulation/ratdb/MD/MATERIALS.ratdb": {
+      "path": "/home/sgwon/MD/simulation/ratdb/MD/MATERIALS.ratdb",
+      "sha256": "027509003801d9377746c70353d0151323550dac08a0c58891b2ee6f18914faa",
+      "size": 8585
+    },
+    "/home/sgwon/MD/simulation/ratdb/MD/MD.geo": {
+      "path": "/home/sgwon/MD/simulation/ratdb/MD/MD.geo",
+      "sha256": "5143ddf855af150120fbbc12d6ea0b14108b1ba16eb90dc6e49c4d4a4768f3dc",
+      "size": 9533
+    },
+    "/home/sgwon/MD/simulation/ratdb/MD/OPTICS.ratdb": {
+      "path": "/home/sgwon/MD/simulation/ratdb/MD/OPTICS.ratdb",
+      "sha256": "a9a488330f07532f18bf3f1506b3e755cb03e68610e7b77aef758a125c456f39",
+      "size": 64300
+    },
+    "/home/sgwon/MD/simulation/ratdb/MD/PMT.ratdb": {
+      "path": "/home/sgwon/MD/simulation/ratdb/MD/PMT.ratdb",
+      "sha256": "799953b39d65c37eb15e173fb10a9710bb32454861a94f352255b1d4e38f5984",
+      "size": 4103
+    },
+    "/home/sgwon/MD/simulation/ratdb/MD/PMTINFO.ratdb": {
+      "path": "/home/sgwon/MD/simulation/ratdb/MD/PMTINFO.ratdb",
+      "sha256": "a865280ac4db162e9197d37463d8565f1d6aa74748c0001833fd6fd0f74c6e9f",
+      "size": 3012
+    },
+    "/home/sgwon/MD/simulation/ratdb/MD/PROVENANCE.md": {
+      "path": "/home/sgwon/MD/simulation/ratdb/MD/PROVENANCE.md",
+      "sha256": "a0c22e02463ab0342365290e830647f1dcb6e1dd6b85427355462c695e732ff8",
+      "size": 11039
+    },
+    "/home/sgwon/MD/simulation/ratdb/MD/SHAPES.ratdb": {
+      "path": "/home/sgwon/MD/simulation/ratdb/MD/SHAPES.ratdb",
+      "sha256": "d0e20832869b6368667dda9905573a0378cb0657b74b3ea40ab04ad76141ea63",
+      "size": 13595
+    },
+    "/home/sgwon/MD/simulation/studies/data_mc_optical_scan/optical_scan.py": {
+      "path": "/home/sgwon/MD/simulation/studies/data_mc_optical_scan/optical_scan.py",
+      "sha256": "3fb5be6feca8c582af28d0cac221f7cccdba2d3b9e34e061c8b3df21c5cf7db3",
+      "size": 60450
+    },
+    "/home/sgwon/MD/simulation/studies/data_mc_optical_scan/scan_surfaces.ratdb": {
+      "path": "/home/sgwon/MD/simulation/studies/data_mc_optical_scan/scan_surfaces.ratdb",
+      "sha256": "e10a3a87b10300ccc44f44db34710e9b522c19c046c670e713841ba2ef436f03",
+      "size": 1852
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/APPROX_L1_R057_HIGH_ENERGY_PROTOCOL.md": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/APPROX_L1_R057_HIGH_ENERGY_PROTOCOL.md",
+      "sha256": "20f92417ceaa29fa604ac0e372169c635ef01ef44fa3b66ccbc80b6a9a1f8839",
+      "size": 2472
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/analyze_approx_l1_r057_high_energy.cpp": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/analyze_approx_l1_r057_high_energy.cpp",
+      "sha256": "6571bb66c4f06164165e51ab147ea24cb07e8a936607940b3fc480b3fc822867",
+      "size": 22408
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/analyze_mono_e_response.cpp": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/analyze_mono_e_response.cpp",
+      "sha256": "4574df41a85b4114ccc67fc69a4b4c3fb49a75beafc124c5bf3f8a372f342474",
+      "size": 55912
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/approx_l1_r057_high_energy_pilot.py": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/approx_l1_r057_high_energy_pilot.py",
+      "sha256": "ad1991cb3fc4ce9463243261ceac87141c1d6ee4a699f7c374f903af429bde62",
+      "size": 19377
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/execute_approx_l1_r057_high_energy_pilot.py": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/execute_approx_l1_r057_high_energy_pilot.py",
+      "sha256": "8af0e9a276a96722371aaa26ac2ffeebdab81047e9b943a135fd8ea0a9fcb01c",
+      "size": 5796
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/PRE_RAT_HOLD.json": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/PRE_RAT_HOLD.json",
+      "sha256": "42196f8c49bb468fa16e548091b56a6def074c2640fc59ea94729b8c2850a9aa",
+      "size": 1883
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/design.json": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/design.json",
+      "sha256": "c56657651d640e0343eec8f61c94e79d12d92e7d9ede6931e8b0b7de5cd519cb",
+      "size": 50884
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/dry_manifests/seed1_run_manifest.json": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/dry_manifests/seed1_run_manifest.json",
+      "sha256": "10f9590cc53e4fb9b0012b231a4b6abef6afabe164f07e7b302fcbcd15313b62",
+      "size": 12453
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_1000kev/initialize.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_1000kev/initialize.mac",
+      "sha256": "d83adec519ca51ddb9a8465a3c004c2dcb63d6de2efaa02ac082efd46c8647c0",
+      "size": 3455
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_1000kev/mono_e.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_1000kev/mono_e.mac",
+      "sha256": "2d3b0c9f80adf97963979983097c9155c4295813fdcb08120d8e4aaee61eabf0",
+      "size": 645
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_1000kev/parameters.json": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_1000kev/parameters.json",
+      "sha256": "792bd311aaded035bef4049d1e69420330ac86321c569ee0ef85eab4113a8c2c",
+      "size": 2835
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_1050kev/initialize.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_1050kev/initialize.mac",
+      "sha256": "d83adec519ca51ddb9a8465a3c004c2dcb63d6de2efaa02ac082efd46c8647c0",
+      "size": 3455
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_1050kev/mono_e.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_1050kev/mono_e.mac",
+      "sha256": "cfc711ef878c3ce55e423f7874aa4c03f136b41d695e951fadda2b31beb41b0e",
+      "size": 651
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_1050kev/parameters.json": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_1050kev/parameters.json",
+      "sha256": "2508d4d750608383a2f135e13be910ca7191eef75656f5f4c6e6117dfacb93c7",
+      "size": 2835
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_1900kev/initialize.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_1900kev/initialize.mac",
+      "sha256": "d83adec519ca51ddb9a8465a3c004c2dcb63d6de2efaa02ac082efd46c8647c0",
+      "size": 3455
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_1900kev/mono_e.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_1900kev/mono_e.mac",
+      "sha256": "db39055f6bd426a6de5b0f46e8fd0cf5b9e503e0f1c8ed893386f35af96a8e86",
+      "size": 649
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_1900kev/parameters.json": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_1900kev/parameters.json",
+      "sha256": "5bbf57d0a6af9f6fc229e90ebe47981cea53e32752dcf5d81efd3507deef22e7",
+      "size": 2835
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_2000kev/initialize.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_2000kev/initialize.mac",
+      "sha256": "d83adec519ca51ddb9a8465a3c004c2dcb63d6de2efaa02ac082efd46c8647c0",
+      "size": 3455
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_2000kev/mono_e.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_2000kev/mono_e.mac",
+      "sha256": "14703bfd0d48966f8b12c6c9dde99d76aa43da39bb10872b75ffe31b570c7b7a",
+      "size": 645
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_2000kev/parameters.json": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_2000kev/parameters.json",
+      "sha256": "b8050e4fdec090d565219b55f526af00bf6335fbeb1934cc4a49a65d5f825287",
+      "size": 2835
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_2100kev/initialize.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_2100kev/initialize.mac",
+      "sha256": "d83adec519ca51ddb9a8465a3c004c2dcb63d6de2efaa02ac082efd46c8647c0",
+      "size": 3455
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_2100kev/mono_e.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_2100kev/mono_e.mac",
+      "sha256": "7b22c69fdfb4acb398610ce338da9fa0480e59a589d83605f30fd4a84072d32d",
+      "size": 649
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_2100kev/parameters.json": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_2100kev/parameters.json",
+      "sha256": "cfb41be233e7ffa517644ae4b79205dc9c4fa56289b5b0f6a8ee7d3fa9fc73a0",
+      "size": 2835
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_3800kev/initialize.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_3800kev/initialize.mac",
+      "sha256": "d83adec519ca51ddb9a8465a3c004c2dcb63d6de2efaa02ac082efd46c8647c0",
+      "size": 3455
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_3800kev/mono_e.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_3800kev/mono_e.mac",
+      "sha256": "070618a8213e7752fea0641b0eca7d119c6fd21ae5b22f59cd0020f4e2466c9f",
+      "size": 649
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_3800kev/parameters.json": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_3800kev/parameters.json",
+      "sha256": "76f66d65098794e8458cd0b9b370366210d9e1b7bd4ab0533f4a5173be97da73",
+      "size": 2835
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_4000kev/initialize.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_4000kev/initialize.mac",
+      "sha256": "d83adec519ca51ddb9a8465a3c004c2dcb63d6de2efaa02ac082efd46c8647c0",
+      "size": 3455
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_4000kev/mono_e.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_4000kev/mono_e.mac",
+      "sha256": "3983defb2e02df56765ae39bd04d3c254f9e7c9edc219a323f3abc80430d2975",
+      "size": 645
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_4000kev/parameters.json": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_4000kev/parameters.json",
+      "sha256": "cedfd64166490ac73c1ea5030bb12d6569895f38bf408fa1f812f7d5f963de94",
+      "size": 2835
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_4200kev/initialize.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_4200kev/initialize.mac",
+      "sha256": "d83adec519ca51ddb9a8465a3c004c2dcb63d6de2efaa02ac082efd46c8647c0",
+      "size": 3455
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_4200kev/mono_e.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_4200kev/mono_e.mac",
+      "sha256": "45fd184e1d202a7980079bb0dfd3a00ae54da4436710ab79fda97eadf4667a0c",
+      "size": 649
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_4200kev/parameters.json": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_4200kev/parameters.json",
+      "sha256": "96982109e6a5fbd220ae7f4c4059f985c968cce05a78889ceece9ed5dbd73137",
+      "size": 2835
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_7600kev/initialize.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_7600kev/initialize.mac",
+      "sha256": "d83adec519ca51ddb9a8465a3c004c2dcb63d6de2efaa02ac082efd46c8647c0",
+      "size": 3455
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_7600kev/mono_e.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_7600kev/mono_e.mac",
+      "sha256": "0403f6c4daff8cee1d5aff1528c6c1ede3ba75fa7a060e7947a0d7601423bf00",
+      "size": 649
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_7600kev/parameters.json": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_7600kev/parameters.json",
+      "sha256": "5ec680aaadacba7c3be8a8f076799d13ea36ed320f214a6e392e82e665687bba",
+      "size": 2835
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_8000kev/initialize.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_8000kev/initialize.mac",
+      "sha256": "d83adec519ca51ddb9a8465a3c004c2dcb63d6de2efaa02ac082efd46c8647c0",
+      "size": 3455
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_8000kev/mono_e.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_8000kev/mono_e.mac",
+      "sha256": "7999f7bbc901dff26d99625921b6660a40e210fb3db82c260732ce2aca4fdd97",
+      "size": 645
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_8000kev/parameters.json": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_8000kev/parameters.json",
+      "sha256": "d704f00641a6711d94263487c3ca68c215642128c3c373f2c5a46e2ccd02d2ef",
+      "size": 2836
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_8400kev/initialize.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_8400kev/initialize.mac",
+      "sha256": "d83adec519ca51ddb9a8465a3c004c2dcb63d6de2efaa02ac082efd46c8647c0",
+      "size": 3455
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_8400kev/mono_e.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_8400kev/mono_e.mac",
+      "sha256": "5a3759e6ad2d801820f80219bd9383e107789e01157f28ca13e8af98e3026bb0",
+      "size": 649
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_8400kev/parameters.json": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_8400kev/parameters.json",
+      "sha256": "9da8b3b52388bc7f20130f684d4f91922eff1e75c0bfc3ec28f2bf9e4775d421",
+      "size": 2836
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_950kev/initialize.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_950kev/initialize.mac",
+      "sha256": "d83adec519ca51ddb9a8465a3c004c2dcb63d6de2efaa02ac082efd46c8647c0",
+      "size": 3455
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_950kev/mono_e.mac": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_950kev/mono_e.mac",
+      "sha256": "f82bdce21616d9937aef3adb734e590675f23609614f395708068f8d3f1e188f",
+      "size": 650
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_950kev/parameters.json": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/electron_x_0_e_950kev/parameters.json",
+      "sha256": "2a9a5156f33aa00a798c3aa33661858c68fefed67f174d4ce379f1f4709c3229",
+      "size": 2830
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/mono_e_study.py": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/mono_e_study.py",
+      "sha256": "cda4fcd9ac6bf2385ef4d464c8e59e0c3d2581c3f7ab8dd3c4529c66337fb3b7",
+      "size": 68410
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/plot_approx_l1_r057_high_energy.cpp": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/plot_approx_l1_r057_high_energy.cpp",
+      "sha256": "5adf23c446ee2da6f4fbba23816493f7806fa363ae0bdfd056d6ada6b8066796",
+      "size": 7888
+    },
+    "/home/sgwon/MD/simulation/studies/mono_e_resolution/run_approx_l1_r057_high_energy.py": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/run_approx_l1_r057_high_energy.py",
+      "sha256": "ff3fee57e1f23f403704a59c487a949ec8556996303069f4772cfcafa00dfdd8",
+      "size": 52169
+    }
+  },
+  "output_paths_unique": 12,
+  "physics_tree_or_branch_opened": false,
+  "pre_rat_audit": {
+    "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/PRE_RAT_HOLD.json",
+    "sha256": "42196f8c49bb468fa16e548091b56a6def074c2640fc59ea94729b8c2850a9aa",
+    "size": 1883
+  },
+  "pre_rat_root0_evidence": {
+    "dry_manifest_sha256": "10f9590cc53e4fb9b0012b231a4b6abef6afabe164f07e7b302fcbcd15313b62",
+    "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/PRE_RAT_HOLD.json",
+    "recorded_root_file_count": 0,
+    "sha256": "42196f8c49bb468fa16e548091b56a6def074c2640fc59ea94729b8c2850a9aa",
+    "size": 1883
+  },
+  "rat_state_at_analysis_freeze_metadata_only": {
+    "all_root_path_count_metadata_only": 33,
+    "declared_final_root_paths_present": 9,
+    "note": "RAT generation had started before this V2 analysis preflight; only file paths/status/counts were observed. Partial worker/final ROOT bytes were not opened or hash-pinned.",
+    "observed_live_manifest_path": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260825_approx_l1_r057_gm1_high_energy_center_5000evt_seed1/run_manifest.json",
+    "observed_live_manifest_status": "running_consume_only_QA_released",
+    "observed_run_status_counts": {
+      "complete": 9,
+      "pending": 2,
+      "running": 1
+    },
+    "partial_root_hashes_recorded": false,
+    "physics_tree_or_branch_opened_by_analysis": false,
+    "root_files_present": true
+  },
+  "schema_version": 2,
+  "source_hashes": {
+    "analysis_backend": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/analyze_approx_l1_r057_high_energy.cpp",
+      "sha256": "6571bb66c4f06164165e51ab147ea24cb07e8a936607940b3fc480b3fc822867",
+      "size": 22408
+    },
+    "analysis_wrapper": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/run_approx_l1_r057_high_energy.py",
+      "sha256": "ff3fee57e1f23f403704a59c487a949ec8556996303069f4772cfcafa00dfdd8",
+      "size": 52169
+    },
+    "consume_only_executor": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/execute_approx_l1_r057_high_energy_pilot.py",
+      "sha256": "8af0e9a276a96722371aaa26ac2ffeebdab81047e9b943a135fd8ea0a9fcb01c",
+      "size": 5796
+    },
+    "frozen_base_analyzer": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/analyze_mono_e_response.cpp",
+      "sha256": "4574df41a85b4114ccc67fc69a4b4c3fb49a75beafc124c5bf3f8a372f342474",
+      "size": 55912
+    },
+    "plotter": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/plot_approx_l1_r057_high_energy.cpp",
+      "sha256": "5adf23c446ee2da6f4fbba23816493f7806fa363ae0bdfd056d6ada6b8066796",
+      "size": 7888
+    },
+    "protocol": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/APPROX_L1_R057_HIGH_ENERGY_PROTOCOL.md",
+      "sha256": "20f92417ceaa29fa604ac0e372169c635ef01ef44fa3b66ccbc80b6a9a1f8839",
+      "size": 2472
+    },
+    "simulation_driver": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/approx_l1_r057_high_energy_pilot.py",
+      "sha256": "ad1991cb3fc4ce9463243261ceac87141c1d6ee4a699f7c374f903af429bde62",
+      "size": 19377
+    }
+  },
+  "statistical_contract": {
+    "all_event_response": "diagnostic only; never substituted for truth-contained primary",
+    "central68_diagnostic": {
+      "definition": "type-7 half-width (q84-q16)/2 divided by E times own slope",
+      "probabilities": [
+        0.15865525393145707,
+        0.8413447460685429
+      ]
+    },
+    "computability_gates": {
+      "contained_events_per_node_minimum": 1000,
+      "fresh_process_byte_replay": true,
+      "positive_own_slopes": true,
+      "strict_branch_event_mcke_and_overshoot_accounting": true
+    },
+    "containment": "fraction plus exact two-sided Clopper-Pearson 95%; no pass threshold",
+    "estimand": "truth-contained center mono-electron integer-PE RMS sigma_E/E, conditional on Lscale=1,R_eff=.57,GM1,a=0",
+    "event_bootstrap": {
+      "independent_multinomial_histograms": 12,
+      "replicates": 1000,
+      "reported_interval": "type-7 q16/q84 propagation; not calibrated CI",
+      "required_successful": 1000,
+      "seed": 2026082501
+    },
+    "events_per_node": 5000,
+    "experimental_data_used": false,
+    "freeze_timing": "design/dry/ROOT0 audit frozen before RAT; analysis method/source and V2 preflight frozen after RAT start but before any analysis physics-branch read",
+    "interpretation": "approximate single-seed MC pilot only; not measured Data, not a final detector resolution, and not a rescue or relaxation of the prior strict L2/R=.56 failure",
+    "local_slope": "(mean_NPE(1.05E)-mean_NPE(.95E))/(.10E)",
+    "measured_points": 0,
+    "nodes": 12,
+    "not_performed": [
+      "seed homogeneity",
+      "seed pooling",
+      "seed closure",
+      "systematic uncertainty",
+      "containment-performance gate",
+      "curvature gate",
+      "Data comparison"
+    ],
+    "plot": "four open truth-contained RMS markers, one solid eye-guide, event-bootstrap q16/q84 bars",
+    "primary": "population RMS at nominal energy divided by E times own local slope",
+    "response_transfer": {
+      "a": 0.0,
+      "gain": 1.0,
+      "raw_a_propagation": false
+    },
+    "single_seed": true,
+    "status": "approximate_unvalidated_single_seed",
+    "truth_containment": "finite scintEdep and abs(scintEdep-Ekin/1000)<=.001 MeV; zero-PE events retained"
+  },
+  "status": "green_analysis_contract_frozen_before_physics_inspection_after_rat_start",
+  "study": "approximate_l1_r057_high_energy_analysis_preflight",
+  "superseded_uncreated_root0_analysis_preflight": {
+    "exists": false,
+    "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/APPROX_L1_R057_HIGH_ENERGY_ANALYSIS_PREFLIGHT.json",
+    "reason": "RAT generation began before analysis source audit completed"
+  },
+  "worker_seeds_unique": 288
+}

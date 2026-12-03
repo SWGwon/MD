@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="2" time="0.035" timestamp="2026-09-12T13:42:18.673954+09:00" hostname="system"><testcase classname="tests.acceptance.test_control_semantics" name="test_reverse_range_failure_matches_saved_source_role[22-22-8]" time="0.007"><failure message="assert [16] == [8]&#10;  &#10;  At index 0 diff: 16 != 8&#10;  Use -v to get more diff">early_q = 22, late_q = 22, expected = 8
+
+    @pytest.mark.parametrize("early_q,late_q,expected", [(22, 22, 8), (12, 12, 16)])
+    def test_reverse_range_failure_matches_saved_source_role(early_q, late_q, expected):
+        raw = fixture([event(0, q=0), event(400, q=early_q), event(440, q=late_q), event(8000, q=0)])
+        cfg = config()
+        prepared = prepare_batch(raw, cfg, FeatureBuilder(acquisition()), scalar_dependency_hash="b" * 64)
+        result = analyze_segment(
+            prepared_columns(prepared), raw.segment, cfg,
+            BackgroundConfig(shifts_ns=(256,), block_ns=8000, bootstrap_replicates=100),
+        )
+        row = result.tables["reverse"]
+        assert row["prompt_entry"].tolist() == [2]
+        assert row["delayed_entry"].tolist() == [1]
+        # prompt=[10,20), delayed=[15,30): late 22 fails PROMPT only;
+        # early 12 fails DELAYED only. Chronological index names cannot swap these.
+&gt;       assert row["base_failed_mask"].tolist() == [expected]
+E       assert [16] == [8]
+E         
+E         At index 0 diff: 16 != 8
+E         Use -v to get more diff
+
+tests/acceptance/test_control_semantics.py:27: AssertionError</failure></testcase><testcase classname="tests.acceptance.test_control_semantics" name="test_reverse_range_failure_matches_saved_source_role[12-12-16]" time="0.003"><failure message="assert [8] == [16]&#10;  &#10;  At index 0 diff: 8 != 16&#10;  Use -v to get more diff">early_q = 12, late_q = 12, expected = 16
+
+    @pytest.mark.parametrize("early_q,late_q,expected", [(22, 22, 8), (12, 12, 16)])
+    def test_reverse_range_failure_matches_saved_source_role(early_q, late_q, expected):
+        raw = fixture([event(0, q=0), event(400, q=early_q), event(440, q=late_q), event(8000, q=0)])
+        cfg = config()
+        prepared = prepare_batch(raw, cfg, FeatureBuilder(acquisition()), scalar_dependency_hash="b" * 64)
+        result = analyze_segment(
+            prepared_columns(prepared), raw.segment, cfg,
+            BackgroundConfig(shifts_ns=(256,), block_ns=8000, bootstrap_replicates=100),
+        )
+        row = result.tables["reverse"]
+        assert row["prompt_entry"].tolist() == [2]
+        assert row["delayed_entry"].tolist() == [1]
+        # prompt=[10,20), delayed=[15,30): late 22 fails PROMPT only;
+        # early 12 fails DELAYED only. Chronological index names cannot swap these.
+&gt;       assert row["base_failed_mask"].tolist() == [expected]
+E       assert [8] == [16]
+E         
+E         At index 0 diff: 8 != 16
+E         Use -v to get more diff
+
+tests/acceptance/test_control_semantics.py:27: AssertionError</failure></testcase></testsuite></testsuites>

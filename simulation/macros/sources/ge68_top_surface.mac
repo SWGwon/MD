@@ -1,0 +1,37 @@
+# Ge-68/Ga-68 equilibrium calibration source on the detector's upper surface.
+#
+# Geometry coordinates are global: x is the detector long axis and z is
+# physical vertical. The stainless vessel's outer top face is z = +87.0 mm.
+# The point source is centered at x = y = 0 and offset 0.1 mm into the air to
+# avoid placing a Geant4 primary exactly on a volume boundary.
+#
+# A mature Ge-68 source is used through its equilibrium Ga-68 daughter. One
+# event is one Ga-68 decay sampled by Geant4 RadioactiveDecay, including its
+# beta-plus/EC branching, positron spectrum, annihilation in transport, and
+# nuclear de-excitation. The Ga-68 mean lifetime is replaced by 1 ps so each
+# independent calibration decay starts at event time zero. This intentionally
+# omits the separate low-energy Ge-68 electron-capture event and the physical
+# delay between parent and daughter decays. No source capsule or capsule
+# self-attenuation is modeled. In this bare-air model, a positron can travel
+# away from the nominal source point before annihilating; add the real source
+# pellet/capsule geometry before using the 511 keV response quantitatively.
+#
+# Do not add /run/beamOn; simulation/run.sh appends the worker event count.
+
+/control/getEnv MD_RATPAC_PROJECT_ROOT
+/control/execute {MD_RATPAC_PROJECT_ROOT}/simulation/macros/md_detector.mac
+
+/rat/proc splitevdaq
+/rat/proc count
+/rat/procset update 100
+/rat/proclast outntuple
+
+/generator/clear
+/generator/add combo gun:point:poisson
+/generator/vtx/set Ga68 0.0 0.0 0.0 0.0
+/generator/pos/set 0.0 0.0 87.1
+
+# vtx/set above must create the dynamic ion before it can be selected here.
+/particle/select Ga68
+/particle/property/lifetime 0.001 ns
+/particle/property/stable false

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "description": "Cs-137 center/+-400 mm common-template calibration grid. Only the tied wet/dry effective PTFE reflectivity and source x are scanned; the previously determined PMT response corrections and every other optical input are fixed.",
+  "include_baseline": false,
+  "base": {
+    "ptfe_wet_scale": 1.0,
+    "ptfe_dry_scale": 1.0,
+    "ptfe_wet_coverage": 1.0,
+    "ptfe_dry_coverage": 1.0,
+    "ptfe_wet_flat_reflectivity": 0.60,
+    "ptfe_dry_flat_reflectivity": 0.60,
+    "gdls_attenuation_scale": 1.0,
+    "gdls_abs_length_mm": null,
+    "light_yield_ph_per_mev": 8000.0,
+    "pmt_pde_scale": 1.0,
+    "pmt0_efficiency_corr": 1.261,
+    "pmt1_efficiency_corr": 0.946,
+    "rtv_abs_length_mm": null
+  },
+  "matrix": {
+    "ptfe_common_flat_reflectivity": [0.40, 0.45, 0.50, 0.55, 0.60, 0.65],
+    "source_x_mm": [-400.0, 0.0, 400.0]
+  }
+}

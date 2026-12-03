@@ -1,0 +1,165 @@
+{
+  "analysis_output": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260824_conditional_l2_r056_gm1_high_energy_center_resolution_v1",
+  "analysis_output_absent": true,
+  "approved_runs": {
+    "seed1": {
+      "base_seed": 1308240001,
+      "events_per_point": 20000,
+      "expected_points": 12,
+      "jobs": 24,
+      "output_dir": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260824_conditional_l2_r056_gm1_high_energy_center_20000evt_seed1",
+      "root_count_at_preflight": 0
+    },
+    "seed2": {
+      "base_seed": 1508240001,
+      "events_per_point": 20000,
+      "expected_points": 12,
+      "jobs": 24,
+      "output_dir": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260824_conditional_l2_r056_gm1_high_energy_center_20000evt_seed2",
+      "root_count_at_preflight": 0
+    }
+  },
+  "design": {
+    "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/conditional_l2_r056_gm1_high_energy_center_schema4_v2/design.json",
+    "sha256": "710df5ed5c2ed54f16bb7cc4a4ab0c5f03a0e055cdca7c2b4d7a82a2ca12cca1"
+  },
+  "diagnostic_477": {
+    "path": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260820_conditional_l2_r056_gm1_exactcs_truth_contained_abs1kev_energy/CONTAINED_ENERGY_RESOLUTION_SUMMARY.json",
+    "sha256": "44ef11a7bc389983681564f0cadec7e301a135319508f03fb2a6faf24b6e5199"
+  },
+  "dry_manifests": {
+    "seed1": {
+      "all_status_dry_run": true,
+      "base_seed": 1308240001,
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/conditional_l2_r056_gm1_high_energy_center_schema4_v2/dry_manifests/seed1_run_manifest.json",
+      "rows": 12,
+      "sha256": "8293bfa16c93a3fe309a7b023e29c91137b29009cb00e5ed999f86f9f5766edf"
+    },
+    "seed2": {
+      "all_status_dry_run": true,
+      "base_seed": 1508240001,
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/conditional_l2_r056_gm1_high_energy_center_schema4_v2/dry_manifests/seed2_run_manifest.json",
+      "rows": 12,
+      "sha256": "ccc1a5b4de8b0d3d791b7e264ce1e26f6b99e36edd24489a6793f83ded4bd694"
+    }
+  },
+  "global_seed_and_output_audit": {
+    "global_collisions": 0,
+    "other_nondry_run_manifests_scanned": 55,
+    "output_paths_unique": 24,
+    "worker_seeds_unique": 576
+  },
+  "raw_a": {
+    "count": 500,
+    "ordered": true,
+    "path": "/home/sgwon/MD/analysis_code/data_mc_template_fit/results/20260820_cs137_l2_pooled200k_common_w0_alpha0988_fixed_r056_bootstrap500_b26/bootstrap_r_extra_fixed_R_eff.txt",
+    "sha256": "aaee5cd1d04b4420873906c623fbf84c7c0b25ecb1fb7adac55df6a9acac8a57"
+  },
+  "root_counts": {
+    "seed1": 0,
+    "seed2": 0
+  },
+  "root_file_count": 0,
+  "root_files_present": false,
+  "schema_version": 1,
+  "source_hashes": {
+    "analysis_backend": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/analyze_high_energy_center_resolution.cpp",
+      "sha256": "95b27d698f170ec28dca56aa7216c8f464e6ca0615e186b6d0035dc91f6f0f9d"
+    },
+    "analysis_wrapper": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/run_high_energy_center_resolution.py",
+      "sha256": "95ec4cf4190d08f956351e4aae16c3b2098398deca9da2c2d2a7d0492f3d5097"
+    },
+    "frozen_base_analyzer": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/analyze_mono_e_response.cpp",
+      "sha256": "4574df41a85b4114ccc67fc69a4b4c3fb49a75beafc124c5bf3f8a372f342474"
+    },
+    "plotter": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/plot_high_energy_center_resolution.cpp",
+      "sha256": "d8607d1a6568bc92ee327193268997b2921f681b0f20ce46985f94d2a00723d9"
+    },
+    "simulation_driver": {
+      "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/high_energy_mono_e_study.py",
+      "sha256": "f0bb5e489489afbad0fcb71e6aacecb742c0322b70ddab2e73ac921ebf4d9a2c"
+    }
+  },
+  "statistical_contract": {
+    "central68": {
+      "definition": "half width of q84-q16 divided by E times local slope",
+      "type7_probabilities": [
+        0.15865525393145707,
+        0.8413447460685429
+      ]
+    },
+    "containment_homogeneity": {
+      "also_requires": "unpooled plug-in 3SE difference bound",
+      "coordinates": 12,
+      "fisher": "exact conditional hypergeometric probability-ordering, P<=Pobs*(1+1e-12)",
+      "multiple_testing": "Holm step-down FWER 0.05, stable coordinate order",
+      "no_absolute_efficiency_threshold": true
+    },
+    "diagnostic_477334": "existing seed1 center result, open marker, excluded from all new gates, pooling, guide, and physical-fit claims",
+    "estimand": "truth-contained abs(Edep-Ekin)<=1keV center-only mono-electron MC resolution conditional on Lscale=2,R_eff=0.56,GM1",
+    "event_bootstrap": {
+      "independent_histograms": 24,
+      "minimum_successful": 9990,
+      "pooling": "seed1+seed2 resampled histograms summed binwise",
+      "replicates": 10000,
+      "reported_interval": "type7 q16/q84 68% propagation; not calibrated CI",
+      "seed": 2026082401
+    },
+    "experimental_data_used": false,
+    "failure_stop_rule": {
+      "failure_action": "leave all new pooled curve points unquoted",
+      "no_posthoc_rescue": true,
+      "no_third_seed": true,
+      "no_threshold_relaxation": true
+    },
+    "local_slope_brackets": "fixed nominal +/-5%",
+    "measured_points": 0,
+    "new_nominal_energies_mev": [
+      1.0,
+      2.0,
+      4.0,
+      8.0
+    ],
+    "pool_linearity": {
+      "all_four_event_bootstrap_abs_curvature_q9875_max": 0.05,
+      "all_four_point_abs_signed_curvature_max": 0.05
+    },
+    "pooling_policy": "global-only: all four energies pool or none; compute failed pool only as unquoted diagnostic; eligible pool uses filled markers only with no interpolation line, failed pool is never filled or quoted",
+    "population_rms": true,
+    "raw_a_plus_mc": {
+      "draw_order": "each frozen fixed-R raw a draw exactly once in file order",
+      "fresh_process_byte_replay_required": true,
+      "replicates": 500,
+      "reported_interval": "type7 q2.5/q97.5 propagation; not calibrated CI",
+      "required_successful": 500,
+      "seed": 2026082402
+    },
+    "resolution_closure": {
+      "criterion": "abs(r2-r1)/r1 <= max(1%,2*hypot(SE1,SE2)/r1)",
+      "metrics": [
+        "RMS sigmaE/E",
+        "central68 sigmaE/E"
+      ],
+      "rows": 8
+    },
+    "sensitivity_a011": "fixed-a=0.11 diagnostic only; nonselected and unquoted",
+    "slope_curvature_homogeneity": {
+      "central_bonferroni_interval": [
+        0.003125,
+        0.996875
+      ],
+      "family_size": 8,
+      "requires_zero_contained": true,
+      "statistics": [
+        "ln(S2/S1) at four energies",
+        "c2-c1 at four energies"
+      ]
+    }
+  },
+  "status": "green_frozen_before_production_root",
+  "study": "conditional_high_energy_center_resolution_preflight"
+}

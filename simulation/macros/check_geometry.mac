@@ -1,0 +1,9 @@
+# Run after macros/md_detector.mac, which loads and initializes the detector.
+# Report overlaps deeper than 1 micrometre throughout the complete volume tree.
+/geometry/test/tolerance 0.001 mm
+/geometry/test/verbosity true
+/geometry/test/resolution 100000
+/geometry/test/maximum_errors 10
+/geometry/test/recursion_start 0
+/geometry/test/recursion_depth -1
+/geometry/test/run placed

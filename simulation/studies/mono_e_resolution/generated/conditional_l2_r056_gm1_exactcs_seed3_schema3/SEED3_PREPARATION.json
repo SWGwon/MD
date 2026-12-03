@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "status": "prospective_seed3_design_frozen_before_any_seed3_physics",
+  "authorization": "seed3 adjudication contract approved after the immutable seed1/seed2 contained-analysis failure; no seed3 ROOT was generated or inspected when this file was written",
+  "design": {
+    "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/conditional_l2_r056_gm1_exactcs_seed3_schema3/design.json",
+    "sha256": "4cb2f86d9da326af90649c3f7e2288540b056944910ac47333017d831b17429e",
+    "schema_version": 3,
+    "points": 9
+  },
+  "dry_run_manifest": {
+    "path": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260820_conditional_l2_r056_gm1_exactcs_100000evt_seed3/run_manifest.json",
+    "sha256": "d4e9868a3eea087425e57d7d360894e16b5f6b33b91a09b2de5a1115c2ba3297",
+    "all_statuses": "dry_run",
+    "root_files_present": false
+  },
+  "conditional_optical_point": {
+    "gdls_attenuation_scale": 2.0,
+    "R_eff": 0.56,
+    "pmt_efficiency_corr_id0_id1": [
+      1.1545479515879176,
+      0.8661398590025138
+    ],
+    "pmt_efficiency_corr_geometric_mean": 1.0,
+    "gdls_force_full_record_override": false,
+    "gdls_full_record_override_loaded": true,
+    "gdls_full_record_sha256": "67eca2c613949937ee75f0ec3a48ef73edf22b1b483dee2421ac60d16e0469c7"
+  },
+  "planned_mc": {
+    "events_per_point": 100000,
+    "jobs_per_point": 24,
+    "base_seed": 66082001,
+    "point_seed_rule": "base_seed + point_index*100000",
+    "worker_seed_ranges": [
+      [66082001, 66082024],
+      [66182001, 66182024],
+      [66282001, 66282024],
+      [66382001, 66382024],
+      [66482001, 66482024],
+      [66582001, 66582024],
+      [66682001, 66682024],
+      [66782001, 66782024],
+      [66882001, 66882024]
+    ],
+    "worker_seed_count": 216,
+    "global_seed_collision_audit": "zero collisions against every other results/simulation run_manifest.json present at preparation time"
+  },
+  "exact_transfer_validation": {
+    "reference_design": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/conditional_l2_r056_gm1_exactcs_schema3/design.json",
+    "same_top_level_physics_fields": true,
+    "same_per_point_physics_parameter_dictionaries_after_removing_fresh_path_fields": true,
+    "same_complete_gdls_record_bytes": true,
+    "fresh_paths_only": true
+  },
+  "generator": {
+    "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/mono_e_study.py",
+    "sha256": "cda4fcd9ac6bf2385ef4d464c8e59e0c3d2581c3f7ab8dd3c4529c66337fb3b7"
+  }
+}

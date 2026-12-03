@@ -1,0 +1,53 @@
+{
+  "collision_audit": {
+    "global_collisions": 0,
+    "other_run_manifests_scanned": 63,
+    "other_seed_ranges_scanned": 491,
+    "owned_output_paths": 12,
+    "owned_worker_seeds": 288
+  },
+  "design": {
+    "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/design.json",
+    "sha256": "c56657651d640e0343eec8f61c94e79d12d92e7d9ede6931e8b0b7de5cd519cb"
+  },
+  "driver": {
+    "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/approx_l1_r057_high_energy_pilot.py",
+    "sha256": "ad1991cb3fc4ce9463243261ceac87141c1d6ee4a699f7c374f903af429bde62"
+  },
+  "dry_manifest": {
+    "path": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/approx_l1_r057_gm1_high_energy_center_5000evt_v1/dry_manifests/seed1_run_manifest.json",
+    "sha256": "10f9590cc53e4fb9b0012b231a4b6abef6afabe164f07e7b302fcbcd15313b62"
+  },
+  "events_per_node": 5000,
+  "interpretation": "approximate pilot / single-seed conditional curve only",
+  "jobs_per_node": 24,
+  "live_dry_manifest": {
+    "path": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260825_approx_l1_r057_gm1_high_energy_center_5000evt_seed1/run_manifest.json",
+    "sha256": "10f9590cc53e4fb9b0012b231a4b6abef6afabe164f07e7b302fcbcd15313b62"
+  },
+  "nodes": 12,
+  "physics_contract": {
+    "GM1_exact": [
+      1.1545479515879176,
+      0.8661398590025138
+    ],
+    "GdLS_override": null,
+    "Lscale": 1.0,
+    "Rwet_Rdry": [
+      0.57,
+      0.57
+    ],
+    "gain": 1.0,
+    "r_extra_a": 0.0
+  },
+  "root_file_count": 0,
+  "runtime_basis": {
+    "conservative_MC_budget_minutes": "12-14",
+    "linear_5k_estimate_minutes": 9.4,
+    "prior_L2_R056_20k_sum_wall_minutes_per_seed": "38-39",
+    "whole_task_deadline_minutes": 20
+  },
+  "schema_version": 1,
+  "status": "GREEN_ROOT0_HOLD_pending_independent_QA",
+  "total_events": 60000
+}

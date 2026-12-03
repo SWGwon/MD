@@ -1,0 +1,392 @@
+{
+  "status": "pass",
+  "part": 1,
+  "entries": [
+    126430,
+    126431
+  ],
+  "pair_id": "pair:v1:4a0f9d455f7bc5921d3fb3768bbff93624d5b088d08ebd0091dda8c3c9fd95e8",
+  "source_sha256": "3cd97ffa9eb841b9d8ced59a65c5b6cf34f7f5b7a052b24314c3d8169ea00fde",
+  "cache": {
+    "schema_version": "1.0.0",
+    "path": "/home/sgwon/MD/data/field_test/analysis_20260909/audit/day4_candidate_raw_sample.npz",
+    "sha256": "f4b7d83f9b30c4a62ade1aee88cc7548f0ddb9564e1ae1907c128d2bd64ddbce",
+    "format": "npz",
+    "rows": 400
+  },
+  "cache_row": 0,
+  "shape": [
+    2,
+    4,
+    1030
+  ],
+  "sample_sha256": "40835cf458a81545c495b85716e52a3a867b15535a407ace67dde2bef2b52d5c",
+  "comparisons": [
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 0,
+      "field": "Baseline",
+      "root": 14880.469586374697,
+      "independent": 14880.469586374697,
+      "difference": 0.0
+    },
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 0,
+      "field": "Charge",
+      "root": 2089.0875912408956,
+      "independent": 2089.0875912408956,
+      "difference": 0.0
+    },
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 0,
+      "field": "ShortCharge",
+      "root": 2089.0875912408956,
+      "independent": 2089.0875912408956,
+      "difference": 0.0
+    },
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 0,
+      "field": "PulseHeight",
+      "root": 457.4695863746965,
+      "independent": 457.4695863746965,
+      "difference": 0.0
+    },
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 0,
+      "field": "PulseStart_T0",
+      "root": 1012.0,
+      "independent": 1012,
+      "difference": 0.0
+    },
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 1,
+      "field": "Baseline",
+      "root": 14960.401459854014,
+      "independent": 14960.401459854014,
+      "difference": 0.0
+    },
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 1,
+      "field": "Charge",
+      "root": 954.0437956204296,
+      "independent": 954.0437956204296,
+      "difference": 0.0
+    },
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 1,
+      "field": "ShortCharge",
+      "root": 954.0437956204296,
+      "independent": 954.0437956204296,
+      "difference": 0.0
+    },
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 1,
+      "field": "PulseHeight",
+      "root": 168.40145985401432,
+      "independent": 168.40145985401432,
+      "difference": 0.0
+    },
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 1,
+      "field": "PulseStart_T0",
+      "root": 1016.0,
+      "independent": 1016,
+      "difference": 0.0
+    },
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 2,
+      "field": "Baseline",
+      "root": 14940.362530413626,
+      "independent": 14940.362530413626,
+      "difference": 0.0
+    },
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 2,
+      "field": "Charge",
+      "root": 16.87591240877373,
+      "independent": 16.87591240877373,
+      "difference": 0.0
+    },
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 2,
+      "field": "ShortCharge",
+      "root": 16.87591240877373,
+      "independent": 16.87591240877373,
+      "difference": 0.0
+    },
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 2,
+      "field": "PulseHeight",
+      "root": 9.362530413625791,
+      "independent": 9.362530413625791,
+      "difference": 0.0
+    },
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 2,
+      "field": "PulseStart_T0",
+      "root": 1202.0,
+      "independent": 1202,
+      "difference": 0.0
+    },
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 3,
+      "field": "Baseline",
+      "root": 14899.418491484184,
+      "independent": 14899.418491484184,
+      "difference": 0.0
+    },
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 3,
+      "field": "Charge",
+      "root": 7.554744525532442,
+      "independent": 7.554744525532442,
+      "difference": 0.0
+    },
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 3,
+      "field": "ShortCharge",
+      "root": 7.554744525532442,
+      "independent": 7.554744525532442,
+      "difference": 0.0
+    },
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 3,
+      "field": "PulseHeight",
+      "root": 8.418491484184415,
+      "independent": 8.418491484184415,
+      "difference": 0.0
+    },
+    {
+      "side": 0,
+      "entry": 126430,
+      "channel": 3,
+      "field": "PulseStart_T0",
+      "root": 70.0,
+      "independent": 70,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 0,
+      "field": "Baseline",
+      "root": 14880.883211678833,
+      "independent": 14880.883211678833,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 0,
+      "field": "Charge",
+      "root": 17442.496350364978,
+      "independent": 17442.496350364978,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 0,
+      "field": "ShortCharge",
+      "root": 17442.496350364978,
+      "independent": 17442.496350364978,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 0,
+      "field": "PulseHeight",
+      "root": 2396.8832116788326,
+      "independent": 2396.8832116788326,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 0,
+      "field": "PulseStart_T0",
+      "root": 1016.0,
+      "independent": 1016,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 1,
+      "field": "Baseline",
+      "root": 14961.094890510949,
+      "independent": 14961.094890510949,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 1,
+      "field": "Charge",
+      "root": 7951.846715328469,
+      "independent": 7951.846715328469,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 1,
+      "field": "ShortCharge",
+      "root": 7951.846715328469,
+      "independent": 7951.846715328469,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 1,
+      "field": "PulseHeight",
+      "root": 1053.094890510949,
+      "independent": 1053.094890510949,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 1,
+      "field": "PulseStart_T0",
+      "root": 1022.0,
+      "independent": 1022,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 2,
+      "field": "Baseline",
+      "root": 14940.282238442822,
+      "independent": 14940.282238442822,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 2,
+      "field": "Charge",
+      "root": -13.532846715344931,
+      "independent": -13.532846715344931,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 2,
+      "field": "ShortCharge",
+      "root": -13.532846715344931,
+      "independent": -13.532846715344931,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 2,
+      "field": "PulseHeight",
+      "root": 9.282238442821836,
+      "independent": 9.282238442821836,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 2,
+      "field": "PulseStart_T0",
+      "root": 504.0,
+      "independent": 504,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 3,
+      "field": "Baseline",
+      "root": 14900.160583941606,
+      "independent": 14900.160583941606,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 3,
+      "field": "Charge",
+      "root": 11.81751824818275,
+      "independent": 11.81751824818275,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 3,
+      "field": "ShortCharge",
+      "root": 11.81751824818275,
+      "independent": 11.81751824818275,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 3,
+      "field": "PulseHeight",
+      "root": 8.160583941606092,
+      "independent": 8.160583941606092,
+      "difference": 0.0
+    },
+    {
+      "side": 1,
+      "entry": 126431,
+      "channel": 3,
+      "field": "PulseStart_T0",
+      "root": 1464.0,
+      "independent": 1464,
+      "difference": 0.0
+    }
+  ],
+  "tolerance": {
+    "atol": 1e-07,
+    "rtol": 1e-12
+  },
+  "raw_header_revalidated": false,
+  "binding": "/home/sgwon/MD/results/ibd_gui/S07/inputs_final/candidate_waveforms.json"
+}

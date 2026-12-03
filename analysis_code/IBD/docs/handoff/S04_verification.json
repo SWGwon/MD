@@ -1,0 +1,84 @@
+{
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "platform": "Linux-7.0.0-31-generic-x86_64-with-glibc2.39",
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "pydantic": "2.13.5",
+    "pyarrow": "25.0.1",
+    "uproot": "5.7.6",
+    "pytest": "9.1.1",
+    "ruff": "0.16.7"
+  },
+  "checks": {
+    "pytest": {
+      "S04_pytest.xml": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "43",
+        "time": "3.495",
+        "timestamp": "2026-09-12T11:53:32.846837+09:00",
+        "hostname": "system"
+      },
+      "S04_regression_pytest.xml": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "356",
+        "time": "27.387",
+        "timestamp": "2026-09-12T11:58:45.295693+09:00",
+        "hostname": "system"
+      }
+    },
+    "ruff_check": "passed",
+    "ruff_format": "passed",
+    "pip_check": "No broken requirements found",
+    "compileall": "passed"
+  },
+  "file_sha256": {
+    "docs/decisions.md": "7cb46b555c2702b8e9b386a705bedb03616641ff1481be49ab2fc93306ce37ef",
+    "docs/handoff/S04.md": "f3792a49f21cff4041ec036f718c1e43bcd174076f64f86cefdb628d8f85e0bd",
+    "src/ibd_analysis/background/__init__.py": "b26f932c614fad6d863a36b782aa0096d24c5edf0033c55c907af5370c63f429",
+    "src/ibd_analysis/background/artifacts.py": "bfe348b821cb9a11b0df9af50fd76be87764acea2083da1f3df60b83d2d7a46f",
+    "src/ibd_analysis/background/core.py": "484e8ce81c1423edff74bb2a3ecbeace50c8e06bfc0a64a95fb7b27e0cdcddf1",
+    "src/ibd_analysis/background/diagnostics.py": "d905893fb4cbba7a01ae66d1add22527e515486641115816866f86f0f36a1e3d",
+    "src/ibd_analysis/background/geometry.py": "8b9d56be4dd8874c02033bde92b407153b09f467c36a66c9a0bb0112af14dd53",
+    "src/ibd_analysis/background/models.py": "f458f5d8237abd754842739336aa8ff151705d28fac08f31ba6f710b02b2f70c",
+    "src/ibd_analysis/background/statistics.py": "190d41ef5cc3eeee20f3b441d402807b383e2c2ff244562cea6a68bde3db5f7d",
+    "src/ibd_analysis/selection/pairs.py": "154b4be03506a649c08c667978a154524020fd97eaca3bd8452680622cd8f856",
+    "tests/s04/finalize_report.py": "d6d6f75b6112ef3917d936f379147ab30f4d1f7d615b2c29772d185447ce401e",
+    "tests/s04/run_day4.py": "c5a8308964d3d30f7f275d05b361e3cc04cc30510ec5e24b1b6dc0d8fceb8c6e",
+    "tests/s04/run_dq.py": "c4043d5a57fe0daa04e708ef4107f0a2b788dee914a4a37547d332cae9f7cd84",
+    "tests/s04/run_scans.py": "e595a23b123f231de87e531fada3302de2c9b41663e13f32b953ea7f716697a2",
+    "tests/s04/support.py": "7cc0986204234fd3b83eade164d56df327394e61a2869cd5075f0be433f169cb",
+    "tests/s04/test_controls.py": "caa0524fc66a4016cfb4cbad6904fe24dd3f5657c14eb8524e5f0c7fa5b97c9a",
+    "tests/s04/test_geometry_statistics.py": "daa877b67dcc62cfbae25fd7889ac8d62cb4bd82e6516bca3e54be23752c2938",
+    "tests/s04/test_poisson.py": "d721ad6e289310eecc91f73a8b2b79ccdc711d269d73a9bce67e3035c3edad36",
+    "tests/s04/test_rates_artifacts.py": "b72472a83b91351893838751e0713f6c73bb204e35a1868a05d47b0e66d84eaa",
+    "tests/s04/verify_environment.py": "49ef438cf08e9bda555eaa794143e690d8c7bd1f06783421b5a99cec55ced4e0",
+    "tests/s04/verify_results.py": "312818f9f5cdcf1e87749e40f8327b29e8c502ae42a8f5103deba9e681554449"
+  },
+  "final_result": {
+    "path": "/home/sgwon/MD/results/ibd_gui/S04/day4_final/verified_background.json",
+    "sha256": "8b68fbe9cc8acb5c4d6332ce1690ec62bbf88f58fafc9e8d05fd8ac59f57dcb3",
+    "execution_id": "775885649f9b6fd0e0f351a0aaa469e63626713f3386adbdb015702a0c1215e1",
+    "current_analysis_code_hashes_match": true
+  },
+  "validation_sha256": "1243d353d0319ba0be5dda0c0d08488f4f64204a4f20e5571b6896f17804f8c3",
+  "preservation": {
+    "existing_files_checked": 160,
+    "intentional_existing_changes": [
+      "src/ibd_analysis/selection/pairs.py",
+      "docs/decisions.md"
+    ],
+    "unexpected_changes": [],
+    "day4_size_mtime_checked": 58,
+    "changed_day4": [],
+    "simulation_reference_files_checked": 4,
+    "changed_simulation_references": [],
+    "scope": "existing source/tests/docs SHA, DAY4 size/mtime, four simulation refs; not a new exhaustive legacy/simulation audit"
+  }
+}

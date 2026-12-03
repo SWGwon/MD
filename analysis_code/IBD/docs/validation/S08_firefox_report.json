@@ -1,0 +1,22 @@
+{
+  "command": [
+    "firefox",
+    "--headless",
+    "--no-remote",
+    "--profile",
+    "/home/sgwon/MD/analysis_code/IBD/cache/S08/browser-profile-r6rdhcwx",
+    "--screenshot",
+    "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_firefox_report.png",
+    "--window-size",
+    "1450,1100",
+    "file:///home/sgwon/MD/results/ibd_gui/S08/day4_export/report.html"
+  ],
+  "platform": "headless",
+  "engine": "Firefox",
+  "images": 8,
+  "tables": 4,
+  "links_verified": 25,
+  "isolated_profile": "/home/sgwon/MD/analysis_code/IBD/cache/S08/browser-profile-r6rdhcwx",
+  "exit_code": 0,
+  "status": "pass"
+}

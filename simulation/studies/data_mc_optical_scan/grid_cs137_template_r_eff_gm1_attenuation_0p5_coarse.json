@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "description": "Cs-137 GM-one common-physics coarse grid at fixed GdLS attenuation scale 0.5. Tied wet/dry effective reflectivity is scanned at three source positions; exact-2-L geometry, LY=8000 ph/MeV, and geometric-mean-one PMT corrections are fixed.",
+  "include_baseline": false,
+  "base": {
+    "ptfe_wet_scale": 1.0,
+    "ptfe_dry_scale": 1.0,
+    "ptfe_wet_coverage": 1.0,
+    "ptfe_dry_coverage": 1.0,
+    "ptfe_wet_flat_reflectivity": 0.56,
+    "ptfe_dry_flat_reflectivity": 0.56,
+    "gdls_attenuation_scale": 0.5,
+    "gdls_abs_length_mm": null,
+    "light_yield_ph_per_mev": 8000.0,
+    "pmt_pde_scale": 1.0,
+    "pmt0_efficiency_corr": 1.1545479515879176,
+    "pmt1_efficiency_corr": 0.8661398590025138,
+    "rtv_abs_length_mm": null
+  },
+  "matrix": {
+    "ptfe_common_flat_reflectivity": [
+      0.52,
+      0.56,
+      0.60,
+      0.64
+    ],
+    "source_x_mm": [
+      -400.0,
+      0.0,
+      400.0
+    ]
+  }
+}

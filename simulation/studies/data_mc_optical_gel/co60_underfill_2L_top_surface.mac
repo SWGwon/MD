@@ -1,0 +1,21 @@
+# Co-60 point-source calibration run for the measured final-module setup.
+#
+# The detector uses the canonical exact 2 L-underfill geometry.  The source is
+# placed at the centre of the upper stainless surface, 0.1 mm above it.  Decay0
+# emits the beta and correlated prompt gamma cascade together.  No source
+# capsule is modeled; the beta must cross the 2 mm stainless wall, but capsule
+# attenuation remains a source-model systematic.  simulation/run.sh appends
+# /run/beamOn for each worker.
+
+/control/getEnv MD_RATPAC_PROJECT_ROOT
+/control/execute {MD_RATPAC_PROJECT_ROOT}/simulation/studies/ibd_fill_comparison/initialize_underfill_2L.mac
+
+/rat/proc splitevdaq
+/rat/proc count
+/rat/procset update 100
+/rat/proclast outntuple
+
+/generator/clear
+/generator/add combo decay0:point:poisson
+/generator/pos/set 0.0 0.0 87.1
+/generator/vtx/set backg Co60

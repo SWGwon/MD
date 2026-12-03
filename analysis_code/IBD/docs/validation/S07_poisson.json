@@ -1,0 +1,9 @@
+{
+  "trials": 128,
+  "known_forward": 5990.092989004799,
+  "observed_forward": 5999,
+  "mean_excess": -0.24236522542798222,
+  "ensemble_sem": 0.7476637858470587,
+  "ensemble_variance": 71.55214549339605,
+  "mean_bootstrap_variance": 59.48427049415821
+}

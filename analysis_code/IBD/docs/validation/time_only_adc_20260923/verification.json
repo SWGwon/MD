@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "time_only": {
+    "generated": 1427318,
+    "plotted": 809689,
+    "missing": 0,
+    "outside": 617629
+  },
+  "accepted": 207215,
+  "segments": 58,
+  "bins": [
+    20,
+    40,
+    80
+  ],
+  "output": "/home/sgwon/MD/analysis_code/IBD/docs/validation/time_only_adc_20260923",
+  "installed_version": "ibd-diagnostic-plots-4",
+  "installed_source_match": true,
+  "tests_passed": 18,
+  "gui_platform": "offscreen"
+}

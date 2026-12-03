@@ -1,0 +1,69 @@
+// Isolated optical-systematics surfaces for the MD data/MC scan.
+// Point-specific macros replace the reflectivity arrays before
+// /run/initialize.  Keeping wet and dry records separate lets the 2 L
+// headspace response vary without changing the liquid-contacting walls.
+
+// RAT's optical-surface loader requires a same-named G4 material even when
+// the record is used only as a zero-thickness border surface.  These generic
+// PTFE companion materials are never placed as solids in this study.
+{
+  name: "MATERIAL",
+  index: "md_scan_ptfe_wet",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 2.20,
+  nelements: 2,
+  nmaterials: 0,
+  elements: ["Carbon", "Fluorine"],
+  elemprop: [0.24018, 0.75982],
+}
+
+{
+  name: "MATERIAL",
+  index: "md_scan_ptfe_dry",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  density: 2.20,
+  nelements: 2,
+  nmaterials: 0,
+  elements: ["Carbon", "Fluorine"],
+  elemprop: [0.24018, 0.75982],
+}
+
+{
+  name: "OPTICS",
+  index: "md_scan_ptfe_wet",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  surface: 1,
+  finish: "ground",
+  model: "glisur",
+  type: "dielectric_metal",
+  polish: 0.01,
+  REFLECTIVITY_option: "wavelength",
+  REFLECTIVITY_value1: [200.0, 800.0],
+  REFLECTIVITY_value2: [0.90, 0.90],
+  ABSLENGTH_option: "wavelength",
+  ABSLENGTH_value1: [60.0, 800.0],
+  ABSLENGTH_value2: [1.0e-3, 1.0e-3],
+  PROPERTY_LIST: ["REFLECTIVITY", "ABSLENGTH"],
+}
+
+{
+  name: "OPTICS",
+  index: "md_scan_ptfe_dry",
+  valid_begin: [0, 0],
+  valid_end: [0, 0],
+  surface: 1,
+  finish: "ground",
+  model: "glisur",
+  type: "dielectric_metal",
+  polish: 0.01,
+  REFLECTIVITY_option: "wavelength",
+  REFLECTIVITY_value1: [200.0, 800.0],
+  REFLECTIVITY_value2: [0.90, 0.90],
+  ABSLENGTH_option: "wavelength",
+  ABSLENGTH_value1: [60.0, 800.0],
+  ABSLENGTH_value2: [1.0e-3, 1.0e-3],
+  PROPERTY_LIST: ["REFLECTIVITY", "ABSLENGTH"],
+}

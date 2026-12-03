@@ -1,0 +1,86 @@
+{
+  "status": "pass",
+  "gate": "S08 local GUI v0.1.0 complete within documented exploratory scope",
+  "important_unresolved_implementation_failures": 0,
+  "S09_started": false,
+  "S07_evidence_rechecked": true,
+  "checks": {
+    "S08_initial_snapshot.json": {
+      "status": "pass",
+      "sha256": "327e818b761a61a73ad894a4759d47e911d4905d5e9a020272e69165f786e72c"
+    },
+    "S08_package_verified.json": {
+      "status": "pass",
+      "sha256": "48db9b47bd2daa31e14bd021249c0fc4b00c118ac0bab7c33f105535c2e02e9e"
+    },
+    "S08_media_install_verified.json": {
+      "status": "pass",
+      "sha256": "41d170f06b065ca8235f97467de434d26c2810ba10d1ed56b492e9235de00662"
+    },
+    "S08_day4_verified.json": {
+      "status": "pass",
+      "sha256": "c90c0aff124bbbed11b0ba9ef528bb09d993335a58c4fa337efc5f408032cab8"
+    },
+    "S08_entrypoint.json": {
+      "status": "pass",
+      "sha256": "716bd517ce3cbaa367b62468d6eeecac355b785f4da9c6b081b6df18744fb624"
+    },
+    "S08_firefox_report.json": {
+      "status": "pass",
+      "sha256": "78c896f5f413b7b91aaf6ff94af7c4f67f1e6174d149bb25ae274c43689ed30f"
+    },
+    "S08_no_implicit_fixture.json": {
+      "status": "pass",
+      "sha256": "8d09861da1fc038fa14144d2b1572db33624f3fc584688fd70788221ffef917b"
+    },
+    "S08_gui_xcb/evidence.json": {
+      "status": "pass",
+      "sha256": "b9ecdd8474acf3105f47cdaad7f1c1d999ca1fb63333555d144b96ab536771ee"
+    },
+    "S08_gui_xcb_full/evidence.json": {
+      "status": "pass",
+      "sha256": "520187d9ae44b9700baf8f6fa34b5f2d53c105ce2d31e2111306dbfec3dccee2"
+    },
+    "S08_gui_offscreen/evidence.json": {
+      "status": "pass",
+      "sha256": "08d011d1973b53a0558ee822a5eb3e5afdadfc2e777110685da9cd51aaa71626"
+    },
+    "S08_waveform_xcb/smoke.json": {
+      "status": "passed",
+      "sha256": "1ddb2ede5340a15a068280a8d23e7d76fd11f74c32bdc34b58712198e612c9e5"
+    },
+    "S08_document_links.json": {
+      "status": "pass",
+      "sha256": "77c4a3b6b9645e790baf8e41472785288d83e9e4a395de7132fa1d54e866f27a"
+    }
+  },
+  "regression": {
+    "tests": 467,
+    "failures_and_errors": 0,
+    "xml_sha256": "85916f21e9348c009f3f9bee440c1307e2b0a4fea6fa603c3feadbbbc7430326"
+  },
+  "ruff": {
+    "status": "pass",
+    "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+  },
+  "result": "/home/sgwon/MD/results/ibd_gui/S08/day4_export",
+  "export_checksum": "2ce9a2a0c28eafb68a6f8b8a92a84d641e23178785b97f908008d2e7e82bfe83",
+  "backend_unchanged_files": 47,
+  "documents": {
+    "README.md": "5efed4a479efe7ae26a3c19f26266ad63b84bf01488a3b285026c0577fd9cbcf",
+    "docs/INSTALL_KO.md": "c3734fc9c62231841faad4d1f8f72cfc38c7d8f869dc81098cd4f0c89a020ec4",
+    "docs/USER_GUIDE_KO.md": "119d8a7e9ad59adae18ddaddf8f8a63c22f065792842aa89158ab2bd3ebc6bfc",
+    "docs/EXPORT_FORMAT_KO.md": "8cd7059342998ba07674b4617450d36e78a14b69d1759b89480cb9364c83ea55",
+    "docs/validation/S08_report.md": "02c57902b2b3e80516c28ed7f836e02098f4d88e29d94552a2da104b16117483",
+    "docs/handoff/S08.md": "7d3d311a077ebe69890744b24fee81b2c674c9399bec2ccb20500647e9879a17"
+  },
+  "optional_probe_failures": [
+    "Qt WebEngine HTML rendering: offscreen/XCB timeout; product does not use WebEngine; Firefox headless and standalone image/PDF verification passed"
+  ],
+  "not_run_or_unvalidated": [
+    "Human native dialog navigation, HiDPI/multimonitor/other OS, desktop browser clicking/printing",
+    "New full DAY4 physics run in S08: reused verified S07 full result; actual small-part runs executed",
+    "Full RAW, validated MeV, measured IBD efficiency/DAQ live time/complete muon history, on-off acceptance/model systematic and detection significance",
+    "Legacy reverse/off-time source pair comparison where historic pair tables are absent"
+  ]
+}

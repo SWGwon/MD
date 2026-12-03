@@ -1,0 +1,22 @@
+{
+  "scope": "Original local planning/audit/source files and two parent files SHA256; DAY4 size/mtime only; four audited simulation SHA256 references. Not a full rehash of original ROOT or prior analyses.",
+  "original_files_checked": 11,
+  "original_sha256": {
+    "/home/sgwon/MD/analysis_code/IBD/IBD_GUI_DEVELOPMENT_PLAN_KO.md": "7e1cc2d114e212c13dabc8eb23299ca3d2c2fd5780bad15bd1366aeaca25da97",
+    "/home/sgwon/MD/analysis_code/IBD/CODEX_SESSION_TASKS_KO.md": "f7d9c3a4a30df908a94c88bb6dd65604e964f110640510ad6cd2de191de81465",
+    "/home/sgwon/MD/analysis_code/IBD/README.md": "ba7ff53c532ba8a913d852294b240f64ee163fe5dc0655f2161bfd302b3eaa7b",
+    "/home/sgwon/MD/.gitignore": "a7656ac90899342b2d34d9f65c9cd95ac43975b742fffcf0555030db35d50cfa",
+    "/home/sgwon/MD/README.md": "0a9fda9feff71190691d40da8495f60d764dd6369e5422434e3deb27f1719dd5",
+    "/home/sgwon/MD/analysis_code/IBD/docs/inspection/day4_summary.json": "aa16baec6b31aee41e83cf3908d9d891fc806dc90e574f8715fa63008a4fd028",
+    "/home/sgwon/MD/analysis_code/IBD/docs/inspection/prior_day4_audit.md": "37e3bb48d9ea1eeba93de9b8d0a7423fa458edbb62556392fe991270550fea53",
+    "/home/sgwon/MD/analysis_code/IBD/docs/inspection/existing_code_audit.md": "15fc8bf560a83d4dba28cb173e642a080a765be581e8be8a96a75228dc0c1d0e",
+    "/home/sgwon/MD/analysis_code/IBD/docs/inspection/day4_inventory.json": "c30acdcb55712b30a04fadea4c5723189a747e2cce5c32f5e6109dda47056213",
+    "/home/sgwon/MD/analysis_code/IBD/docs/inspection/geometry_audit.md": "891ad262380cdc59041e5b66d3565f047c53c67bbe3a2cdb1393b442268561dd",
+    "/home/sgwon/MD/analysis_code/IBD/tools/inspect_day4.py": "b1161face68be99d1f297d5345b858bb9efb98ce9cb1ded016056e4ee461ad1e"
+  },
+  "changed_original_files": [],
+  "day4_stat_files_checked": 58,
+  "changed_day4_stat_files": [],
+  "simulation_reference_files_checked": 4,
+  "changed_simulation_reference_files": []
+}

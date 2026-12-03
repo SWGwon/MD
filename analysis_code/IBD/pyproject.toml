@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ibd-analysis"
+version = "0.4.0"
+description = "Local exploratory prompt-delayed analysis GUI, CLI and verified result reports"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "pydantic>=2.10,<3",
+  "numpy>=2,<3",
+  "scipy>=1.14,<2",
+  "uproot>=5.5,<6",
+  "awkward>=2.7,<3",
+  "pyarrow>=18,<30",
+  "PySide6>=6.8,<7",
+  "pyqtgraph>=0.13.7,<1",
+  "matplotlib>=3.9,<4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "ruff>=0.9,<1"]
+
+[project.scripts]
+ibd-analysis = "ibd_analysis.cli:main"
+ibd-gui = "ibd_analysis.gui.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.setuptools.package-data]
+ibd_analysis = ["resources/*.json"]

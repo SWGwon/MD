@@ -1,0 +1,63 @@
+{
+  "adjudication": {
+    "bootstrap_replicates": 10000,
+    "convergence_minimum": 0.999,
+    "fisher_holm_fwer": 0.05,
+    "old_three_se_also_required": true,
+    "pool_computed_even_if_ineligible_but_never_quoted": true,
+    "signed_curvature_bonferroni_interval": [
+      0.008333333333333333,
+      0.9916666666666667
+    ]
+  },
+  "contract_timing": "created after the immutable seed1/seed2 failure and frozen before any seed3 ROOT generation or inspection",
+  "frozen_sources": {
+    "adjudication_analyzer": "d48f1e422b4e2c50ed7ca78b559d051714b3eea7f7e17d66c2aab5675a1d5a42",
+    "driver": "cda4fcd9ac6bf2385ef4d464c8e59e0c3d2581c3f7ab8dd3c4529c66337fb3b7",
+    "failed_all_summary": "7f9417167f511f1463ee4b0e044113b749e8893c577ffd64d8d17af066091a14",
+    "failed_contained_contract": "79636bca6bb91241132f3aca5235c2df63d91cf06d9f8630071de257a7f68965",
+    "failed_contained_sensitivity": "9b1945a57032b7573966f55cb791c5d0a48f752e0b90ba07a798c55fa4bb578e",
+    "failed_contained_summary": "44ef11a7bc389983681564f0cadec7e301a135319508f03fb2a6faf24b6e5199",
+    "frozen_all_analyzer": "4574df41a85b4114ccc67fc69a4b4c3fb49a75beafc124c5bf3f8a372f342474",
+    "frozen_contained_analyzer": "3031a3b4088e1907e75bb6737addfb3594e38a8c10fa450af9544afee40e01c8",
+    "frozen_contained_wrapper": "105c4523b3089bf4a94f5d96d9943139b6ed9c1ade7d866f5fb65f77b63eddb3",
+    "raw_a_draws": "aaee5cd1d04b4420873906c623fbf84c7c0b25ecb1fb7adac55df6a9acac8a57",
+    "seed12_design": "fd5444d3415351826d3d5207f4c92d8fa5401757771187c30acd9217287955a4",
+    "seed3_design": "4cb2f86d9da326af90649c3f7e2288540b056944910ac47333017d831b17429e",
+    "seed3_preparation": "2e5055752dd55f012579c134b8cba872594414f0ef1cc07e59e17b53c9fc1a52"
+  },
+  "immutable_failed_artifacts": {
+    "all_event_summary": {
+      "path": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260820_conditional_l2_r056_gm1_exactcs_100000evt_seed1/mono_e_resolution_summary.json",
+      "sha256": "7f9417167f511f1463ee4b0e044113b749e8893c577ffd64d8d17af066091a14"
+    },
+    "contained_contract": {
+      "path": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260820_conditional_l2_r056_gm1_exactcs_truth_contained_abs1kev_energy/CONTAINED_ENERGY_ANALYSIS_CONTRACT.json",
+      "sha256": "79636bca6bb91241132f3aca5235c2df63d91cf06d9f8630071de257a7f68965"
+    },
+    "contained_summary": {
+      "path": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260820_conditional_l2_r056_gm1_exactcs_truth_contained_abs1kev_energy/CONTAINED_ENERGY_RESOLUTION_SUMMARY.json",
+      "sha256": "44ef11a7bc389983681564f0cadec7e301a135319508f03fb2a6faf24b6e5199"
+    }
+  },
+  "output_absent": true,
+  "output_directory": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260820_conditional_l2_r056_gm1_exactcs_seed3_contained_adjudication",
+  "ready_for_production": false,
+  "schema_version": 1,
+  "seed3": {
+    "base_seed": 66082001,
+    "design": "/home/sgwon/MD/simulation/studies/mono_e_resolution/generated/conditional_l2_r056_gm1_exactcs_seed3_schema3/design.json",
+    "design_sha256": "4cb2f86d9da326af90649c3f7e2288540b056944910ac47333017d831b17429e",
+    "dry_manifest_sha256": "d4e9868a3eea087425e57d7d360894e16b5f6b33b91a09b2de5a1115c2ba3297",
+    "dry_manifest_statuses": [
+      "dry_run"
+    ],
+    "global_seed_collisions": [],
+    "root_files_present": false,
+    "run_directory": "/home/sgwon/MD/results/simulation/mono_e_resolution/20260820_conditional_l2_r056_gm1_exactcs_100000evt_seed3",
+    "worker_seed_count": 216
+  },
+  "selection_predicate_inherited_without_scan": "abs(scintEdep - kinetic_energy_kev/1000.0) <= 0.001 MeV",
+  "status": "waiting_for_seed3_mc",
+  "wrapper_sha256": "9bbbd473ba55b8fa03428ddd5a8adc89386d4da0d8f53fcb47316792809df132"
+}

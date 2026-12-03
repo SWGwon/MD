@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1500" viewBox="0 0 2400 1500" font-family="Noto Sans CJK KR">
+  <defs>
+    <marker id="redArrow2" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#d52b1e"/>
+    </marker>
+    <marker id="grayArrow2" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#586574"/>
+    </marker>
+    <pattern id="metal2" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#778592" stroke-width="3"/>
+    </pattern>
+    <style>
+      text { font-family: Noto Sans CJK KR; fill: #18232d; }
+      .title { font-size: 44px; font-weight: 800; }
+      .sub { font-size: 22px; font-weight: 600; fill: #44596c; }
+      .pt { font-size: 28px; font-weight: 800; fill: #17365d; }
+      .h { font-size: 22px; font-weight: 800; }
+      .body { font-size: 18px; }
+      .small { font-size: 15px; }
+      .tiny { font-size: 13px; }
+      .panel { fill: #fcfdff; stroke: #93a7ba; stroke-width: 2.5; rx: 14; }
+      .lead { fill: none; stroke: #506170; stroke-width: 2.4; }
+      .dim { fill: none; stroke: #586574; stroke-width: 2.2; marker-start: url(#grayArrow2); marker-end: url(#grayArrow2); }
+      .force { stroke: #d52b1e; stroke-width: 8; marker-end: url(#redArrow2); }
+      .rod { stroke: #b17d17; stroke-width: 13; }
+      .thread { stroke: #6d4c10; stroke-width: 3; stroke-dasharray: 5 4; }
+      .cell { fill: #fff; stroke: #91a3b3; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <rect width="2400" height="1500" fill="#f2f5f8"/>
+  <text x="48" y="60" class="title">5-inch PMT preload housing — construction details</text>
+  <text x="50" y="94" class="sub">Spring stop으로 축력을 반복 설정하고, floating pusher로 PMT 기울어짐과 점하중을 억제한다</text>
+  <rect x="1830" y="25" width="515" height="64" rx="10" fill="#fff3ca" stroke="#d39a00" stroke-width="2.5"/>
+  <text x="1853" y="51" class="h">PARAMETRIC DRAWING</text>
+  <text x="1853" y="77" class="small">수치 대신 실제 PMT/pad 측정값과 제조사 한계를 입력</text>
+
+  <!-- Panel A spring detail -->
+  <rect x="40" y="120" width="1120" height="585" class="panel"/>
+  <text x="70" y="164" class="pt">A. Spring / stop / nut 확대 단면</text>
+  <text x="70" y="196" class="body">Rear plate는 rod를 따라 왼쪽으로 이동하고, stop sleeve는 최대 spring 압축을 제한한다.</text>
+
+  <!-- rod, plate, spring -->
+  <line x1="90" y1="390" x2="1080" y2="390" class="rod"/>
+  <line x1="600" y1="379" x2="1090" y2="379" class="thread"/>
+  <line x1="600" y1="401" x2="1090" y2="401" class="thread"/>
+
+  <rect x="190" y="270" width="62" height="240" rx="8" fill="url(#metal2)" stroke="#35495a" stroke-width="5"/>
+  <rect x="174" y="353" width="94" height="74" rx="9" fill="#d6dee5" stroke="#485866" stroke-width="4"/>
+  <text x="221" y="548" class="h" text-anchor="middle">Sliding rear plate</text>
+
+  <!-- fixed forward travel stop -->
+  <rect x="138" y="348" width="27" height="84" rx="4" fill="#d39b35" stroke="#68480e" stroke-width="4"/>
+  <text x="112" y="256" class="body" text-anchor="middle">Forward-travel</text>
+  <text x="112" y="279" class="body" text-anchor="middle">hard stop</text>
+  <path d="M126 287 L151 348" class="lead"/>
+  <text x="100" y="470" class="small" fill="#b21f16">g_safe &gt; 0</text>
+  <text x="100" y="492" class="tiny">정상 운용 시 plate와 비접촉</text>
+  <path d="M165 450 H190" stroke="#b21f16" stroke-width="3"/>
+
+  <!-- spring stop sleeve and spring -->
+  <rect x="272" y="375" width="395" height="30" rx="7" fill="#7b8791" stroke="#46515b" stroke-width="3"/>
+  <polyline points="272,390 290,340 322,440 354,340 386,440 418,340 450,440 482,340 514,440 546,340 578,440 610,340 642,440 667,390"
+            fill="none" stroke="#e47c12" stroke-width="10" stroke-linejoin="round"/>
+  <rect x="667" y="335" width="24" height="110" fill="#d3d7db" stroke="#555" stroke-width="3"/>
+  <polygon points="692,328 754,328 777,390 754,452 692,452" fill="#c28c2d" stroke="#5b400f" stroke-width="5"/>
+  <rect x="779" y="335" width="36" height="110" rx="6" fill="#8d6724" stroke="#4c3610" stroke-width="4"/>
+  <rect x="820" y="356" width="12" height="68" fill="#87a5bd" stroke="#405b71" stroke-width="2"/>
+
+  <text x="465" y="488" class="h" text-anchor="middle">Compression spring</text>
+  <text x="465" y="517" class="body" text-anchor="middle">동일 lot × 3</text>
+  <text x="455" y="305" class="h" text-anchor="middle">Stop sleeve</text>
+  <text x="455" y="330" class="small" text-anchor="middle">washer가 sleeve에 닿으면 조임 종료</text>
+  <text x="565" y="515" class="small">① washer · ② adjust nut</text>
+  <text x="565" y="540" class="small">③ jam nut · ④ witness mark</text>
+  <text x="679" y="468" class="small" text-anchor="middle">①</text>
+  <text x="733" y="468" class="small" text-anchor="middle">②</text>
+  <text x="797" y="468" class="small" text-anchor="middle">③</text>
+  <text x="826" y="447" class="small" text-anchor="middle">④</text>
+
+  <!-- preload arrow -->
+  <line x1="650" y1="245" x2="270" y2="245" class="force"/>
+  <polygon points="258,245 282,232 282,258" fill="#d52b1e"/>
+  <text x="390" y="227" class="h" fill="#d52b1e">Spring force — front(왼쪽)</text>
+
+  <!-- dimensions -->
+  <line x1="272" y1="570" x2="667" y2="570" class="dim"/>
+  <line x1="272" y1="540" x2="272" y2="594" class="lead"/>
+  <line x1="667" y1="540" x2="667" y2="594" class="lead"/>
+  <text x="469" y="603" class="h" text-anchor="middle">L_set,bottom ≈ effective stop stack</text>
+
+  <rect x="850" y="235" width="270" height="370" rx="12" fill="#eef5fb" stroke="#64839e" stroke-width="2.5"/>
+  <text x="875" y="274" class="h">설정식</text>
+  <text x="875" y="318" class="body">Spring 자유 길이: L0</text>
+  <text x="875" y="354" class="body">Bottom 길이: L_set,bottom</text>
+  <text x="875" y="398" class="h">Δx_set = L0 − L_set,bottom</text>
+  <text x="875" y="438" class="h" fill="#d52b1e">F_total = 3 k Δx_set</text>
+  <text x="875" y="482" class="body">k는 spring별 실측값 사용</text>
+  <text x="875" y="518" class="body">Torque가 아니라 설치 길이 관리</text>
+  <text x="875" y="560" class="small">L_set,bottom &gt; spring solid height</text>
+  <text x="875" y="584" class="small">+ 제조사 안전 margin 필수</text>
+
+  <rect x="70" y="632" width="1050" height="48" rx="8" fill="#fff2ef" stroke="#d52b1e" stroke-width="2.5"/>
+  <text x="90" y="663" class="body" fill="#b21f16">Stop sleeve는 spring 과압축을, 별도의 forward-travel stop은 PMT/pad의 최대 전진량을 제한한다.</text>
+
+  <!-- Panel B floating pusher -->
+  <rect x="1185" y="120" width="1175" height="585" class="panel"/>
+  <text x="1215" y="164" class="pt">B. Floating pusher cup 확대 단면</text>
+  <text x="1215" y="196" class="body">Rear plate의 작은 기울어짐을 PMT에 그대로 전달하지 않는 간단한 compliant-float 구조.</text>
+
+  <!-- rigid PMT support -->
+  <path d="M1240 310 H1530 V550 H1240 Q1205 550 1205 515 V345 Q1205 310 1240 310 Z" fill="#334451" stroke="#1b2832" stroke-width="5"/>
+  <rect x="1450" y="330" width="105" height="200" rx="18" fill="#202b35" stroke="#101820" stroke-width="4"/>
+  <text x="1340" y="416" class="h" fill="#fff" text-anchor="middle">PMT rigid support</text>
+  <text x="1340" y="449" class="body" fill="#edf3f7" text-anchor="middle">제조사가 허용한 collar</text>
+  <text x="1340" y="478" class="small" fill="#edf3f7" text-anchor="middle">또는 검증된 support sleeve</text>
+
+  <!-- liner and cup -->
+  <rect x="1548" y="324" width="24" height="212" rx="8" fill="#f598aa" stroke="#b84c64" stroke-width="3"/>
+  <path d="M1568 285 H1760 Q1815 285 1835 340 V520 Q1815 575 1760 575 H1568 V535 H1735 V325 H1568 Z"
+        fill="#dac5ec" stroke="#704991" stroke-width="5"/>
+
+  <!-- compliant float pads -->
+  <path d="M1828 345 Q1850 323 1872 345 L1888 374 L1872 403 Q1850 425 1828 403 L1812 374 Z" fill="#7bc8a4" stroke="#2f7c60" stroke-width="4"/>
+  <path d="M1828 457 Q1850 435 1872 457 L1888 486 L1872 515 Q1850 537 1828 515 L1812 486 Z" fill="#7bc8a4" stroke="#2f7c60" stroke-width="4"/>
+
+  <!-- rear plate -->
+  <rect x="1890" y="250" width="58" height="360" rx="8" fill="url(#metal2)" stroke="#35495a" stroke-width="5"/>
+  <circle cx="1919" cy="374" r="12" fill="#cad4dc" stroke="#455763" stroke-width="3"/>
+  <circle cx="1919" cy="486" r="12" fill="#cad4dc" stroke="#455763" stroke-width="3"/>
+
+  <!-- loose retention shoulder bolts -->
+  <line x1="1919" y1="374" x2="1785" y2="374" stroke="#9b6f1e" stroke-width="10"/>
+  <line x1="1919" y1="486" x2="1785" y2="486" stroke="#9b6f1e" stroke-width="10"/>
+  <circle cx="1919" cy="374" r="18" fill="#c28c2d" stroke="#5b400f" stroke-width="4"/>
+  <circle cx="1919" cy="486" r="18" fill="#c28c2d" stroke="#5b400f" stroke-width="4"/>
+  <path d="M1780 355 H1802 V393 H1780" fill="none" stroke="#536371" stroke-width="4"/>
+  <path d="M1780 467 H1802 V505 H1780" fill="none" stroke="#536371" stroke-width="4"/>
+
+  <!-- cable clearance -->
+  <path d="M1490 430 H1660 Q1700 430 1700 470 V610 Q1700 640 1740 640 H2050" fill="none" stroke="#151d24" stroke-width="20"/>
+  <path d="M1490 430 H1660 Q1700 430 1700 470 V610 Q1700 640 1740 640 H2050" fill="none" stroke="#6c7882" stroke-width="5"/>
+
+  <!-- force arrow -->
+  <line x1="2170" y1="430" x2="1960" y2="430" class="force"/>
+  <polygon points="1948,430 1972,417 1972,443" fill="#d52b1e"/>
+  <text x="2025" y="409" class="h" fill="#d52b1e">F_preload</text>
+
+  <!-- tilt indication -->
+  <path d="M1790 270 A80 80 0 0 1 1870 250" fill="none" stroke="#2f7c60" stroke-width="4" stroke-dasharray="7 5"/>
+  <text x="1790" y="240" class="h" fill="#2f7c60">±α self-alignment</text>
+
+  <!-- labels -->
+  <text x="1490" y="272" class="body">TPU / silicone liner</text>
+  <path d="M1590 280 L1560 324" class="lead"/>
+  <text x="1990" y="295" class="body">Sliding rear plate</text>
+  <path d="M1990 305 L1948 325" class="lead"/>
+  <text x="1985" y="340" class="body">Retention shoulder screw</text>
+  <text x="1985" y="365" class="small">retention only · clearance 유지</text>
+  <text x="1985" y="387" class="tiny" fill="#b21f16">완전 조임 금지</text>
+  <path d="M1980 395 L1935 374" class="lead"/>
+  <text x="2020" y="515" class="body">3× compliant pad @ 120°</text>
+  <path d="M2010 525 L1880 486" class="lead"/>
+  <text x="1990" y="588" class="body">Cable clearance</text>
+  <text x="1990" y="613" class="small">+ 독립 strain relief</text>
+  <text x="1300" y="590" class="h">Pusher cup — 넓은 환형 접촉</text>
+  <path d="M1560 580 L1645 540" class="lead"/>
+
+  <rect x="1215" y="622" width="1115" height="58" rx="8" fill="#fdeaea" stroke="#bd2727" stroke-width="2.5"/>
+  <text x="1235" y="658" class="body" fill="#a41616">기존 rear cover가 PMT의 허용 support에 강체 연결되어 있지 않다면 cover를 밀지 말고 별도 pusher collar를 추가한다.</text>
+
+  <!-- Panel C exploded assembly -->
+  <rect x="40" y="730" width="1480" height="725" class="panel"/>
+  <text x="70" y="774" class="pt">C. 분해 조립도와 조립 순서</text>
+  <line x1="90" y1="1045" x2="1460" y2="1045" stroke="#7d8b98" stroke-width="2" stroke-dasharray="13 8 3 8"/>
+
+  <!-- continuous tie rods: all exploded parts slide along this load path -->
+  <line x1="120" y1="900" x2="1445" y2="900" class="rod"/>
+  <line x1="120" y1="1190" x2="1445" y2="1190" class="rod"/>
+  <text x="520" y="885" class="body" fill="#7a5512">3× M4/M5 tie rod @120° — 전개도에는 2개 표시</text>
+
+  <!-- exploded components -->
+  <rect x="92" y="890" width="58" height="310" fill="url(#metal2)" stroke="#34495e" stroke-width="5"/>
+  <text x="121" y="1240" class="body" text-anchor="middle">① Front</text>
+  <text x="121" y="1265" class="body" text-anchor="middle">flange</text>
+
+  <rect x="195" y="920" width="145" height="250" rx="8" fill="#b6e1ef" stroke="#287f9e" stroke-width="5"/>
+  <text x="267" y="1240" class="body" text-anchor="middle">② Acrylic</text>
+
+  <rect x="380" y="920" width="18" height="250" rx="5" fill="#67c57b" stroke="#25743c" stroke-width="4"/>
+  <text x="389" y="1240" class="body" text-anchor="middle">③ Pad</text>
+
+  <path d="M445 920 C490 920 525 950 560 990 C590 1020 590 1070 560 1100 C525 1140 490 1170 445 1170 Z" fill="#dbe8f4" stroke="#34495e" stroke-width="5"/>
+  <rect x="540" y="975" width="405" height="140" rx="65" fill="#556a7d" stroke="#293b4b" stroke-width="5"/>
+  <rect x="870" y="995" width="110" height="100" rx="15" fill="#202b35"/>
+  <text x="720" y="1053" class="h" fill="#fff" text-anchor="middle">④ PMT</text>
+  <text x="720" y="1081" class="small" fill="#eef4f8" text-anchor="middle">centering rings 포함</text>
+
+  <path d="M1028 900 H1110 Q1140 900 1150 930 V1160 Q1140 1190 1110 1190 H1028 V1160 H1090 V930 H1028 Z" fill="#dac5ec" stroke="#704991" stroke-width="5"/>
+  <path d="M1018 930 H1040 V1160 H1018" fill="none" stroke="#f598aa" stroke-width="13"/>
+  <text x="1085" y="1240" class="body" text-anchor="middle">⑤ Pusher</text>
+  <text x="1085" y="1265" class="small" text-anchor="middle">+ liner</text>
+
+  <rect x="1195" y="870" width="43" height="350" rx="7" fill="url(#metal2)" stroke="#35495a" stroke-width="5"/>
+  <text x="1217" y="1240" class="body" text-anchor="middle">⑥ Rear</text>
+  <text x="1217" y="1265" class="small" text-anchor="middle">plate</text>
+
+  <polyline points="1270,900 1282,880 1298,920 1314,880 1330,920 1346,880 1362,920 1378,900" fill="none" stroke="#e47c12" stroke-width="8"/>
+  <polyline points="1270,1190 1282,1170 1298,1210 1314,1170 1330,1210 1346,1170 1362,1210 1378,1190" fill="none" stroke="#e47c12" stroke-width="8"/>
+  <polygon points="1380,875 1420,875 1436,900 1420,925 1380,925" fill="#c28c2d" stroke="#5b400f" stroke-width="3"/>
+  <polygon points="1380,1165 1420,1165 1436,1190 1420,1215 1380,1215" fill="#c28c2d" stroke="#5b400f" stroke-width="3"/>
+  <text x="1360" y="1240" class="body" text-anchor="middle">⑦ 3× spring</text>
+  <text x="1360" y="1265" class="small" text-anchor="middle">stop / washer / nuts</text>
+
+  <path d="M430 840 C750 805 1230 805 1460 840 V1250" fill="none" stroke="#7b3fa0" stroke-width="5" stroke-dasharray="14 9"/>
+  <text x="1160" y="825" class="body" fill="#7b3fa0">⑧ 탈착식 light-tight shroud</text>
+
+  <!-- steps -->
+  <rect x="70" y="1300" width="1415" height="120" rx="10" fill="#eef5fb" stroke="#64839e" stroke-width="2.5"/>
+  <text x="90" y="1335" class="h">조립</text>
+  <text x="170" y="1335" class="body">1) Flange/rod 고정 → 2) Pad/PMT 무하중 정렬 → 3) Pusher/rear plate 장착</text>
+  <text x="170" y="1368" class="body">4) Spring/stop/nut 장착 → 5) Nut 1→2→3을 1/2회전씩 순환 → 6) 세 설치 길이 동일 확인</text>
+  <text x="170" y="1401" class="body">7) Spring stop sleeve bottom 후 jam nut+witness mark → 8) Cable relief → 9) Shroud</text>
+
+  <!-- Panel D BOM / parameters -->
+  <rect x="1545" y="730" width="815" height="725" class="panel"/>
+  <text x="1575" y="774" class="pt">D. 최소 BOM / 확정할 변수</text>
+
+  <!-- table header -->
+  <rect x="1575" y="805" width="755" height="42" fill="#d9e5ef" stroke="#7590a6" stroke-width="2"/>
+  <text x="1590" y="833" class="h">#</text>
+  <text x="1640" y="833" class="h">부품 / 수량</text>
+  <text x="1975" y="833" class="h">권장 시작 사양</text>
+
+  <!-- table rows -->
+  <g class="body">
+    <rect x="1575" y="847" width="755" height="48" class="cell"/>
+    <text x="1590" y="879">1</text><text x="1640" y="879">Front reaction flange ×1</text><text x="1975" y="879">기존 사각부용 split adapter</text>
+    <rect x="1575" y="895" width="755" height="48" class="cell"/>
+    <text x="1590" y="927">2</text><text x="1640" y="927">Tie rod ×3</text><text x="1975" y="927">M4/M5, 비자성 확인</text>
+    <rect x="1575" y="943" width="755" height="48" class="cell"/>
+    <text x="1590" y="975">3</text><text x="1640" y="975">Sliding rear plate ×1</text><text x="1975" y="975">Al/POM/보강 polymer</text>
+    <rect x="1575" y="991" width="755" height="48" class="cell"/>
+    <text x="1590" y="1023">4</text><text x="1640" y="1023">Floating pusher ×1</text><text x="1975" y="1023">POM/nylon + TPU liner</text>
+    <rect x="1575" y="1039" width="755" height="48" class="cell"/>
+    <text x="1590" y="1071">5</text><text x="1640" y="1071">Matched spring ×3</text><text x="1975" y="1071">동일 lot, k 개별 실측</text>
+    <rect x="1575" y="1087" width="755" height="48" class="cell"/>
+    <text x="1590" y="1119">6</text><text x="1640" y="1119">Stop sleeve / shim ×3</text><text x="1975" y="1119">동일 길이, Al/brass</text>
+    <rect x="1575" y="1135" width="755" height="48" class="cell"/>
+    <text x="1590" y="1167">7</text><text x="1640" y="1167">Washer + adjust/jam nut</text><text x="1975" y="1167">각 rod 1 set</text>
+    <rect x="1575" y="1183" width="755" height="48" class="cell"/>
+    <text x="1590" y="1215">8</text><text x="1640" y="1215">Bushing / hard stop</text><text x="1975" y="1215">plate binding 방지</text>
+    <rect x="1575" y="1231" width="755" height="48" class="cell"/>
+    <text x="1590" y="1263">9</text><text x="1640" y="1263">Cable relief / shroud</text><text x="1975" y="1263">plate와 독립 고정</text>
+  </g>
+
+  <rect x="1575" y="1300" width="755" height="120" rx="10" fill="#fff3ca" stroke="#d39a00" stroke-width="2.5"/>
+  <text x="1595" y="1336" class="h">CAD 전에 반드시 입력할 값</text>
+  <text x="1595" y="1369" class="body">D_PMT,max · D_BC · cable hole/굽힘반경 · t_pad</text>
+  <text x="1595" y="1401" class="body">δ_max · s_max · k · L0 · L_set,bottom · pusher 접촉 ID/OD</text>
+</svg>

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "variant_id": "underfill_2L_current",
+      "description": "Current exact-2-L-underfill optical model",
+      "parameters": {
+        "fill_state": "underfill_2L",
+        "ptfe_model": "provisional"
+      },
+      "roots": {
+        "Cs137": "../../results/simulation/data_mc_optical_gel/20260819_current_geometry_20000evt/Cs137_underfill_2L_mc.root",
+        "Co60": "../../results/simulation/data_mc_optical_gel/20260819_current_geometry_20000evt/Co60_underfill_2L_mc.root"
+      }
+    },
+    {
+      "variant_id": "full_fill_current",
+      "description": "Current full-fill optical model",
+      "parameters": {
+        "fill_state": "full",
+        "ptfe_model": "provisional"
+      },
+      "roots": {
+        "Cs137": "../../results/simulation/data_mc_optical_gel/20260819_current_geometry_20000evt/Cs137_mc.root",
+        "Co60": "../../results/simulation/data_mc_optical_gel/20260819_current_geometry_20000evt/Co60_mc.root"
+      }
+    }
+  ]
+}

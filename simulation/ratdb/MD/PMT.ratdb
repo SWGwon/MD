@@ -1,0 +1,142 @@
+{
+name: "PMT",
+index: "r12860",
+valid_begin: [0,0],
+valid_end: [0,0],
+
+construction: "toroidal",
+
+dynode_material: "stainless_steel",
+glass_material: "glass",
+pmt_vacuum_material: "pmt_vacuum",
+photocathode_surface: "photocathode_r12860",
+photocathode_MINrho: 230.0d,
+photocathode_MAXrho: 254.0d,
+mirror_surface: "mirror",
+dynode_surface: "stainless_steel",
+
+dynode_radius: 27.5, // mm
+dynode_top:   -5.9, // mm
+wall_thickness: 3.0, // mm
+
+z_edge: [ 188.00d, 116.71d, 0.00d, -116.71d, -136.05d, -195.00d, -282.00d, -355.00d, -370.00d, -422.00d ],
+rho_edge: [ 0.0d, 198.55d, 254.00d, 198.55d, 165.40d, 127.00d, 127.00d, 53.00d, 41.35d, 41.35d ],
+z_origin: [ -127.00d, 0.00d, 0.00d, 127.00d, -195.00d, -195.00d, -280.00d, -370.00d, -370.00d ],
+
+}
+
+{
+name: "PMT",
+index: "h7195",
+valid_begin: [0,0],
+valid_end: [0,0],
+
+construction: "toroidal",
+
+dynode_material: "stainless_steel",
+glass_material: "glass",
+pmt_vacuum_material: "pmt_vacuum", // dilute air
+photocathode_surface: "photocathode_R11065",
+photocathode_MINrho: 23.0d,
+photocathode_MAXrho: 26.5d,
+mirror_surface: "mirror",
+dynode_surface: "stainless_steel",
+
+dynode_radius: 23.0, // mm
+dynode_top:   -30.0, // mm
+wall_thickness: 3.0, // mm
+
+z_edge:   [ 4.020,  		1.00,   0.00, -16.75,   -30.00, -32.00, -211.0], // rough guess. Photocathode details are wrong
+rho_edge: [ 30.0 , 30.0, 30.0,  30.0,  30.0, 30.0, 30.0 ],   // this assumes that the photocathode covers the entire front face of the PMT
+z_origin: [ -1000000.00,  	0.00,   0.00,  10000.00,  31.00, 0.00],      // and wraps back another 1mm, in reality the photocathode diameter is ~64mm 
+
+noise_rate: 10000.0, // Hz
+}
+
+
+{
+name: "PMT",
+index: "et9821b", //BNL WbLS 3-inch (78mm per data sheet), flat face
+valid_begin: [0,0],
+valid_end: [0,0],
+
+construction: "revolution",
+
+dynode_material: "stainless_steel",
+glass_material: "glass",
+pmt_vacuum_material: "pmt_vacuum", // dilute air
+photocathode_surface: "photocathode_et9821b",
+mirror_surface: "mirror",
+
+dynode_surface: "stainless_steel",
+dynode_radius: 27.5, // mm
+dynode_top:   -30.0, // mm
+dynode_height: 2.0, //mm
+
+z_inner: [2.0, 2.0, 1.0, 0.5, 0.0, -50, -100, -150.4],
+//Active surface diameter 67mm
+rho_inner: [0.0, 33.5, 33.5, 33.5, 33.5, 33.5, 33.5, 33.5],
+z_edge: [4.0, 4.0, 0.0, -150.4],
+rho_edge: [0.0, 39.0, 39.0, 39.0],
+}
+
+{
+name: "PMT",
+index: "et9954b", //BNL WbLS 2-inch (51mm per data sheet), flat face
+valid_begin: [0,0],
+valid_end: [0,0],
+
+construction: "revolution",
+
+dynode_material: "stainless_steel",
+glass_material: "glass",
+pmt_vacuum_material: "pmt_vacuum", // dilute air
+photocathode_surface: "photocathode_et9954b",
+mirror_surface: "mirror",
+
+dynode_surface: "stainless_steel",
+dynode_radius: 10.0, // mm
+dynode_top:   -10.0, // mm
+dynode_height: 2.0, //mm
+
+z_inner: [2.0, 2.0, 1.0, 0.5, 0.0, -50.0, -75.0, -98.0],
+//Active surface diameter 46mm
+rho_inner: [0.0, 23.0, 23.0, 23.0, 23.0, 23.0, 23.0, 23.0],
+
+z_edge: [4.0, 4.0, 0.0, -98.0],
+rho_edge: [0.0, 25.5, 25.5, 25.5],
+
+}
+
+{
+name: "PMT",
+index: "h6527",  // Hamamatsu H6527 / R1250 optical-core surrogate
+valid_begin: [0,0],
+valid_end: [0,0],
+
+construction: "revolution",
+
+dynode_material: "stainless_steel",
+glass_material: "glass",
+pmt_vacuum_material: "pmt_vacuum", // dilute air
+photocathode_surface: "photocathode_h6527",
+mirror_surface: "mirror",
+
+dynode_surface: "stainless_steel",
+dynode_radius: 27.0, // mm
+dynode_top:   -30.00, // mm
+dynode_height:   318.00, // mm
+
+// The official H6527 outline specifies an R1250 face-envelope diameter of
+// 133 +/- 2 mm and a minimum 120 mm photocathode.  The first two inner points
+// therefore make the active flat inner face exactly 120 mm in diameter; the
+// front/body outer radius uses the nominal 66.5 mm glass envelope.  The axial
+// profile remains the legacy fast-optics surrogate (356 mm overall) so the
+// separately placed passive H6527 case/housing can be changed without
+// disturbing RAT's GLG4 PMT optical model.
+z_inner: [2.0, 2.0, -134.0, -184.0, -352.0],
+rho_inner: [0.0, 60.0, 60.0, 27.5, 27.5],
+
+z_edge: [4.0, 4.0, -136.0, -186.0, -352.0],
+rho_edge: [0.0, 66.5, 66.5, 29.5, 29.5],
+}

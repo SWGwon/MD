@@ -1,0 +1,8 @@
+# Equal-volume cylinder with exactly 2 L less Gd-LS (make_cylinder_geo.py
+# --underfill-2l): 23.30 mm headspace, liquid level 72.61 mm above the axis.
+/control/getEnv MD_RATPAC_PROJECT_ROOT
+/rat/db/load {MD_RATPAC_PROJECT_ROOT}/simulation/ratdb/MD
+/rat/db/load {MD_RATPAC_PROJECT_ROOT}/simulation/studies/cylinder_shape_comparison/generated/underfill_2L/CYLINDER_POSINFO.ratdb
+/rat/db/load {MD_RATPAC_PROJECT_ROOT}/simulation/studies/cylinder_shape_comparison/generated/underfill_2L/CYLINDER_POLYGONS.ratdb
+/rat/db/set DETECTOR geo_file "{MD_RATPAC_PROJECT_ROOT}/simulation/studies/cylinder_shape_comparison/generated/underfill_2L/MD_cylinder.geo"
+/run/initialize

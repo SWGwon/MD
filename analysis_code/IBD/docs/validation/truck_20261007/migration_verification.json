@@ -1,0 +1,118 @@
+{
+  "field": [
+    {
+      "file": "parking_1_run001_part48_prod.root",
+      "records": 131120,
+      "main_quality_count": 92387,
+      "charge_all_records_exact": true,
+      "psd_quality_records_exact": true,
+      "main_quality_exact": true,
+      "old_count": 110,
+      "new_count": 110,
+      "common": 110,
+      "new_only": [],
+      "old_only": []
+    },
+    {
+      "file": "parking_1_mod_run005_part47_prod.root",
+      "records": 88292,
+      "main_quality_count": 61317,
+      "charge_all_records_exact": true,
+      "psd_quality_records_exact": true,
+      "main_quality_exact": true,
+      "old_count": 58,
+      "new_count": 58,
+      "common": 58,
+      "new_only": [],
+      "old_only": []
+    },
+    {
+      "file": "parking_2_mod_run007_part07_prod.root",
+      "records": 581632,
+      "main_quality_count": 406416,
+      "charge_all_records_exact": true,
+      "psd_quality_records_exact": true,
+      "main_quality_exact": true,
+      "old_count": 444,
+      "new_count": 444,
+      "common": 444,
+      "new_only": [],
+      "old_only": []
+    }
+  ],
+  "sources": [
+    {
+      "source": "background",
+      "total_records": 113983,
+      "raw_sha256_verified": true,
+      "compared_waveforms": 12288,
+      "q220_exact": true,
+      "q40_quality_records_exact": true,
+      "q40_invalid_gate_difference_count": 21,
+      "psd_quality_records_exact": true,
+      "sampled_gamma_count": 6517,
+      "sampled_delayed_role_count": 1060
+    },
+    {
+      "source": "Cs",
+      "total_records": 1037483,
+      "raw_sha256_verified": true,
+      "compared_waveforms": 12288,
+      "q220_exact": true,
+      "q40_quality_records_exact": true,
+      "q40_invalid_gate_difference_count": 9,
+      "psd_quality_records_exact": true,
+      "sampled_gamma_count": 8191,
+      "sampled_delayed_role_count": 124
+    },
+    {
+      "source": "Ba133",
+      "total_records": 559526,
+      "raw_sha256_verified": true,
+      "compared_waveforms": 12288,
+      "q220_exact": true,
+      "q40_quality_records_exact": true,
+      "q40_invalid_gate_difference_count": 5,
+      "psd_quality_records_exact": true,
+      "sampled_gamma_count": 5339,
+      "sampled_delayed_role_count": 37
+    },
+    {
+      "source": "Co60",
+      "total_records": 588561,
+      "raw_sha256_verified": true,
+      "compared_waveforms": 12288,
+      "q220_exact": true,
+      "q40_quality_records_exact": true,
+      "q40_invalid_gate_difference_count": 4,
+      "psd_quality_records_exact": true,
+      "sampled_gamma_count": 9588,
+      "sampled_delayed_role_count": 1149
+    },
+    {
+      "source": "AmBe",
+      "total_records": 1724558,
+      "raw_sha256_verified": true,
+      "compared_waveforms": 12288,
+      "q220_exact": true,
+      "q40_quality_records_exact": true,
+      "q40_invalid_gate_difference_count": 9,
+      "psd_quality_records_exact": true,
+      "sampled_gamma_count": 679,
+      "sampled_delayed_role_count": 140
+    },
+    {
+      "source": "Cf",
+      "total_records": 267775,
+      "raw_sha256_verified": true,
+      "compared_waveforms": 12288,
+      "q220_exact": true,
+      "q40_quality_records_exact": true,
+      "q40_invalid_gate_difference_count": 13,
+      "psd_quality_records_exact": true,
+      "sampled_gamma_count": 7523,
+      "sampled_delayed_role_count": 1943
+    }
+  ],
+  "interpretation": "Migration parity; not IBD physics efficiency validation"
+}

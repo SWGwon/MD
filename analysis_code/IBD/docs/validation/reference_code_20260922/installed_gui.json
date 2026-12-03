@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "package": "/home/sgwon/MD/analysis_code/IBD/.venv-s08/lib/python3.12/site-packages/ibd_analysis/__init__.py",
+  "plot_version": "ibd-diagnostic-plots-2",
+  "qt_platform": "offscreen",
+  "selector_entries": 17,
+  "new_graphs": [
+    "accidental_prompt",
+    "accidental_delayed",
+    "shift_prompt_shape",
+    "multiplicity_dt"
+  ],
+  "all_new_graphs_available_and_save_enabled": true,
+  "bins": [
+    20,
+    40,
+    80
+  ]
+}

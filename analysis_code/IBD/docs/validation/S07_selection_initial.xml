@@ -1,0 +1,658 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="19" skipped="0" tests="61" time="6.822" timestamp="2026-09-12T13:21:34.506582+09:00" hostname="system"><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[no_signal-no_signal]" time="0.032" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[no_signal-signal]" time="0.031" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[no_signal-unobserved]" time="0.030" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[no_signal-invalid]" time="0.030" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[signal-no_signal]" time="0.030" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[signal-signal]" time="0.030" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[signal-unobserved]" time="0.031" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[signal-invalid]" time="0.031" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[unobserved-no_signal]" time="0.030" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[unobserved-signal]" time="0.031" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[unobserved-unobserved]" time="0.032" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[unobserved-invalid]" time="0.032" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[invalid-no_signal]" time="0.032" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[invalid-signal]" time="0.033" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[invalid-unobserved]" time="0.032" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[invalid-invalid]" time="0.032" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[0]" time="0.006"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment&#10;  Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 0
+tmp_path = PosixPath('/tmp/pytest-of-sgwon/pytest-50/test_exhaustive_random_pairs_c0')
+
+    @pytest.mark.parametrize("seed", range(32))
+    def test_exhaustive_random_pairs_chunk_gti_unknown(seed, tmp_path):
+        rng = np.random.default_rng(seed)
+        times = np.r_[0, np.sort(rng.integers(0,120,24))*8, 1000]
+        states = ("no_signal",)*7 + ("signal", "unobserved", "invalid")
+        events = [event(int(t), float(rng.choice([8,10,15,19,20,29,30])), bool(rng.integers(0,5)), str(rng.choice(states)), str(rng.choice(states))) for t in times]
+        cfg = config()
+        cfg = cfg.validated_replace(dt_min_ns=0 if seed%2 else 16, final_selection="all_pairs",
+            multiplicity=cfg.multiplicity.validated_replace(
+                population="all_source_records" if seed%3 == 0 else "main_like",
+                main_like_window=None if seed%3 == 0 else cfg.multiplicity.main_like_window,
+                max_extra_events=seed%4, after_delayed_ns=0 if seed%2 else 16,
+                shared_event_policy="allow" if seed%2 else "reject"))
+        good = [(0,480),(560,1000)] if seed%4 == 0 else [(0,1000)]
+        unknown = [(312,336)] if seed%5 == 0 else []
+&gt;       check(fixture(events, good, unknown), events, cfg, (1,7,100), good, unknown, tmp_path/"checkpoint.npz")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/acceptance/test_selection.py:67: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'t': 0, 'q': 15.0, 'main': True, 's2': 'no_signal', ...}, {'t': 0, 'q': 29.0, 'main': True, 's2': 'unobserved', ...}...72, 'q': 15.0, 'main': False, 's2': 'no_signal', ...}, {'t': 168, 'q': 8.0, 'main': True, 's2': 'no_signal', ...}, ...]
+good = [(0, 480), (560, 1000)], unknown = [(312, 336)]
+sha = '7777777777777777777777777777777777777777777777777777777777777777'
+
+    def fixture(events, good=None, unknown=(), sha="7"*64):
+        n, stop, origin = len(events), events[-1]["t"], 2**64 - 10_000_000
+        good = [(0, stop)] if good is None else good
+&gt;       seg = Segment(segment_id=segment_id(sha, "phys_tree", 2, 0, n), file_sha256=sha, file_id=file_id(sha), tree_cycle=2,
+            entry_start=0, entry_stop=n, first_ttt=origin, last_ttt=origin+stop//8, elapsed_ns=stop, boundary_reason="dataset_start",
+            good_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 GTI") for l,r in good),
+            stream_unknown_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 damaged stream") for l,r in unknown))
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment
+E         Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/support.py:33: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[1]" time="0.222" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[2]" time="0.227" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[3]" time="0.251" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[4]" time="0.244" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[5]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment&#10;  Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 5
+tmp_path = PosixPath('/tmp/pytest-of-sgwon/pytest-50/test_exhaustive_random_pairs_c5')
+
+    @pytest.mark.parametrize("seed", range(32))
+    def test_exhaustive_random_pairs_chunk_gti_unknown(seed, tmp_path):
+        rng = np.random.default_rng(seed)
+        times = np.r_[0, np.sort(rng.integers(0,120,24))*8, 1000]
+        states = ("no_signal",)*7 + ("signal", "unobserved", "invalid")
+        events = [event(int(t), float(rng.choice([8,10,15,19,20,29,30])), bool(rng.integers(0,5)), str(rng.choice(states)), str(rng.choice(states))) for t in times]
+        cfg = config()
+        cfg = cfg.validated_replace(dt_min_ns=0 if seed%2 else 16, final_selection="all_pairs",
+            multiplicity=cfg.multiplicity.validated_replace(
+                population="all_source_records" if seed%3 == 0 else "main_like",
+                main_like_window=None if seed%3 == 0 else cfg.multiplicity.main_like_window,
+                max_extra_events=seed%4, after_delayed_ns=0 if seed%2 else 16,
+                shared_event_policy="allow" if seed%2 else "reject"))
+        good = [(0,480),(560,1000)] if seed%4 == 0 else [(0,1000)]
+        unknown = [(312,336)] if seed%5 == 0 else []
+&gt;       check(fixture(events, good, unknown), events, cfg, (1,7,100), good, unknown, tmp_path/"checkpoint.npz")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/acceptance/test_selection.py:67: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'t': 0, 'q': 10.0, 'main': True, 's2': 'no_signal', ...}, {'t': 0, 'q': 10.0, 'main': True, 's2': 'signal', ...}, {'...': 40, 'q': 30.0, 'main': True, 's2': 'invalid', ...}, {'t': 48, 'q': 15.0, 'main': True, 's2': 'no_signal', ...}, ...]
+good = [(0, 1000)], unknown = [(312, 336)]
+sha = '7777777777777777777777777777777777777777777777777777777777777777'
+
+    def fixture(events, good=None, unknown=(), sha="7"*64):
+        n, stop, origin = len(events), events[-1]["t"], 2**64 - 10_000_000
+        good = [(0, stop)] if good is None else good
+&gt;       seg = Segment(segment_id=segment_id(sha, "phys_tree", 2, 0, n), file_sha256=sha, file_id=file_id(sha), tree_cycle=2,
+            entry_start=0, entry_stop=n, first_ttt=origin, last_ttt=origin+stop//8, elapsed_ns=stop, boundary_reason="dataset_start",
+            good_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 GTI") for l,r in good),
+            stream_unknown_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 damaged stream") for l,r in unknown))
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment
+E         Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/support.py:33: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[6]" time="0.217" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[7]" time="0.252" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[8]" time="0.214" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[9]" time="0.287" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[10]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment&#10;  Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 10
+tmp_path = PosixPath('/tmp/pytest-of-sgwon/pytest-50/test_exhaustive_random_pairs_c10')
+
+    @pytest.mark.parametrize("seed", range(32))
+    def test_exhaustive_random_pairs_chunk_gti_unknown(seed, tmp_path):
+        rng = np.random.default_rng(seed)
+        times = np.r_[0, np.sort(rng.integers(0,120,24))*8, 1000]
+        states = ("no_signal",)*7 + ("signal", "unobserved", "invalid")
+        events = [event(int(t), float(rng.choice([8,10,15,19,20,29,30])), bool(rng.integers(0,5)), str(rng.choice(states)), str(rng.choice(states))) for t in times]
+        cfg = config()
+        cfg = cfg.validated_replace(dt_min_ns=0 if seed%2 else 16, final_selection="all_pairs",
+            multiplicity=cfg.multiplicity.validated_replace(
+                population="all_source_records" if seed%3 == 0 else "main_like",
+                main_like_window=None if seed%3 == 0 else cfg.multiplicity.main_like_window,
+                max_extra_events=seed%4, after_delayed_ns=0 if seed%2 else 16,
+                shared_event_policy="allow" if seed%2 else "reject"))
+        good = [(0,480),(560,1000)] if seed%4 == 0 else [(0,1000)]
+        unknown = [(312,336)] if seed%5 == 0 else []
+&gt;       check(fixture(events, good, unknown), events, cfg, (1,7,100), good, unknown, tmp_path/"checkpoint.npz")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/acceptance/test_selection.py:67: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'t': 0, 'q': 29.0, 'main': True, 's2': 'invalid', ...}, {'t': 0, 'q': 30.0, 'main': True, 's2': 'no_signal', ...}, {...36, 'q': 29.0, 'main': True, 's2': 'no_signal', ...}, {'t': 144, 'q': 20.0, 'main': True, 's2': 'no_signal', ...}, ...]
+good = [(0, 1000)], unknown = [(312, 336)]
+sha = '7777777777777777777777777777777777777777777777777777777777777777'
+
+    def fixture(events, good=None, unknown=(), sha="7"*64):
+        n, stop, origin = len(events), events[-1]["t"], 2**64 - 10_000_000
+        good = [(0, stop)] if good is None else good
+&gt;       seg = Segment(segment_id=segment_id(sha, "phys_tree", 2, 0, n), file_sha256=sha, file_id=file_id(sha), tree_cycle=2,
+            entry_start=0, entry_stop=n, first_ttt=origin, last_ttt=origin+stop//8, elapsed_ns=stop, boundary_reason="dataset_start",
+            good_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 GTI") for l,r in good),
+            stream_unknown_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 damaged stream") for l,r in unknown))
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment
+E         Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/support.py:33: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[11]" time="0.273" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[12]" time="0.211" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[13]" time="0.325" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[14]" time="0.235" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[15]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment&#10;  Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 15
+tmp_path = PosixPath('/tmp/pytest-of-sgwon/pytest-50/test_exhaustive_random_pairs_c15')
+
+    @pytest.mark.parametrize("seed", range(32))
+    def test_exhaustive_random_pairs_chunk_gti_unknown(seed, tmp_path):
+        rng = np.random.default_rng(seed)
+        times = np.r_[0, np.sort(rng.integers(0,120,24))*8, 1000]
+        states = ("no_signal",)*7 + ("signal", "unobserved", "invalid")
+        events = [event(int(t), float(rng.choice([8,10,15,19,20,29,30])), bool(rng.integers(0,5)), str(rng.choice(states)), str(rng.choice(states))) for t in times]
+        cfg = config()
+        cfg = cfg.validated_replace(dt_min_ns=0 if seed%2 else 16, final_selection="all_pairs",
+            multiplicity=cfg.multiplicity.validated_replace(
+                population="all_source_records" if seed%3 == 0 else "main_like",
+                main_like_window=None if seed%3 == 0 else cfg.multiplicity.main_like_window,
+                max_extra_events=seed%4, after_delayed_ns=0 if seed%2 else 16,
+                shared_event_policy="allow" if seed%2 else "reject"))
+        good = [(0,480),(560,1000)] if seed%4 == 0 else [(0,1000)]
+        unknown = [(312,336)] if seed%5 == 0 else []
+&gt;       check(fixture(events, good, unknown), events, cfg, (1,7,100), good, unknown, tmp_path/"checkpoint.npz")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/acceptance/test_selection.py:67: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'t': 0, 'q': 8.0, 'main': True, 's2': 'no_signal', ...}, {'t': 40, 'q': 30.0, 'main': False, 's2': 'invalid', ...}, ...192, 'q': 30.0, 'main': True, 's2': 'no_signal', ...}, {'t': 200, 'q': 8.0, 'main': True, 's2': 'no_signal', ...}, ...]
+good = [(0, 1000)], unknown = [(312, 336)]
+sha = '7777777777777777777777777777777777777777777777777777777777777777'
+
+    def fixture(events, good=None, unknown=(), sha="7"*64):
+        n, stop, origin = len(events), events[-1]["t"], 2**64 - 10_000_000
+        good = [(0, stop)] if good is None else good
+&gt;       seg = Segment(segment_id=segment_id(sha, "phys_tree", 2, 0, n), file_sha256=sha, file_id=file_id(sha), tree_cycle=2,
+            entry_start=0, entry_stop=n, first_ttt=origin, last_ttt=origin+stop//8, elapsed_ns=stop, boundary_reason="dataset_start",
+            good_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 GTI") for l,r in good),
+            stream_unknown_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 damaged stream") for l,r in unknown))
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment
+E         Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/support.py:33: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[16]" time="0.242" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[17]" time="0.227" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[18]" time="0.206" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[19]" time="0.258" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[20]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment&#10;  Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 20
+tmp_path = PosixPath('/tmp/pytest-of-sgwon/pytest-50/test_exhaustive_random_pairs_c20')
+
+    @pytest.mark.parametrize("seed", range(32))
+    def test_exhaustive_random_pairs_chunk_gti_unknown(seed, tmp_path):
+        rng = np.random.default_rng(seed)
+        times = np.r_[0, np.sort(rng.integers(0,120,24))*8, 1000]
+        states = ("no_signal",)*7 + ("signal", "unobserved", "invalid")
+        events = [event(int(t), float(rng.choice([8,10,15,19,20,29,30])), bool(rng.integers(0,5)), str(rng.choice(states)), str(rng.choice(states))) for t in times]
+        cfg = config()
+        cfg = cfg.validated_replace(dt_min_ns=0 if seed%2 else 16, final_selection="all_pairs",
+            multiplicity=cfg.multiplicity.validated_replace(
+                population="all_source_records" if seed%3 == 0 else "main_like",
+                main_like_window=None if seed%3 == 0 else cfg.multiplicity.main_like_window,
+                max_extra_events=seed%4, after_delayed_ns=0 if seed%2 else 16,
+                shared_event_policy="allow" if seed%2 else "reject"))
+        good = [(0,480),(560,1000)] if seed%4 == 0 else [(0,1000)]
+        unknown = [(312,336)] if seed%5 == 0 else []
+&gt;       check(fixture(events, good, unknown), events, cfg, (1,7,100), good, unknown, tmp_path/"checkpoint.npz")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/acceptance/test_selection.py:67: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'t': 0, 'q': 20.0, 'main': True, 's2': 'no_signal', ...}, {'t': 32, 'q': 10.0, 'main': False, 's2': 'no_signal', ...... 112, 'q': 10.0, 'main': True, 's2': 'no_signal', ...}, {'t': 224, 'q': 30.0, 'main': True, 's2': 'invalid', ...}, ...]
+good = [(0, 480), (560, 1000)], unknown = [(312, 336)]
+sha = '7777777777777777777777777777777777777777777777777777777777777777'
+
+    def fixture(events, good=None, unknown=(), sha="7"*64):
+        n, stop, origin = len(events), events[-1]["t"], 2**64 - 10_000_000
+        good = [(0, stop)] if good is None else good
+&gt;       seg = Segment(segment_id=segment_id(sha, "phys_tree", 2, 0, n), file_sha256=sha, file_id=file_id(sha), tree_cycle=2,
+            entry_start=0, entry_stop=n, first_ttt=origin, last_ttt=origin+stop//8, elapsed_ns=stop, boundary_reason="dataset_start",
+            good_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 GTI") for l,r in good),
+            stream_unknown_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 damaged stream") for l,r in unknown))
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment
+E         Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/support.py:33: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[21]" time="0.247" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[22]" time="0.206" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[23]" time="0.278" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[24]" time="0.220" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[25]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment&#10;  Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 25
+tmp_path = PosixPath('/tmp/pytest-of-sgwon/pytest-50/test_exhaustive_random_pairs_c25')
+
+    @pytest.mark.parametrize("seed", range(32))
+    def test_exhaustive_random_pairs_chunk_gti_unknown(seed, tmp_path):
+        rng = np.random.default_rng(seed)
+        times = np.r_[0, np.sort(rng.integers(0,120,24))*8, 1000]
+        states = ("no_signal",)*7 + ("signal", "unobserved", "invalid")
+        events = [event(int(t), float(rng.choice([8,10,15,19,20,29,30])), bool(rng.integers(0,5)), str(rng.choice(states)), str(rng.choice(states))) for t in times]
+        cfg = config()
+        cfg = cfg.validated_replace(dt_min_ns=0 if seed%2 else 16, final_selection="all_pairs",
+            multiplicity=cfg.multiplicity.validated_replace(
+                population="all_source_records" if seed%3 == 0 else "main_like",
+                main_like_window=None if seed%3 == 0 else cfg.multiplicity.main_like_window,
+                max_extra_events=seed%4, after_delayed_ns=0 if seed%2 else 16,
+                shared_event_policy="allow" if seed%2 else "reject"))
+        good = [(0,480),(560,1000)] if seed%4 == 0 else [(0,1000)]
+        unknown = [(312,336)] if seed%5 == 0 else []
+&gt;       check(fixture(events, good, unknown), events, cfg, (1,7,100), good, unknown, tmp_path/"checkpoint.npz")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/acceptance/test_selection.py:67: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'t': 0, 'q': 15.0, 'main': True, 's2': 'no_signal', ...}, {'t': 0, 'q': 15.0, 'main': False, 's2': 'no_signal', ...}...8, 'q': 15.0, 'main': True, 's2': 'no_signal', ...}, {'t': 112, 'q': 15.0, 'main': True, 's2': 'unobserved', ...}, ...]
+good = [(0, 1000)], unknown = [(312, 336)]
+sha = '7777777777777777777777777777777777777777777777777777777777777777'
+
+    def fixture(events, good=None, unknown=(), sha="7"*64):
+        n, stop, origin = len(events), events[-1]["t"], 2**64 - 10_000_000
+        good = [(0, stop)] if good is None else good
+&gt;       seg = Segment(segment_id=segment_id(sha, "phys_tree", 2, 0, n), file_sha256=sha, file_id=file_id(sha), tree_cycle=2,
+            entry_start=0, entry_stop=n, first_ttt=origin, last_ttt=origin+stop//8, elapsed_ns=stop, boundary_reason="dataset_start",
+            good_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 GTI") for l,r in good),
+            stream_unknown_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 damaged stream") for l,r in unknown))
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment
+E         Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/support.py:33: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[26]" time="0.194" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[27]" time="0.224" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[28]" time="0.271" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[29]" time="0.240" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[30]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment&#10;  Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 30
+tmp_path = PosixPath('/tmp/pytest-of-sgwon/pytest-50/test_exhaustive_random_pairs_c30')
+
+    @pytest.mark.parametrize("seed", range(32))
+    def test_exhaustive_random_pairs_chunk_gti_unknown(seed, tmp_path):
+        rng = np.random.default_rng(seed)
+        times = np.r_[0, np.sort(rng.integers(0,120,24))*8, 1000]
+        states = ("no_signal",)*7 + ("signal", "unobserved", "invalid")
+        events = [event(int(t), float(rng.choice([8,10,15,19,20,29,30])), bool(rng.integers(0,5)), str(rng.choice(states)), str(rng.choice(states))) for t in times]
+        cfg = config()
+        cfg = cfg.validated_replace(dt_min_ns=0 if seed%2 else 16, final_selection="all_pairs",
+            multiplicity=cfg.multiplicity.validated_replace(
+                population="all_source_records" if seed%3 == 0 else "main_like",
+                main_like_window=None if seed%3 == 0 else cfg.multiplicity.main_like_window,
+                max_extra_events=seed%4, after_delayed_ns=0 if seed%2 else 16,
+                shared_event_policy="allow" if seed%2 else "reject"))
+        good = [(0,480),(560,1000)] if seed%4 == 0 else [(0,1000)]
+        unknown = [(312,336)] if seed%5 == 0 else []
+&gt;       check(fixture(events, good, unknown), events, cfg, (1,7,100), good, unknown, tmp_path/"checkpoint.npz")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/acceptance/test_selection.py:67: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'t': 0, 'q': 29.0, 'main': True, 's2': 'no_signal', ...}, {'t': 8, 'q': 10.0, 'main': True, 's2': 'no_signal', ...},..., 'q': 20.0, 'main': False, 's2': 'no_signal', ...}, {'t': 144, 'q': 19.0, 'main': False, 's2': 'no_signal', ...}, ...]
+good = [(0, 1000)], unknown = [(312, 336)]
+sha = '7777777777777777777777777777777777777777777777777777777777777777'
+
+    def fixture(events, good=None, unknown=(), sha="7"*64):
+        n, stop, origin = len(events), events[-1]["t"], 2**64 - 10_000_000
+        good = [(0, stop)] if good is None else good
+&gt;       seg = Segment(segment_id=segment_id(sha, "phys_tree", 2, 0, n), file_sha256=sha, file_id=file_id(sha), tree_cycle=2,
+            entry_start=0, entry_stop=n, first_ttt=origin, last_ttt=origin+stop//8, elapsed_ns=stop, boundary_reason="dataset_start",
+            good_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 GTI") for l,r in good),
+            stream_unknown_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 damaged stream") for l,r in unknown))
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment
+E         Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/support.py:33: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[31]" time="0.223" /><testcase classname="tests.acceptance.test_selection" name="test_dt_tie_endpoints_shared_and_part_identity" time="0.039" /><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[0]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment&#10;  Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 0
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+&gt;       raw = fixture(events,good,unknown)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/acceptance/test_selection.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'t': 0, 'q': 16.0, 'main': True, 's2': 'no_signal', ...}, {'t': 160, 'q': 16.0, 'main': True, 's2': 'no_signal', ......24, 'q': 24.0, 'main': True, 's2': 'no_signal', ...}, {'t': 272, 'q': 12.0, 'main': True, 's2': 'no_signal', ...}, ...]
+good = [(0, 960), (1024, 2048)], unknown = [(400, 416)]
+sha = '7777777777777777777777777777777777777777777777777777777777777777'
+
+    def fixture(events, good=None, unknown=(), sha="7"*64):
+        n, stop, origin = len(events), events[-1]["t"], 2**64 - 10_000_000
+        good = [(0, stop)] if good is None else good
+&gt;       seg = Segment(segment_id=segment_id(sha, "phys_tree", 2, 0, n), file_sha256=sha, file_id=file_id(sha), tree_cycle=2,
+            entry_start=0, entry_stop=n, first_ttt=origin, last_ttt=origin+stop//8, elapsed_ns=stop, boundary_reason="dataset_start",
+            good_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 GTI") for l,r in good),
+            stream_unknown_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 damaged stream") for l,r in unknown))
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment
+E         Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/support.py:33: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[1]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment&#10;  Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 1
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+&gt;       raw = fixture(events,good,unknown)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/acceptance/test_selection.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'t': 0, 'q': 16.0, 'main': True, 's2': 'no_signal', ...}, {'t': 200, 'q': 24.0, 'main': True, 's2': 'no_signal', ......76, 'q': 16.0, 'main': True, 's2': 'no_signal', ...}, {'t': 384, 'q': 24.0, 'main': True, 's2': 'no_signal', ...}, ...]
+good = [(0, 960), (1024, 2048)], unknown = [(400, 416)]
+sha = '7777777777777777777777777777777777777777777777777777777777777777'
+
+    def fixture(events, good=None, unknown=(), sha="7"*64):
+        n, stop, origin = len(events), events[-1]["t"], 2**64 - 10_000_000
+        good = [(0, stop)] if good is None else good
+&gt;       seg = Segment(segment_id=segment_id(sha, "phys_tree", 2, 0, n), file_sha256=sha, file_id=file_id(sha), tree_cycle=2,
+            entry_start=0, entry_stop=n, first_ttt=origin, last_ttt=origin+stop//8, elapsed_ns=stop, boundary_reason="dataset_start",
+            good_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 GTI") for l,r in good),
+            stream_unknown_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 damaged stream") for l,r in unknown))
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment
+E         Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/support.py:33: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[2]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment&#10;  Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 2
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+&gt;       raw = fixture(events,good,unknown)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/acceptance/test_selection.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'t': 0, 'q': 16.0, 'main': True, 's2': 'no_signal', ...}, {'t': 248, 'q': 12.0, 'main': True, 's2': 'no_signal', ......16, 'q': 16.0, 'main': True, 's2': 'no_signal', ...}, {'t': 464, 'q': 16.0, 'main': True, 's2': 'no_signal', ...}, ...]
+good = [(0, 960), (1024, 2048)], unknown = [(400, 416)]
+sha = '7777777777777777777777777777777777777777777777777777777777777777'
+
+    def fixture(events, good=None, unknown=(), sha="7"*64):
+        n, stop, origin = len(events), events[-1]["t"], 2**64 - 10_000_000
+        good = [(0, stop)] if good is None else good
+&gt;       seg = Segment(segment_id=segment_id(sha, "phys_tree", 2, 0, n), file_sha256=sha, file_id=file_id(sha), tree_cycle=2,
+            entry_start=0, entry_stop=n, first_ttt=origin, last_ttt=origin+stop//8, elapsed_ns=stop, boundary_reason="dataset_start",
+            good_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 GTI") for l,r in good),
+            stream_unknown_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 damaged stream") for l,r in unknown))
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment
+E         Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/support.py:33: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[3]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment&#10;  Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 3
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+&gt;       raw = fixture(events,good,unknown)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/acceptance/test_selection.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'t': 0, 'q': 16.0, 'main': True, 's2': 'no_signal', ...}, {'t': 208, 'q': 24.0, 'main': True, 's2': 'no_signal', ......04, 'q': 24.0, 'main': True, 's2': 'no_signal', ...}, {'t': 344, 'q': 16.0, 'main': True, 's2': 'no_signal', ...}, ...]
+good = [(0, 960), (1024, 2048)], unknown = [(400, 416)]
+sha = '7777777777777777777777777777777777777777777777777777777777777777'
+
+    def fixture(events, good=None, unknown=(), sha="7"*64):
+        n, stop, origin = len(events), events[-1]["t"], 2**64 - 10_000_000
+        good = [(0, stop)] if good is None else good
+&gt;       seg = Segment(segment_id=segment_id(sha, "phys_tree", 2, 0, n), file_sha256=sha, file_id=file_id(sha), tree_cycle=2,
+            entry_start=0, entry_stop=n, first_ttt=origin, last_ttt=origin+stop//8, elapsed_ns=stop, boundary_reason="dataset_start",
+            good_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 GTI") for l,r in good),
+            stream_unknown_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 damaged stream") for l,r in unknown))
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment
+E         Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/support.py:33: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[4]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment&#10;  Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 4
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+&gt;       raw = fixture(events,good,unknown)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/acceptance/test_selection.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'t': 0, 'q': 16.0, 'main': True, 's2': 'no_signal', ...}, {'t': 256, 'q': 12.0, 'main': False, 's2': 'no_signal', .....440, 'q': 12.0, 'main': True, 's2': 'invalid', ...}, {'t': 520, 'q': 24.0, 'main': False, 's2': 'no_signal', ...}, ...]
+good = [(0, 960), (1024, 2048)], unknown = [(400, 416)]
+sha = '7777777777777777777777777777777777777777777777777777777777777777'
+
+    def fixture(events, good=None, unknown=(), sha="7"*64):
+        n, stop, origin = len(events), events[-1]["t"], 2**64 - 10_000_000
+        good = [(0, stop)] if good is None else good
+&gt;       seg = Segment(segment_id=segment_id(sha, "phys_tree", 2, 0, n), file_sha256=sha, file_id=file_id(sha), tree_cycle=2,
+            entry_start=0, entry_stop=n, first_ttt=origin, last_ttt=origin+stop//8, elapsed_ns=stop, boundary_reason="dataset_start",
+            good_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 GTI") for l,r in good),
+            stream_unknown_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 damaged stream") for l,r in unknown))
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment
+E         Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/support.py:33: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[5]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment&#10;  Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 5
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+&gt;       raw = fixture(events,good,unknown)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/acceptance/test_selection.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'t': 0, 'q': 16.0, 'main': True, 's2': 'no_signal', ...}, {'t': 160, 'q': 12.0, 'main': True, 's2': 'no_signal', ......: 240, 'q': 24.0, 'main': True, 's2': 'no_signal', ...}, {'t': 368, 'q': 12.0, 'main': True, 's2': 'signal', ...}, ...]
+good = [(0, 960), (1024, 2048)], unknown = [(400, 416)]
+sha = '7777777777777777777777777777777777777777777777777777777777777777'
+
+    def fixture(events, good=None, unknown=(), sha="7"*64):
+        n, stop, origin = len(events), events[-1]["t"], 2**64 - 10_000_000
+        good = [(0, stop)] if good is None else good
+&gt;       seg = Segment(segment_id=segment_id(sha, "phys_tree", 2, 0, n), file_sha256=sha, file_id=file_id(sha), tree_cycle=2,
+            entry_start=0, entry_stop=n, first_ttt=origin, last_ttt=origin+stop//8, elapsed_ns=stop, boundary_reason="dataset_start",
+            good_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 GTI") for l,r in good),
+            stream_unknown_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 damaged stream") for l,r in unknown))
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment
+E         Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/support.py:33: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[6]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment&#10;  Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 6
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+&gt;       raw = fixture(events,good,unknown)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/acceptance/test_selection.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'t': 0, 'q': 16.0, 'main': True, 's2': 'no_signal', ...}, {'t': 168, 'q': 16.0, 'main': False, 's2': 'no_signal', ..... 456, 'q': 12.0, 'main': True, 's2': 'no_signal', ...}, {'t': 688, 'q': 16.0, 'main': True, 's2': 'invalid', ...}, ...]
+good = [(0, 960), (1024, 2048)], unknown = [(400, 416)]
+sha = '7777777777777777777777777777777777777777777777777777777777777777'
+
+    def fixture(events, good=None, unknown=(), sha="7"*64):
+        n, stop, origin = len(events), events[-1]["t"], 2**64 - 10_000_000
+        good = [(0, stop)] if good is None else good
+&gt;       seg = Segment(segment_id=segment_id(sha, "phys_tree", 2, 0, n), file_sha256=sha, file_id=file_id(sha), tree_cycle=2,
+            entry_start=0, entry_stop=n, first_ttt=origin, last_ttt=origin+stop//8, elapsed_ns=stop, boundary_reason="dataset_start",
+            good_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 GTI") for l,r in good),
+            stream_unknown_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 damaged stream") for l,r in unknown))
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment
+E         Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/support.py:33: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[7]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment&#10;  Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 7
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+&gt;       raw = fixture(events,good,unknown)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/acceptance/test_selection.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'t': 0, 'q': 16.0, 'main': True, 's2': 'no_signal', ...}, {'t': 168, 'q': 16.0, 'main': True, 's2': 'no_signal', ......: 376, 'q': 24.0, 'main': True, 's2': 'signal', ...}, {'t': 512, 'q': 12.0, 'main': True, 's2': 'no_signal', ...}, ...]
+good = [(0, 960), (1024, 2048)], unknown = [(400, 416)]
+sha = '7777777777777777777777777777777777777777777777777777777777777777'
+
+    def fixture(events, good=None, unknown=(), sha="7"*64):
+        n, stop, origin = len(events), events[-1]["t"], 2**64 - 10_000_000
+        good = [(0, stop)] if good is None else good
+&gt;       seg = Segment(segment_id=segment_id(sha, "phys_tree", 2, 0, n), file_sha256=sha, file_id=file_id(sha), tree_cycle=2,
+            entry_start=0, entry_stop=n, first_ttt=origin, last_ttt=origin+stop//8, elapsed_ns=stop, boundary_reason="dataset_start",
+            good_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 GTI") for l,r in good),
+            stream_unknown_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 damaged stream") for l,r in unknown))
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment
+E         Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/support.py:33: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[8]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment&#10;  Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 8
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+&gt;       raw = fixture(events,good,unknown)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/acceptance/test_selection.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'t': 0, 'q': 16.0, 'main': True, 's2': 'no_signal', ...}, {'t': 224, 'q': 16.0, 'main': False, 's2': 'no_signal', .....0, 'q': 24.0, 'main': False, 's2': 'no_signal', ...}, {'t': 432, 'q': 16.0, 'main': True, 's2': 'no_signal', ...}, ...]
+good = [(0, 960), (1024, 2048)], unknown = [(400, 416)]
+sha = '7777777777777777777777777777777777777777777777777777777777777777'
+
+    def fixture(events, good=None, unknown=(), sha="7"*64):
+        n, stop, origin = len(events), events[-1]["t"], 2**64 - 10_000_000
+        good = [(0, stop)] if good is None else good
+&gt;       seg = Segment(segment_id=segment_id(sha, "phys_tree", 2, 0, n), file_sha256=sha, file_id=file_id(sha), tree_cycle=2,
+            entry_start=0, entry_stop=n, first_ttt=origin, last_ttt=origin+stop//8, elapsed_ns=stop, boundary_reason="dataset_start",
+            good_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 GTI") for l,r in good),
+            stream_unknown_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 damaged stream") for l,r in unknown))
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment
+E         Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/support.py:33: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[9]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment&#10;  Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 9
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+&gt;       raw = fixture(events,good,unknown)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/acceptance/test_selection.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'t': 0, 'q': 16.0, 'main': True, 's2': 'no_signal', ...}, {'t': 168, 'q': 12.0, 'main': True, 's2': 'no_signal', ......4, 'q': 24.0, 'main': False, 's2': 'no_signal', ...}, {'t': 336, 'q': 12.0, 'main': True, 's2': 'no_signal', ...}, ...]
+good = [(0, 960), (1024, 2048)], unknown = [(400, 416)]
+sha = '7777777777777777777777777777777777777777777777777777777777777777'
+
+    def fixture(events, good=None, unknown=(), sha="7"*64):
+        n, stop, origin = len(events), events[-1]["t"], 2**64 - 10_000_000
+        good = [(0, stop)] if good is None else good
+&gt;       seg = Segment(segment_id=segment_id(sha, "phys_tree", 2, 0, n), file_sha256=sha, file_id=file_id(sha), tree_cycle=2,
+            entry_start=0, entry_stop=n, first_ttt=origin, last_ttt=origin+stop//8, elapsed_ns=stop, boundary_reason="dataset_start",
+            good_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 GTI") for l,r in good),
+            stream_unknown_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 damaged stream") for l,r in unknown))
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment
+E         Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/support.py:33: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[10]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment&#10;  Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 10
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+&gt;       raw = fixture(events,good,unknown)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/acceptance/test_selection.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'t': 0, 'q': 16.0, 'main': True, 's2': 'no_signal', ...}, {'t': 168, 'q': 24.0, 'main': True, 's2': 'no_signal', ......92, 'q': 16.0, 'main': True, 's2': 'no_signal', ...}, {'t': 400, 'q': 12.0, 'main': True, 's2': 'no_signal', ...}, ...]
+good = [(0, 960), (1024, 2048)], unknown = [(400, 416)]
+sha = '7777777777777777777777777777777777777777777777777777777777777777'
+
+    def fixture(events, good=None, unknown=(), sha="7"*64):
+        n, stop, origin = len(events), events[-1]["t"], 2**64 - 10_000_000
+        good = [(0, stop)] if good is None else good
+&gt;       seg = Segment(segment_id=segment_id(sha, "phys_tree", 2, 0, n), file_sha256=sha, file_id=file_id(sha), tree_cycle=2,
+            entry_start=0, entry_stop=n, first_ttt=origin, last_ttt=origin+stop//8, elapsed_ns=stop, boundary_reason="dataset_start",
+            good_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 GTI") for l,r in good),
+            stream_unknown_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 damaged stream") for l,r in unknown))
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment
+E         Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/support.py:33: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[11]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment&#10;  Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 11
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+&gt;       raw = fixture(events,good,unknown)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/acceptance/test_selection.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'t': 0, 'q': 16.0, 'main': True, 's2': 'no_signal', ...}, {'t': 200, 'q': 12.0, 'main': True, 's2': 'no_signal', ......60, 'q': 12.0, 'main': True, 's2': 'no_signal', ...}, {'t': 368, 'q': 12.0, 'main': True, 's2': 'no_signal', ...}, ...]
+good = [(0, 960), (1024, 2048)], unknown = [(400, 416)]
+sha = '7777777777777777777777777777777777777777777777777777777777777777'
+
+    def fixture(events, good=None, unknown=(), sha="7"*64):
+        n, stop, origin = len(events), events[-1]["t"], 2**64 - 10_000_000
+        good = [(0, stop)] if good is None else good
+&gt;       seg = Segment(segment_id=segment_id(sha, "phys_tree", 2, 0, n), file_sha256=sha, file_id=file_id(sha), tree_cycle=2,
+            entry_start=0, entry_stop=n, first_ttt=origin, last_ttt=origin+stop//8, elapsed_ns=stop, boundary_reason="dataset_start",
+            good_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 GTI") for l,r in good),
+            stream_unknown_intervals=tuple(TimeInterval(start_ns=l, stop_ns=r, reason="S07 damaged stream") for l,r in unknown))
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Segment
+E         Value error, good intervals cannot overlap excluded or unknown intervals [type=value_error, input_value={'segment_id': 'segment:v...'S07 damaged stream'),)}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/support.py:33: ValidationError</failure></testcase></testsuite></testsuites>

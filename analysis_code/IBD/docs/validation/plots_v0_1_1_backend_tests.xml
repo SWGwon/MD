@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="2" failures="0" skipped="0" tests="2" time="0.246" timestamp="2026-09-12T17:03:35.712095+09:00" hostname="system"><testcase classname="" name="tests.s02.test_features" time="0.000"><error message="collection failure">ImportError while importing test module '/home/sgwon/MD/analysis_code/IBD/tests/s02/test_features.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/s02/test_features.py:5: in &lt;module&gt;
+    from conftest import FIXTURE, changed
+E   ImportError: cannot import name 'FIXTURE' from 'conftest' (/home/sgwon/MD/analysis_code/IBD/tests/s06/conftest.py)</error></testcase><testcase classname="" name="tests.s02.test_legacy" time="0.000"><error message="collection failure">ImportError while importing test module '/home/sgwon/MD/analysis_code/IBD/tests/s02/test_legacy.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/s02/test_legacy.py:6: in &lt;module&gt;
+    from conftest import FIXTURE, changed
+E   ImportError: cannot import name 'FIXTURE' from 'conftest' (/home/sgwon/MD/analysis_code/IBD/tests/s06/conftest.py)</error></testcase></testsuite></testsuites>

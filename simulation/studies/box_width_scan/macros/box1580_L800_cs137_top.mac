@@ -1,0 +1,9 @@
+# Isotropic 661.657 keV gamma 0.1 mm above the box1580_L800 outer top (global x=0, z=792.1 mm).
+# Do not add /run/beamOn; simulation/run.sh appends the worker event count.
+/control/getEnv MD_RATPAC_PROJECT_ROOT
+/control/execute {MD_RATPAC_PROJECT_ROOT}/simulation/studies/box_width_scan/macros/init_box1580_L800.mac
+/control/execute {MD_RATPAC_PROJECT_ROOT}/simulation/studies/cylinder_shape_comparison/output_common.mac
+/generator/clear
+/generator/add combo gun2:point:poisson
+/generator/pos/set 0.0 0.0 792.1
+/generator/vtx/set gamma 0.0 0.0 0.0 0.0 0.661657 0.661657 0.0 0.0 0.0 1

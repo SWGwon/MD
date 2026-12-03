@@ -1,0 +1,18 @@
+{
+  "command": [
+    "firefox",
+    "--headless",
+    "--no-remote",
+    "--profile",
+    "/tmp/ibd-s08-firefox-d4nmsxw4",
+    "--screenshot",
+    "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_firefox_report.png",
+    "--window-size",
+    "1450,1100",
+    "file:///home/sgwon/MD/results/ibd_gui/S08/day4_export/report.html"
+  ],
+  "platform": "headless",
+  "isolated_profile": "/tmp/ibd-s08-firefox-d4nmsxw4",
+  "exit_code": 1,
+  "status": "fail"
+}

@@ -1,0 +1,64 @@
+{
+  "status": "pass",
+  "result": "/home/sgwon/MD/results/ibd_gui/S07/part01_cli_verified",
+  "parts": [
+    {
+      "part": 1,
+      "controls": {
+        "forward": {
+          "rows": 24762,
+          "accepted": 3693,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "muon_tagged": {
+          "rows": 24762,
+          "accepted": 1281,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "post_muon": {
+          "rows": 24762,
+          "accepted": 271,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "reverse": {
+          "rows": 24762,
+          "accepted": 3502,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_1000000": {
+          "rows": 16163,
+          "accepted": 2835,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_10000000": {
+          "rows": 16172,
+          "accepted": 2766,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_2000000": {
+          "rows": 15903,
+          "accepted": 2749,
+          "all_masks_context_extra_and_sources_exact": true
+        },
+        "shift_5000000": {
+          "rows": 16119,
+          "accepted": 2796,
+          "all_masks_context_extra_and_sources_exact": true
+        }
+      }
+    }
+  ],
+  "rows": 163405,
+  "alpha_independent": 0.25210710196055225,
+  "alpha_saved": 0.2521071019605523,
+  "excess_independent": 883.0142415476848,
+  "alpha_tolerance": 1e-14,
+  "excess_tolerance": 1e-08,
+  "full_opportunity_integration": "independent integer prompt-time CDF integral on all blocks",
+  "opportunity_absolute_max_error_s2": 0.0,
+  "opportunity_tolerance": {
+    "rtol": 2e-15,
+    "atol_s2": 1e-30
+  },
+  "seconds": 1.4330410239927005
+}

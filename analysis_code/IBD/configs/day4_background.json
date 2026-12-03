@@ -1,0 +1,1 @@
+{"block_ns":60000000000,"bootstrap_replicates":2000,"minimum_block_shift_ratio":20.0,"post_muon_max_ns":2000000,"post_muon_min_ns":200000,"schema_version":"1.0.0","seed":404,"shifts_ns":[1000000,2000000,5000000,10000000],"stability_basis":"Fixed diagnostic blocks; stationarity within blocks unverified"}

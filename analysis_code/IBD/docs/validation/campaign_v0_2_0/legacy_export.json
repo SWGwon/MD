@@ -1,0 +1,8 @@
+{
+  "candidate_count": 207215,
+  "config_hash": "c5e3e322c1011ee7490552dbae41251b40cfd91b94def982c3a4380db9f44d33",
+  "csv_comparison": "all rows, all flat fields, exact typed equality",
+  "files_verified": 968,
+  "notices": [],
+  "status": "pass"
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "package_version": "0.1.0",
+  "tests": 76,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "pytest_seconds": 1.066,
+  "lock_reinstall_verified": true,
+  "qt_offscreen_pixels": [
+    400,
+    240
+  ],
+  "ruff_check": "passed",
+  "ruff_format": "passed",
+  "real_day4_analysis_executed": false,
+  "source_and_environment_sha256": {
+    "src/ibd_analysis/__init__.py": "403e2dab26b7f06784cf1c1c85a13ddd3c468bca11dfbdafe14e1bb78f526470",
+    "src/ibd_analysis/cli.py": "ef0c8358e16ee891075ac8ccb79be758b29d2a0ac39af78aaa73e23f87d2d9e4",
+    "src/ibd_analysis/contracts/__init__.py": "57c7478a28523be3999f0356928d5c1abfba48deb1721a3627646473af3ac2f8",
+    "src/ibd_analysis/contracts/api.py": "46fac7500381a8d3be6ac58e5d19c7ab17b9ba699e66b4615cad3dddc43d0aec",
+    "src/ibd_analysis/contracts/base.py": "51b6ec7b4b05b40ad1fa1073b0e08793a8f9ac02d9cf14a9ef55b2d1e6201519",
+    "src/ibd_analysis/contracts/capabilities.py": "6304faa74076c1a72aa5c874a2f024026508ca37e82485b65f2d8d847dc47541",
+    "src/ibd_analysis/contracts/config.py": "0dbd69bb3090e69768169444e2d26b29359b21938e65dc723cd66dcfa1f73dcd",
+    "src/ibd_analysis/contracts/events.py": "ac422d80decdcf5404b532a76864750435dceea84906ae30c6d99fcc5acfc7bd",
+    "src/ibd_analysis/contracts/ids.py": "2684e65ebb178580f1268a3145fe3cf93dbfc1301123e030eab6b5bd4a74336f",
+    "src/ibd_analysis/contracts/manifest.py": "9bc9ea7e86d670b3878d9a8194471a5748595b94120aa56eb36d818232d10418",
+    "src/ibd_analysis/contracts/results.py": "000e039bde3a067b45c39be8d99c6958a16e2cf59ab5be6bd57d289917df0ad7",
+    "pyproject.toml": "5787524affef8dd70c195449769774534699edf46bb8c93277dbc911f70e0211",
+    "requirements.lock": "847c530e18773d4b028305eb8ab8bf498ee9c94fe166a9484534fbf447e90cf5"
+  },
+  "lock_dependency_count": 38,
+  "lock_reinstall_tests": 76
+}

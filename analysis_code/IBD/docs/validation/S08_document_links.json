@@ -1,0 +1,258 @@
+{
+  "status": "pass",
+  "count": 63,
+  "links": [
+    {
+      "document": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/INSTALL_KO.md"
+    },
+    {
+      "document": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/USER_GUIDE_KO.md"
+    },
+    {
+      "document": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/EXPORT_FORMAT_KO.md"
+    },
+    {
+      "document": "README.md",
+      "target": "/home/sgwon/MD/results/ibd_gui/S08/day4_export/report.html"
+    },
+    {
+      "document": "README.md",
+      "target": "/home/sgwon/MD/results/ibd_gui/S08/day4_export/report.md"
+    },
+    {
+      "document": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/configs/day4_recorded_peak_or_exploratory.json"
+    },
+    {
+      "document": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/configs/day4_background.json"
+    },
+    {
+      "document": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_report.md"
+    },
+    {
+      "document": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S08.md"
+    },
+    {
+      "document": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/IBD_GUI_DEVELOPMENT_PLAN_KO.md"
+    },
+    {
+      "document": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/CODEX_SESSION_TASKS_KO.md"
+    },
+    {
+      "document": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/contracts.md"
+    },
+    {
+      "document": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/decisions.md"
+    },
+    {
+      "document": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/handoff"
+    },
+    {
+      "document": "README.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation"
+    },
+    {
+      "document": "docs/INSTALL_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_report.md"
+    },
+    {
+      "document": "docs/INSTALL_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/handoff/S06.md"
+    },
+    {
+      "document": "docs/INSTALL_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/USER_GUIDE_KO.md"
+    },
+    {
+      "document": "docs/USER_GUIDE_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/INSTALL_KO.md"
+    },
+    {
+      "document": "docs/USER_GUIDE_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/configs/day4_recorded_peak_or_exploratory.json"
+    },
+    {
+      "document": "docs/USER_GUIDE_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/configs/day4_background.json"
+    },
+    {
+      "document": "docs/USER_GUIDE_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/contracts.md"
+    },
+    {
+      "document": "docs/USER_GUIDE_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S07_report_KO.md"
+    },
+    {
+      "document": "docs/USER_GUIDE_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/contracts.md"
+    },
+    {
+      "document": "docs/USER_GUIDE_KO.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/EXPORT_FORMAT_KO.md"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/decisions.md"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_initial_snapshot.json"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_package_verified.json"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_day4_verified.json"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_media_install_verified.json"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_entrypoint.json"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_initial_snapshot.json"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_gui_xcb/evidence.json"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_day4_verified.json"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_full_export_final.log"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_day4_verified.json"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_full_export_final.log"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_day4_verified.json"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_waveform_xcb/smoke.json"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_waveform_xcb/four_channel_waveform.png"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_day4_verified.json"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_gui_xcb/evidence.json"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_cli_reopen.json"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_gui_xcb_full/evidence.json"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_gui_offscreen/evidence.json"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_final_regression.xml"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_media_install_verified.json"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_pdf_charge.png"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_firefox_report.json"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_firefox_report.png"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_final_regression.xml"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_final_lint.log"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_entrypoint.json"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_tests_initial.log"
+    },
+    {
+      "document": "docs/validation/S08_report.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_regression.xml"
+    },
+    {
+      "document": "docs/handoff/S08.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_report.md"
+    },
+    {
+      "document": "docs/handoff/S08.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_gate.json"
+    },
+    {
+      "document": "docs/handoff/S08.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/decisions.md"
+    },
+    {
+      "document": "docs/handoff/S08.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/README.md"
+    },
+    {
+      "document": "docs/handoff/S08.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/INSTALL_KO.md"
+    },
+    {
+      "document": "docs/handoff/S08.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/USER_GUIDE_KO.md"
+    },
+    {
+      "document": "docs/handoff/S08.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/EXPORT_FORMAT_KO.md"
+    },
+    {
+      "document": "docs/handoff/S08.md",
+      "target": "/home/sgwon/MD/analysis_code/IBD/docs/validation/S08_report.md"
+    }
+  ]
+}

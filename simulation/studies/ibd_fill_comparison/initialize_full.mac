@@ -1,0 +1,10 @@
+# Full-fill MD geometry for the IBD prompt-NPE comparison.
+# The coupling layers are filled with the effective RTV27905 optical-gel model.
+# MD.geo applies the provisional legacy PTFE optical response only to the inward
+# target-to-stainless boundaries; the air-headspace volume remains disabled.
+
+/control/getEnv MD_RATPAC_PROJECT_ROOT
+/rat/db/load {MD_RATPAC_PROJECT_ROOT}/simulation/ratdb/MD
+/rat/db/set DETECTOR geo_file "{MD_RATPAC_PROJECT_ROOT}/simulation/ratdb/MD/MD.geo"
+/rat/db/set GEO[optical_coupling] material "optical_gel_rtv27905"
+/run/initialize

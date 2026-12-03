@@ -1,0 +1,9 @@
+# Slim outntuple: per-PMT NPE (mchits) plus primary vertex; no per-PE tracking.
+/rat/proc count
+/rat/procset update 1000
+/rat/proclast outntuple
+/rat/procset include_pmthits 0
+/rat/procset include_mchits 1
+/rat/procset include_mcparticles 0
+/rat/procset include_tracking 0
+/rat/procset include_untriggered_events 1

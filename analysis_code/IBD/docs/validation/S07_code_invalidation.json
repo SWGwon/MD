@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "old_execution": "5f68f6aaa80748c40ae4021bfe12e4e50067b8dd65bf1656d6579012816f075e",
+  "current_execution": "6df59f81e10a4d25c931c1a04a3f4f5fee6264d668e5d5975b9274d176ef64d6",
+  "old_rejected": "algorithm/code changed: create a new run; checkpoint is stale",
+  "old_stage_keys": {
+    "features": "c57496a933468a0fe6ba1c8cb92fdc2f2bdd00bc710c4485ab0f319b6dd31373",
+    "selection": "703f505b866489a677d81391d76945c48c7ba625d3db7eca76e021fcf1cf51f0",
+    "background": "767b11e0cca42ed916c6e9ac3e8ced3ebdf205060abfee08c06c204b1e325970"
+  },
+  "new_stage_keys": {
+    "features": "c57496a933468a0fe6ba1c8cb92fdc2f2bdd00bc710c4485ab0f319b6dd31373",
+    "selection": "a4e8331c983ad43efdf102caef73a7968565609d9597305a0bf125344b64431c",
+    "background": "0ee76c40ca2a9819d64cb93a8b8dd0f37ea5f31a7cf9f11d734594ffb0b72c8a"
+  },
+  "unchanged_feature_reusable": true,
+  "selection_and_background_invalidated": true
+}

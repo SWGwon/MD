@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "description": "Independent-seed Cs-137 direct-node closure at R_eff=0.54. Wet/dry effective reflectivity is tied and all other calibrated working parameters are fixed.",
+  "include_baseline": false,
+  "base": {
+    "ptfe_wet_scale": 1.0,
+    "ptfe_dry_scale": 1.0,
+    "ptfe_wet_coverage": 1.0,
+    "ptfe_dry_coverage": 1.0,
+    "ptfe_wet_flat_reflectivity": 0.54,
+    "ptfe_dry_flat_reflectivity": 0.54,
+    "gdls_attenuation_scale": 1.0,
+    "gdls_abs_length_mm": null,
+    "light_yield_ph_per_mev": 8000.0,
+    "pmt_pde_scale": 1.0,
+    "pmt0_efficiency_corr": 1.261,
+    "pmt1_efficiency_corr": 0.946,
+    "rtv_abs_length_mm": null
+  },
+  "matrix": {
+    "source_x_mm": [-400.0, 0.0, 400.0]
+  }
+}

@@ -1,0 +1,14 @@
+# Example user macro: isotropic 1 MeV positrons in the MD Gd-LS target.
+# Do not add /run/beamOn; simulation/run.sh appends the worker event count.
+
+/control/getEnv MD_RATPAC_PROJECT_ROOT
+/control/execute {MD_RATPAC_PROJECT_ROOT}/simulation/macros/md_detector.mac
+
+/rat/proc splitevdaq
+/rat/proc count
+/rat/procset update 100
+/rat/proclast outntuple
+
+/generator/add combo gun2:regexfill:poisson
+/generator/pos/set ^target_GdLS$
+/generator/vtx/set e+ 0.0 0.0 0.0 0.0 1.0 1.0

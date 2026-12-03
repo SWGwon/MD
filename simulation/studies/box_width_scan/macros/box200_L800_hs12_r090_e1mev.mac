@@ -1,0 +1,9 @@
+# 1 MeV isotropic electrons, uniform over every Gd-LS volume (box200_L800_hs12_r090).
+# Do not add /run/beamOn; simulation/run.sh appends the worker event count.
+/control/getEnv MD_RATPAC_PROJECT_ROOT
+/control/execute {MD_RATPAC_PROJECT_ROOT}/simulation/studies/box_width_scan/macros/init_box200_L800_hs12_r090.mac
+/control/execute {MD_RATPAC_PROJECT_ROOT}/simulation/studies/cylinder_shape_comparison/output_common.mac
+/generator/clear
+/generator/add combo gun2:regexfill:poisson
+/generator/pos/set ^target_GdLS(_port_(plus|minus))?$
+/generator/vtx/set e- 0.0 0.0 0.0 0.0 1.0 1.0

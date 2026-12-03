@@ -1,0 +1,31 @@
+{
+  "version": "0.3.0",
+  "tests": {
+    "fixtures": "76 passed in 1.03s",
+    "s01": "43 passed in 0.79s",
+    "s02": "76 passed in 0.67s",
+    "s03": "92 passed in 14.44s",
+    "s04": "43 passed in 3.54s",
+    "s06": "16 passed in 10.64s",
+    "s08": "4 passed in 3.23s",
+    "reporting": "10 passed in 3.70s",
+    "campaign": "43 passed in 2.44s",
+    "truck": "5 passed; tests/truck/test_pulse.py and test_input_integrity.py",
+    "final_reporting_and_truck": "15 passed in 3.67s"
+  },
+  "regression_tests": 403,
+  "new_tests": 5,
+  "export": {
+    "candidate_count": 612,
+    "config_hash": "0bd38d077cfbb8740b64769bc3209c2c3f0561875679936170894e04e09cf5f0",
+    "csv_comparison": "all rows, all flat fields, exact typed equality",
+    "files_verified": 101,
+    "notices": [],
+    "status": "pass"
+  },
+  "old_day4_reopen_status": "complete",
+  "validation_scope": "3 truck files, 801044 records, 612 exact candidate-pair matches; six raw-verified sources with 73728 sampled records",
+  "raw_data_changed": false,
+  "historical_results_deleted": false,
+  "full_campaign_reanalysis": false
+}

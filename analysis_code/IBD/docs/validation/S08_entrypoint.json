@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/home/sgwon/MD/analysis_code/IBD/.venv-s08/bin/ibd-gui",
+    "--result",
+    "/home/sgwon/MD/results/ibd_gui/S08/day4_export"
+  ],
+  "cwd": "/tmp",
+  "platform": "xcb",
+  "manual_input": false,
+  "window": "0x04a00008  0 2373462 system IBD \u00b7 prompt\u2013delayed \ud6c4\ubcf4 \ud0d0\uc0c9",
+  "closed_windows": [
+    "0x04a00012"
+  ],
+  "exit_code": 0,
+  "status": "pass"
+}

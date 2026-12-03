@@ -1,0 +1,42 @@
+{
+  "scope": "Selector and compact streaming blocks; excludes per-row JSON/Pydantic/Parquet output cost",
+  "command": ".venv/bin/python -m tests.s03.benchmark_density",
+  "runs": [
+    {
+      "dense_records": 128,
+      "expected_pairs": 8128,
+      "actual_pairs": 8128,
+      "seconds": 0.018131402001017705,
+      "max_output_block_pairs": 127,
+      "max_buffer_records": 130,
+      "peak_rss_mib": 75.27734375
+    },
+    {
+      "dense_records": 256,
+      "expected_pairs": 32640,
+      "actual_pairs": 32640,
+      "seconds": 0.03764778800541535,
+      "max_output_block_pairs": 255,
+      "max_buffer_records": 258,
+      "peak_rss_mib": 75.52734375
+    },
+    {
+      "dense_records": 512,
+      "expected_pairs": 130816,
+      "actual_pairs": 130816,
+      "seconds": 0.0789566589955939,
+      "max_output_block_pairs": 511,
+      "max_buffer_records": 514,
+      "peak_rss_mib": 76.52734375
+    },
+    {
+      "dense_records": 1024,
+      "expected_pairs": 523776,
+      "actual_pairs": 523776,
+      "seconds": 0.17756193201057613,
+      "max_output_block_pairs": 1023,
+      "max_buffer_records": 1026,
+      "peak_rss_mib": 79.02734375
+    }
+  ]
+}

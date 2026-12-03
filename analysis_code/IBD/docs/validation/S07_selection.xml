@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="12" skipped="0" tests="61" time="8.019" timestamp="2026-09-12T13:22:00.701361+09:00" hostname="system"><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[no_signal-no_signal]" time="0.032" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[no_signal-signal]" time="0.031" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[no_signal-unobserved]" time="0.030" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[no_signal-invalid]" time="0.031" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[signal-no_signal]" time="0.030" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[signal-signal]" time="0.030" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[signal-unobserved]" time="0.031" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[signal-invalid]" time="0.031" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[unobserved-no_signal]" time="0.030" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[unobserved-signal]" time="0.030" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[unobserved-unobserved]" time="0.030" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[unobserved-invalid]" time="0.031" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[invalid-no_signal]" time="0.030" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[invalid-signal]" time="0.030" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[invalid-unobserved]" time="0.030" /><testcase classname="tests.acceptance.test_selection" name="test_truth_table_large_veto_before_main_quality[invalid-invalid]" time="0.030" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[0]" time="0.223" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[1]" time="0.214" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[2]" time="0.224" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[3]" time="0.240" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[4]" time="0.235" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[5]" time="0.215" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[6]" time="0.209" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[7]" time="0.242" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[8]" time="0.206" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[9]" time="0.284" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[10]" time="0.169" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[11]" time="0.252" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[12]" time="0.215" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[13]" time="0.311" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[14]" time="0.235" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[15]" time="0.217" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[16]" time="0.234" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[17]" time="0.221" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[18]" time="0.201" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[19]" time="0.239" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[20]" time="0.209" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[21]" time="0.236" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[22]" time="0.192" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[23]" time="0.262" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[24]" time="0.206" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[25]" time="0.257" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[26]" time="0.186" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[27]" time="0.209" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[28]" time="0.271" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[29]" time="0.240" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[30]" time="0.200" /><testcase classname="tests.acceptance.test_selection" name="test_exhaustive_random_pairs_chunk_gti_unknown[31]" time="0.212" /><testcase classname="tests.acceptance.test_selection" name="test_dt_tie_endpoints_shared_and_part_identity" time="0.038" /><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[0]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig&#10;  Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 0
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,400),(416,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+        raw = fixture(events,good,unknown)
+        prepared = prepare_batch(raw,cfg,FeatureBuilder(acquisition()),scalar_dependency_hash="b"*64)
+&gt;       result = analyze_segment(prepared_columns(prepared),raw.segment,cfg,BackgroundConfig(shifts_ns=(-256,256),block_ns=512,bootstrap_replicates=100))
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig
+E         Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/test_selection.py:94: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[1]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig&#10;  Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 1
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,400),(416,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+        raw = fixture(events,good,unknown)
+        prepared = prepare_batch(raw,cfg,FeatureBuilder(acquisition()),scalar_dependency_hash="b"*64)
+&gt;       result = analyze_segment(prepared_columns(prepared),raw.segment,cfg,BackgroundConfig(shifts_ns=(-256,256),block_ns=512,bootstrap_replicates=100))
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig
+E         Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/test_selection.py:94: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[2]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig&#10;  Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 2
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,400),(416,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+        raw = fixture(events,good,unknown)
+        prepared = prepare_batch(raw,cfg,FeatureBuilder(acquisition()),scalar_dependency_hash="b"*64)
+&gt;       result = analyze_segment(prepared_columns(prepared),raw.segment,cfg,BackgroundConfig(shifts_ns=(-256,256),block_ns=512,bootstrap_replicates=100))
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig
+E         Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/test_selection.py:94: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[3]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig&#10;  Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 3
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,400),(416,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+        raw = fixture(events,good,unknown)
+        prepared = prepare_batch(raw,cfg,FeatureBuilder(acquisition()),scalar_dependency_hash="b"*64)
+&gt;       result = analyze_segment(prepared_columns(prepared),raw.segment,cfg,BackgroundConfig(shifts_ns=(-256,256),block_ns=512,bootstrap_replicates=100))
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig
+E         Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/test_selection.py:94: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[4]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig&#10;  Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 4
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,400),(416,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+        raw = fixture(events,good,unknown)
+        prepared = prepare_batch(raw,cfg,FeatureBuilder(acquisition()),scalar_dependency_hash="b"*64)
+&gt;       result = analyze_segment(prepared_columns(prepared),raw.segment,cfg,BackgroundConfig(shifts_ns=(-256,256),block_ns=512,bootstrap_replicates=100))
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig
+E         Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/test_selection.py:94: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[5]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig&#10;  Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 5
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,400),(416,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+        raw = fixture(events,good,unknown)
+        prepared = prepare_batch(raw,cfg,FeatureBuilder(acquisition()),scalar_dependency_hash="b"*64)
+&gt;       result = analyze_segment(prepared_columns(prepared),raw.segment,cfg,BackgroundConfig(shifts_ns=(-256,256),block_ns=512,bootstrap_replicates=100))
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig
+E         Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/test_selection.py:94: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[6]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig&#10;  Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 6
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,400),(416,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+        raw = fixture(events,good,unknown)
+        prepared = prepare_batch(raw,cfg,FeatureBuilder(acquisition()),scalar_dependency_hash="b"*64)
+&gt;       result = analyze_segment(prepared_columns(prepared),raw.segment,cfg,BackgroundConfig(shifts_ns=(-256,256),block_ns=512,bootstrap_replicates=100))
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig
+E         Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/test_selection.py:94: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[7]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig&#10;  Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 7
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,400),(416,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+        raw = fixture(events,good,unknown)
+        prepared = prepare_batch(raw,cfg,FeatureBuilder(acquisition()),scalar_dependency_hash="b"*64)
+&gt;       result = analyze_segment(prepared_columns(prepared),raw.segment,cfg,BackgroundConfig(shifts_ns=(-256,256),block_ns=512,bootstrap_replicates=100))
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig
+E         Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/test_selection.py:94: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[8]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig&#10;  Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 8
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,400),(416,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+        raw = fixture(events,good,unknown)
+        prepared = prepare_batch(raw,cfg,FeatureBuilder(acquisition()),scalar_dependency_hash="b"*64)
+&gt;       result = analyze_segment(prepared_columns(prepared),raw.segment,cfg,BackgroundConfig(shifts_ns=(-256,256),block_ns=512,bootstrap_replicates=100))
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig
+E         Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/test_selection.py:94: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[9]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig&#10;  Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 9
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,400),(416,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+        raw = fixture(events,good,unknown)
+        prepared = prepare_batch(raw,cfg,FeatureBuilder(acquisition()),scalar_dependency_hash="b"*64)
+&gt;       result = analyze_segment(prepared_columns(prepared),raw.segment,cfg,BackgroundConfig(shifts_ns=(-256,256),block_ns=512,bootstrap_replicates=100))
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig
+E         Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/test_selection.py:94: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[10]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig&#10;  Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 10
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,400),(416,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+        raw = fixture(events,good,unknown)
+        prepared = prepare_batch(raw,cfg,FeatureBuilder(acquisition()),scalar_dependency_hash="b"*64)
+&gt;       result = analyze_segment(prepared_columns(prepared),raw.segment,cfg,BackgroundConfig(shifts_ns=(-256,256),block_ns=512,bootstrap_replicates=100))
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig
+E         Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/test_selection.py:94: ValidationError</failure></testcase><testcase classname="tests.acceptance.test_selection" name="test_shift_and_forward_against_literal_oracle[11]" time="0.002"><failure message="pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig&#10;  Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]&#10;    For further information visit https://errors.pydantic.dev/2.13/v/value_error">seed = 11
+
+    @pytest.mark.parametrize("seed", range(12))
+    def test_shift_and_forward_against_literal_oracle(seed):
+        rng = np.random.default_rng(seed)
+        events = [event(0)] + [event(int(t)*8, float(rng.choice([12,16,24])), bool(rng.integers(0,5)), str(rng.choice(["no_signal"]*8+["signal", "invalid"]))) for t in sorted(rng.choice(np.arange(20,240),30,replace=False))] + [event(2048)]
+        cfg = config(final_selection="all_pairs")
+        cfg = cfg.validated_replace(multiplicity=cfg.multiplicity.validated_replace(shared_event_policy="allow",max_extra_events=seed%3))
+        good = [(0,400),(416,960),(1024,2048)]
+        unknown = [(400,416)]
+        blocks = [(0,400),(416,928),(928,960),(1024,1536),(1536,2048)]
+        raw = fixture(events,good,unknown)
+        prepared = prepare_batch(raw,cfg,FeatureBuilder(acquisition()),scalar_dependency_hash="b"*64)
+&gt;       result = analyze_segment(prepared_columns(prepared),raw.segment,cfg,BackgroundConfig(shifts_ns=(-256,256),block_ns=512,bootstrap_replicates=100))
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for BackgroundConfig
+E         Value error, block must be substantially longer than the maximum shift [type=value_error, input_value={'shifts_ns': (-256, 256)...tstrap_replicates': 100}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/acceptance/test_selection.py:94: ValidationError</failure></testcase></testsuite></testsuites>

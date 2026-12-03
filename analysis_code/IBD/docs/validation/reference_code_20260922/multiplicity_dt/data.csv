@@ -1,0 +1,241 @@
+﻿panel,series,x,x_low,x_high,y_low,y_high,value
+0,Before multiplicity/shared,6.21875,5.0,7.4375,,,5128
+0,Before multiplicity/shared,8.65625,7.4375,9.875,,,5191
+0,Before multiplicity/shared,11.09375,9.875,12.3125,,,5301
+0,Before multiplicity/shared,13.53125,12.3125,14.75,,,4969
+0,Before multiplicity/shared,15.96875,14.75,17.1875,,,4829
+0,Before multiplicity/shared,18.40625,17.1875,19.625,,,4699
+0,Before multiplicity/shared,20.84375,19.625,22.0625,,,4608
+0,Before multiplicity/shared,23.28125,22.0625,24.5,,,4467
+0,Before multiplicity/shared,25.71875,24.5,26.9375,,,4262
+0,Before multiplicity/shared,28.15625,26.9375,29.375,,,4398
+0,Before multiplicity/shared,30.59375,29.375,31.8125,,,4248
+0,Before multiplicity/shared,33.03125,31.8125,34.25,,,4059
+0,Before multiplicity/shared,35.46875,34.25,36.6875,,,4048
+0,Before multiplicity/shared,37.90625,36.6875,39.125,,,3854
+0,Before multiplicity/shared,40.34375,39.125,41.5625,,,3790
+0,Before multiplicity/shared,42.78125,41.5625,44.0,,,3763
+0,Before multiplicity/shared,45.21875,44.0,46.4375,,,3777
+0,Before multiplicity/shared,47.65625,46.4375,48.875,,,3557
+0,Before multiplicity/shared,50.09375,48.875,51.3125,,,3573
+0,Before multiplicity/shared,52.53125,51.3125,53.75,,,3558
+0,Before multiplicity/shared,54.96875,53.75,56.1875,,,3470
+0,Before multiplicity/shared,57.40625,56.1875,58.625,,,3471
+0,Before multiplicity/shared,59.84375,58.625,61.0625,,,3413
+0,Before multiplicity/shared,62.28125,61.0625,63.5,,,3323
+0,Before multiplicity/shared,64.71875,63.5,65.9375,,,3220
+0,Before multiplicity/shared,67.15625,65.9375,68.375,,,3105
+0,Before multiplicity/shared,69.59375,68.375,70.8125,,,3173
+0,Before multiplicity/shared,72.03125,70.8125,73.25,,,3171
+0,Before multiplicity/shared,74.46875,73.25,75.6875,,,3047
+0,Before multiplicity/shared,76.90625,75.6875,78.125,,,3052
+0,Before multiplicity/shared,79.34375,78.125,80.5625,,,3093
+0,Before multiplicity/shared,81.78125,80.5625,83.0,,,2943
+0,Before multiplicity/shared,84.21875,83.0,85.4375,,,3009
+0,Before multiplicity/shared,86.65625,85.4375,87.875,,,3084
+0,Before multiplicity/shared,89.09375,87.875,90.3125,,,3019
+0,Before multiplicity/shared,91.53125,90.3125,92.75,,,2985
+0,Before multiplicity/shared,93.96875,92.75,95.1875,,,3049
+0,Before multiplicity/shared,96.40625,95.1875,97.625,,,3009
+0,Before multiplicity/shared,98.84375,97.625,100.0625,,,2800
+0,Before multiplicity/shared,101.28125,100.0625,102.5,,,2943
+0,Before multiplicity/shared,103.71875,102.5,104.9375,,,2868
+0,Before multiplicity/shared,106.15625,104.9375,107.375,,,2895
+0,Before multiplicity/shared,108.59375,107.375,109.8125,,,2826
+0,Before multiplicity/shared,111.03125,109.8125,112.25,,,2816
+0,Before multiplicity/shared,113.46875,112.25,114.6875,,,2795
+0,Before multiplicity/shared,115.90625,114.6875,117.125,,,2785
+0,Before multiplicity/shared,118.34375,117.125,119.5625,,,2691
+0,Before multiplicity/shared,120.78125,119.5625,122.0,,,2801
+0,Before multiplicity/shared,123.21875,122.0,124.4375,,,2839
+0,Before multiplicity/shared,125.65625,124.4375,126.875,,,2785
+0,Before multiplicity/shared,128.09375,126.875,129.3125,,,2749
+0,Before multiplicity/shared,130.53125,129.3125,131.75,,,2719
+0,Before multiplicity/shared,132.96875,131.75,134.1875,,,2762
+0,Before multiplicity/shared,135.40625,134.1875,136.625,,,2802
+0,Before multiplicity/shared,137.84375,136.625,139.0625,,,2734
+0,Before multiplicity/shared,140.28125,139.0625,141.5,,,2602
+0,Before multiplicity/shared,142.71875,141.5,143.9375,,,2750
+0,Before multiplicity/shared,145.15625,143.9375,146.375,,,2667
+0,Before multiplicity/shared,147.59375,146.375,148.8125,,,2625
+0,Before multiplicity/shared,150.03125,148.8125,151.25,,,2651
+0,Before multiplicity/shared,152.46875,151.25,153.6875,,,2653
+0,Before multiplicity/shared,154.90625,153.6875,156.125,,,2585
+0,Before multiplicity/shared,157.34375,156.125,158.5625,,,2732
+0,Before multiplicity/shared,159.78125,158.5625,161.0,,,2636
+0,Before multiplicity/shared,162.21875,161.0,163.4375,,,2530
+0,Before multiplicity/shared,164.65625,163.4375,165.875,,,2569
+0,Before multiplicity/shared,167.09375,165.875,168.3125,,,2561
+0,Before multiplicity/shared,169.53125,168.3125,170.75,,,2544
+0,Before multiplicity/shared,171.96875,170.75,173.1875,,,2557
+0,Before multiplicity/shared,174.40625,173.1875,175.625,,,2504
+0,Before multiplicity/shared,176.84375,175.625,178.0625,,,2597
+0,Before multiplicity/shared,179.28125,178.0625,180.5,,,2552
+0,Before multiplicity/shared,181.71875,180.5,182.9375,,,2525
+0,Before multiplicity/shared,184.15625,182.9375,185.375,,,2452
+0,Before multiplicity/shared,186.59375,185.375,187.8125,,,2509
+0,Before multiplicity/shared,189.03125,187.8125,190.25,,,2500
+0,Before multiplicity/shared,191.46875,190.25,192.6875,,,2539
+0,Before multiplicity/shared,193.90625,192.6875,195.125,,,2580
+0,Before multiplicity/shared,196.34375,195.125,197.5625,,,2527
+0,Before multiplicity/shared,198.78125,197.5625,200.0,,,2490
+0,Accepted,6.21875,5.0,7.4375,,,3888
+0,Accepted,8.65625,7.4375,9.875,,,3915
+0,Accepted,11.09375,9.875,12.3125,,,3976
+0,Accepted,13.53125,12.3125,14.75,,,3749
+0,Accepted,15.96875,14.75,17.1875,,,3656
+0,Accepted,18.40625,17.1875,19.625,,,3589
+0,Accepted,20.84375,19.625,22.0625,,,3601
+0,Accepted,23.28125,22.0625,24.5,,,3391
+0,Accepted,25.71875,24.5,26.9375,,,3252
+0,Accepted,28.15625,26.9375,29.375,,,3414
+0,Accepted,30.59375,29.375,31.8125,,,3258
+0,Accepted,33.03125,31.8125,34.25,,,3175
+0,Accepted,35.46875,34.25,36.6875,,,3124
+0,Accepted,37.90625,36.6875,39.125,,,3038
+0,Accepted,40.34375,39.125,41.5625,,,2972
+0,Accepted,42.78125,41.5625,44.0,,,2969
+0,Accepted,45.21875,44.0,46.4375,,,2971
+0,Accepted,47.65625,46.4375,48.875,,,2830
+0,Accepted,50.09375,48.875,51.3125,,,2806
+0,Accepted,52.53125,51.3125,53.75,,,2804
+0,Accepted,54.96875,53.75,56.1875,,,2759
+0,Accepted,57.40625,56.1875,58.625,,,2802
+0,Accepted,59.84375,58.625,61.0625,,,2705
+0,Accepted,62.28125,61.0625,63.5,,,2680
+0,Accepted,64.71875,63.5,65.9375,,,2585
+0,Accepted,67.15625,65.9375,68.375,,,2481
+0,Accepted,69.59375,68.375,70.8125,,,2560
+0,Accepted,72.03125,70.8125,73.25,,,2555
+0,Accepted,74.46875,73.25,75.6875,,,2471
+0,Accepted,76.90625,75.6875,78.125,,,2496
+0,Accepted,79.34375,78.125,80.5625,,,2530
+0,Accepted,81.78125,80.5625,83.0,,,2382
+0,Accepted,84.21875,83.0,85.4375,,,2471
+0,Accepted,86.65625,85.4375,87.875,,,2521
+0,Accepted,89.09375,87.875,90.3125,,,2488
+0,Accepted,91.53125,90.3125,92.75,,,2472
+0,Accepted,93.96875,92.75,95.1875,,,2529
+0,Accepted,96.40625,95.1875,97.625,,,2528
+0,Accepted,98.84375,97.625,100.0625,,,2321
+0,Accepted,101.28125,100.0625,102.5,,,2456
+0,Accepted,103.71875,102.5,104.9375,,,2411
+0,Accepted,106.15625,104.9375,107.375,,,2437
+0,Accepted,108.59375,107.375,109.8125,,,2336
+0,Accepted,111.03125,109.8125,112.25,,,2342
+0,Accepted,113.46875,112.25,114.6875,,,2323
+0,Accepted,115.90625,114.6875,117.125,,,2310
+0,Accepted,118.34375,117.125,119.5625,,,2233
+0,Accepted,120.78125,119.5625,122.0,,,2339
+0,Accepted,123.21875,122.0,124.4375,,,2396
+0,Accepted,125.65625,124.4375,126.875,,,2337
+0,Accepted,128.09375,126.875,129.3125,,,2306
+0,Accepted,130.53125,129.3125,131.75,,,2266
+0,Accepted,132.96875,131.75,134.1875,,,2344
+0,Accepted,135.40625,134.1875,136.625,,,2385
+0,Accepted,137.84375,136.625,139.0625,,,2262
+0,Accepted,140.28125,139.0625,141.5,,,2230
+0,Accepted,142.71875,141.5,143.9375,,,2280
+0,Accepted,145.15625,143.9375,146.375,,,2282
+0,Accepted,147.59375,146.375,148.8125,,,2223
+0,Accepted,150.03125,148.8125,151.25,,,2270
+0,Accepted,152.46875,151.25,153.6875,,,2257
+0,Accepted,154.90625,153.6875,156.125,,,2180
+0,Accepted,157.34375,156.125,158.5625,,,2330
+0,Accepted,159.78125,158.5625,161.0,,,2267
+0,Accepted,162.21875,161.0,163.4375,,,2159
+0,Accepted,164.65625,163.4375,165.875,,,2164
+0,Accepted,167.09375,165.875,168.3125,,,2171
+0,Accepted,169.53125,168.3125,170.75,,,2169
+0,Accepted,171.96875,170.75,173.1875,,,2165
+0,Accepted,174.40625,173.1875,175.625,,,2133
+0,Accepted,176.84375,175.625,178.0625,,,2238
+0,Accepted,179.28125,178.0625,180.5,,,2210
+0,Accepted,181.71875,180.5,182.9375,,,2192
+0,Accepted,184.15625,182.9375,185.375,,,2102
+0,Accepted,186.59375,185.375,187.8125,,,2128
+0,Accepted,189.03125,187.8125,190.25,,,2121
+0,Accepted,191.46875,190.25,192.6875,,,2173
+0,Accepted,193.90625,192.6875,195.125,,,2239
+0,Accepted,196.34375,195.125,197.5625,,,2201
+0,Accepted,198.78125,197.5625,200.0,,,2132
+0,Rejected by multiplicity/shared,6.21875,5.0,7.4375,,,1240
+0,Rejected by multiplicity/shared,8.65625,7.4375,9.875,,,1276
+0,Rejected by multiplicity/shared,11.09375,9.875,12.3125,,,1325
+0,Rejected by multiplicity/shared,13.53125,12.3125,14.75,,,1220
+0,Rejected by multiplicity/shared,15.96875,14.75,17.1875,,,1173
+0,Rejected by multiplicity/shared,18.40625,17.1875,19.625,,,1110
+0,Rejected by multiplicity/shared,20.84375,19.625,22.0625,,,1007
+0,Rejected by multiplicity/shared,23.28125,22.0625,24.5,,,1076
+0,Rejected by multiplicity/shared,25.71875,24.5,26.9375,,,1010
+0,Rejected by multiplicity/shared,28.15625,26.9375,29.375,,,984
+0,Rejected by multiplicity/shared,30.59375,29.375,31.8125,,,990
+0,Rejected by multiplicity/shared,33.03125,31.8125,34.25,,,884
+0,Rejected by multiplicity/shared,35.46875,34.25,36.6875,,,924
+0,Rejected by multiplicity/shared,37.90625,36.6875,39.125,,,816
+0,Rejected by multiplicity/shared,40.34375,39.125,41.5625,,,818
+0,Rejected by multiplicity/shared,42.78125,41.5625,44.0,,,794
+0,Rejected by multiplicity/shared,45.21875,44.0,46.4375,,,806
+0,Rejected by multiplicity/shared,47.65625,46.4375,48.875,,,727
+0,Rejected by multiplicity/shared,50.09375,48.875,51.3125,,,767
+0,Rejected by multiplicity/shared,52.53125,51.3125,53.75,,,754
+0,Rejected by multiplicity/shared,54.96875,53.75,56.1875,,,711
+0,Rejected by multiplicity/shared,57.40625,56.1875,58.625,,,669
+0,Rejected by multiplicity/shared,59.84375,58.625,61.0625,,,708
+0,Rejected by multiplicity/shared,62.28125,61.0625,63.5,,,643
+0,Rejected by multiplicity/shared,64.71875,63.5,65.9375,,,635
+0,Rejected by multiplicity/shared,67.15625,65.9375,68.375,,,624
+0,Rejected by multiplicity/shared,69.59375,68.375,70.8125,,,613
+0,Rejected by multiplicity/shared,72.03125,70.8125,73.25,,,616
+0,Rejected by multiplicity/shared,74.46875,73.25,75.6875,,,576
+0,Rejected by multiplicity/shared,76.90625,75.6875,78.125,,,556
+0,Rejected by multiplicity/shared,79.34375,78.125,80.5625,,,563
+0,Rejected by multiplicity/shared,81.78125,80.5625,83.0,,,561
+0,Rejected by multiplicity/shared,84.21875,83.0,85.4375,,,538
+0,Rejected by multiplicity/shared,86.65625,85.4375,87.875,,,563
+0,Rejected by multiplicity/shared,89.09375,87.875,90.3125,,,531
+0,Rejected by multiplicity/shared,91.53125,90.3125,92.75,,,513
+0,Rejected by multiplicity/shared,93.96875,92.75,95.1875,,,520
+0,Rejected by multiplicity/shared,96.40625,95.1875,97.625,,,481
+0,Rejected by multiplicity/shared,98.84375,97.625,100.0625,,,479
+0,Rejected by multiplicity/shared,101.28125,100.0625,102.5,,,487
+0,Rejected by multiplicity/shared,103.71875,102.5,104.9375,,,457
+0,Rejected by multiplicity/shared,106.15625,104.9375,107.375,,,458
+0,Rejected by multiplicity/shared,108.59375,107.375,109.8125,,,490
+0,Rejected by multiplicity/shared,111.03125,109.8125,112.25,,,474
+0,Rejected by multiplicity/shared,113.46875,112.25,114.6875,,,472
+0,Rejected by multiplicity/shared,115.90625,114.6875,117.125,,,475
+0,Rejected by multiplicity/shared,118.34375,117.125,119.5625,,,458
+0,Rejected by multiplicity/shared,120.78125,119.5625,122.0,,,462
+0,Rejected by multiplicity/shared,123.21875,122.0,124.4375,,,443
+0,Rejected by multiplicity/shared,125.65625,124.4375,126.875,,,448
+0,Rejected by multiplicity/shared,128.09375,126.875,129.3125,,,443
+0,Rejected by multiplicity/shared,130.53125,129.3125,131.75,,,453
+0,Rejected by multiplicity/shared,132.96875,131.75,134.1875,,,418
+0,Rejected by multiplicity/shared,135.40625,134.1875,136.625,,,417
+0,Rejected by multiplicity/shared,137.84375,136.625,139.0625,,,472
+0,Rejected by multiplicity/shared,140.28125,139.0625,141.5,,,372
+0,Rejected by multiplicity/shared,142.71875,141.5,143.9375,,,470
+0,Rejected by multiplicity/shared,145.15625,143.9375,146.375,,,385
+0,Rejected by multiplicity/shared,147.59375,146.375,148.8125,,,402
+0,Rejected by multiplicity/shared,150.03125,148.8125,151.25,,,381
+0,Rejected by multiplicity/shared,152.46875,151.25,153.6875,,,396
+0,Rejected by multiplicity/shared,154.90625,153.6875,156.125,,,405
+0,Rejected by multiplicity/shared,157.34375,156.125,158.5625,,,402
+0,Rejected by multiplicity/shared,159.78125,158.5625,161.0,,,369
+0,Rejected by multiplicity/shared,162.21875,161.0,163.4375,,,371
+0,Rejected by multiplicity/shared,164.65625,163.4375,165.875,,,405
+0,Rejected by multiplicity/shared,167.09375,165.875,168.3125,,,390
+0,Rejected by multiplicity/shared,169.53125,168.3125,170.75,,,375
+0,Rejected by multiplicity/shared,171.96875,170.75,173.1875,,,392
+0,Rejected by multiplicity/shared,174.40625,173.1875,175.625,,,371
+0,Rejected by multiplicity/shared,176.84375,175.625,178.0625,,,359
+0,Rejected by multiplicity/shared,179.28125,178.0625,180.5,,,342
+0,Rejected by multiplicity/shared,181.71875,180.5,182.9375,,,333
+0,Rejected by multiplicity/shared,184.15625,182.9375,185.375,,,350
+0,Rejected by multiplicity/shared,186.59375,185.375,187.8125,,,381
+0,Rejected by multiplicity/shared,189.03125,187.8125,190.25,,,379
+0,Rejected by multiplicity/shared,191.46875,190.25,192.6875,,,366
+0,Rejected by multiplicity/shared,193.90625,192.6875,195.125,,,341
+0,Rejected by multiplicity/shared,196.34375,195.125,197.5625,,,326
+0,Rejected by multiplicity/shared,198.78125,197.5625,200.0,,,358

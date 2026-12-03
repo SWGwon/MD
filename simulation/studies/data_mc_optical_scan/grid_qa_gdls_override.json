@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "description": "QA-only grid for complete GdLS RATDB replacement.",
+  "include_baseline": true,
+  "base": {
+    "gdls_force_full_record_override": true
+  },
+  "sweeps": [
+    {
+      "parameter": "gdls_attenuation_scale",
+      "values": [0.25]
+    }
+  ],
+  "explicit_points": []
+}
+

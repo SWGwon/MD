@@ -11,7 +11,7 @@ APP_DIR = Path(__file__).resolve().parent
 REPO_DIR = APP_DIR.parents[1]
 WRAPPER = APP_DIR / "run_compton_edge_analysis.sh"
 DEFAULT_DATA_DIR = REPO_DIR / "data"
-DEFAULT_OUT_DIR = REPO_DIR / "results"
+DEFAULT_OUT_DIR = REPO_DIR / "results" / "compton_edge"
 IMAGE_REGISTRY = {}
 
 
